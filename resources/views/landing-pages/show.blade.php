@@ -741,7 +741,7 @@
     <!-- TOP HEADER -->
     <header class="lp-top-bar">
         <a href="{{ url('/') }}" title="EssenTechs">
-            <img src="{{ asset('img/EssenTechs-logo.jpeg') }}" alt="EssenTechs Doorstep Service" class="lp-logo"
+            <img src="{{ asset('img/EssenTechs-logo.jpeg') }}" alt="EssenTechs Doorstep Service" class="lp-logo" width="40" height="40"
                  onerror="this.src='{{ asset('img/logo.png') }}'">
         </a>
         @if($page->primary_phone)
@@ -866,11 +866,13 @@
                     @php
                         $cardPath = ($page->card_image && ! str_starts_with($page->card_image, 'http')) ? storage_path('app/public/' . $page->card_image) : null;
                         $cardOk = $page->card_image && (! $cardPath || is_file($cardPath));
+                        $cardSize = ($cardPath && $cardOk) ? @getimagesize($cardPath) : null;
                     @endphp
                     @if($cardOk)
-                        <img src="{{ $page->card_image_url }}" 
-                             alt="{{ $page->card_image_alt ?: $page->card_title }}" 
-                             loading="lazy">
+                        <img src="{{ $page->card_image_url }}"
+                             alt="{{ $page->card_image_alt ?: $page->card_title }}"
+                             @if($cardSize) width="{{ $cardSize[0] }}" height="{{ $cardSize[1] }}" @endif
+                             loading="lazy" decoding="async">
                     @else
                         <img src="{{ asset('img/service-1.jpg') }}"
                              alt="{{ $page->card_image_alt ?: $page->card_title }}"

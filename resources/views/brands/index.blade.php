@@ -101,7 +101,7 @@
                 <a href="{{ url('/ac/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
-                            <img src="{{ $logo }}" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
+                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
                         @else
                             <span class="h6 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                         @endif
@@ -137,7 +137,7 @@
                 <a href="{{ url('/refrigerator/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
-                            <img src="{{ $logo }}" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
+                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
                         @else
                             <span class="h6 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                         @endif
@@ -173,7 +173,7 @@
                 <a href="{{ url('/washing-machine/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
-                            <img src="{{ $logo }}" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
+                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
                         @else
                             <span class="h6 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                         @endif
@@ -209,7 +209,7 @@
                 <a href="{{ url('/microwave-oven/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
-                            <img src="{{ $logo }}" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
+                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
                         @else
                             <span class="h6 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                         @endif

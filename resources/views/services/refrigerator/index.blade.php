@@ -194,7 +194,7 @@
                     <div class="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom">
                         <div class="d-flex align-items-center" style="height: 48px;">
                             @if($logo)
-                                <img src="{{ $logo }}" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 40px; max-width: 130px; object-fit: contain;">
+                                <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 40px; max-width: 130px; object-fit: contain;">
                             @else
                                 <span class="h5 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                             @endif
