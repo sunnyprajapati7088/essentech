@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('service_name', 'AC Service & Repair')
 
 @section('title', 'AC Service & Repair in Kochi | Essentechs')
 @section('meta_description', 'Looking for AC service in Kochi? EssenTechs provides professional AC repair and service in Kochi, Kakkanad and Ernakulam for cooling, leakage and other common AC problems.')

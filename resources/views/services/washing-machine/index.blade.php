@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('service_name', 'Washing Machine Repair & Service')
 
 @section('title', 'Washing Machine Repair & Service in Kochi | Essentechs')
 @section('meta_description', 'Professional washing machine repair and service in Kochi, Kakkanad and Ernakulam for drainage, spinning, water leakage, vibration, door and other common washing machine problems.')

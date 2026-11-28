@@ -6,6 +6,9 @@
     <title>@yield('title', 'EssenTechs - AC Repair Website')</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    {{-- Google Tag Manager + call/WhatsApp click events (as high in <head> as possible) --}}
+    @include('partials.gtm-head')
+
     {{-- Dynamic SEO Meta --}}
     <meta name="description" content="@yield('meta_description', 'Best AC repair and home appliance services in Kerala by EssenTechs.')">
     <meta name="keywords" content="@yield('meta_keywords', 'AC repair, appliance service, refrigerator repair, washing machine repair')">
@@ -71,60 +74,10 @@
         }
     </style>
 
-    @if(app()->environment('production') && !in_array(request()->getHost(), ['127.0.0.1', 'localhost']))
-    <!-- Google Tag Manager & Google Analytics (Loaded asynchronously on idle in production) -->
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-SYRME1RV2V');
-
-        function loadAnalyticsServices() {
-            var gaScript = document.createElement('script');
-            gaScript.async = true;
-            gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-SYRME1RV2V';
-            document.head.appendChild(gaScript);
-
-            (function(w, d, s, l, i) {
-                w[l] = w[l] || [];
-                w[l].push({
-                    'gtm.start': new Date().getTime(),
-                    event: 'gtm.js'
-                });
-                var f = d.getElementsByTagName(s)[0],
-                    j = d.createElement(s),
-                    dl = l != 'dataLayer' ? '&l=' + l : '';
-                j.async = true;
-                j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
-                f.parentNode.insertBefore(j, f);
-            })(window, document, 'script', 'dataLayer', 'GTM-TT25RCWH');
-        }
-
-        // Load the tags on the first user interaction, or 5 s after the page has loaded,
-        // so they never compete with the first render (keeps LCP/TBT and third-party cookies out of page load).
-        (function () {
-            var started = false;
-            var events = ['scroll', 'pointerdown', 'keydown', 'touchstart', 'mousemove'];
-            function start() {
-                if (started) return;
-                started = true;
-                events.forEach(function (e) { window.removeEventListener(e, start); });
-                loadAnalyticsServices();
-            }
-            events.forEach(function (e) { window.addEventListener(e, start, { passive: true }); });
-            window.addEventListener('load', function () { setTimeout(start, 5000); });
-        })();
-    </script>
-    @endif
 </head>
 
-<body>
-    @if(app()->environment('production') && !in_array(request()->getHost(), ['127.0.0.1', 'localhost']))
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TT25RCWH" height="0" width="0"
-            style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-    @endif
+<body @hasSection('service_name') data-service="@yield('service_name')" @endif>
+    @include('partials.gtm-body')
 
     <!-- Header Start -->
     @include('common.landing-header')

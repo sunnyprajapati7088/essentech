@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
+    {{-- Google Tag Manager + call/WhatsApp/booking events. Not loaded in admin preview, nor twice
+         when the page's own "header scripts" already contain the same GTM container. --}}
+    @php
+        $skipGtm = ! empty($isPreview) || str_contains((string) $page->header_scripts, (string) config('seo.gtm_id'));
+    @endphp
+    @include('partials.gtm-head', ['skipGtm' => $skipGtm])
+
     <!-- Primary SEO Meta Tags -->
     <title>{{ $page->meta_title ?: $page->title }}</title>
     <meta name="description" content="{{ $page->meta_description ?: $page->hero_subtitle }}">
@@ -718,7 +725,8 @@
         </style>
     @endif
 </head>
-<body>
+<body data-service="{{ $page->card_title ?: $page->hero_title }}">
+    @include('partials.gtm-body', ['skipGtm' => $skipGtm])
     @if(isset($isPreview) && $isPreview)
         <div class="preview-mode-bar">
             <i class="bi bi-info-circle-fill me-1"></i> ADMIN PREVIEW MODE (Draft Page) — This is how visitors see your landing page.
@@ -1041,6 +1049,29 @@
                     return;
                 }
 
+                // Conversion event for Google Ads (no name/phone sent). WhatsApp opens once GTM has
+                // sent it, or after 1.5 s at most.
+                let trackingDone = false;
+                const submittedAt = Date.now();
+                if (window.essenTrack) {
+                    window.essenTrack('booking_submit', {
+                        service_name: service,
+                        form_problem: problem,
+                        landing_page: pageSlug,
+                        eventCallback: function () { trackingDone = true; },
+                        eventTimeout: 1500
+                    });
+                }
+                function openWhatsApp(url) {
+                    (function wait() {
+                        if (trackingDone || Date.now() - submittedAt > 1500) {
+                            window.location.href = url;
+                        } else {
+                            setTimeout(wait, 100);
+                        }
+                    })();
+                }
+
                 const submitBtn = document.getElementById("submitLeadBtn");
                 if (submitBtn) {
                     submitBtn.disabled = true;
@@ -1068,18 +1099,18 @@
                 .then(data => {
                     closeModal();
                     if (data.whatsapp_url) {
-                        window.location.href = data.whatsapp_url;
+                        openWhatsApp(data.whatsapp_url);
                     } else {
                         // Fallback WhatsApp redirect
                         const text = `Hello Essen Techs,\nName: ${name}\nMobile: ${phone}\nService: ${service}\nProblem: ${problem}\nArea: ${area}`;
-                        window.location.href = `https://wa.me/${targetWhatsapp}?text=${encodeURIComponent(text)}`;
+                        openWhatsApp(`https://wa.me/${targetWhatsapp}?text=${encodeURIComponent(text)}`);
                     }
                 })
                 .catch(err => {
                     // Fallback directly to WhatsApp even if offline
                     closeModal();
                     const text = `Hello Essen Techs,\nName: ${name}\nMobile: ${phone}\nService: ${service}\nProblem: ${problem}\nArea: ${area}`;
-                    window.location.href = `https://wa.me/${targetWhatsapp}?text=${encodeURIComponent(text)}`;
+                    openWhatsApp(`https://wa.me/${targetWhatsapp}?text=${encodeURIComponent(text)}`);
                 });
             });
         }

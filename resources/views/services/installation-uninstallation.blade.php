@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('service_name', 'Appliance Installation & Uninstallation')
 
 @section('title', 'Appliance Installation & Uninstallation Services in Ernakulam | Kochi | Kerala - Essentechs')
 @section('meta_description', 'EssenTechs provides professional appliance installation & uninstallation services in Kochi, Ernakulam & Kerala. Trusted experts for AC, washing machines, refrigerators, microwaves, and more.')

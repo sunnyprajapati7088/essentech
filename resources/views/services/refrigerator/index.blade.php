@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('service_name', 'Refrigerator Repair & Service')
 
 @section('title', 'Refrigerator Repair & Service in Kochi | Essentechs')
 @section('meta_description', 'Professional refrigerator and fridge repair service in Kochi, Kakkanad and Ernakulam for cooling problems, water leakage, freezer issues, unusual noise and other common refrigerator faults.')

@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('service_name', 'Microwave Oven Repair & Service')
 
 @section('title', 'Microwave Oven Service & Repair | Essentechs')
 @section('meta_description', 'Reliable microwave oven service and repair solutions from EssenTechs in Kochi. Fast troubleshooting for heating failures, magnetron sparking, and touch panel errors.')

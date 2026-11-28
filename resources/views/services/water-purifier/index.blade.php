@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('service_name', 'RO & Water Purifier Service')
 
 @section('title', 'RO & Water Purifier Service in Kochi | Water Filter Repair Kakkanad | Essentechs')
 @section('meta_description', 'Trusted RO service and water purifier repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Membrane replacement, booster pump repair, UV lamp fix, and TDS balancing.')

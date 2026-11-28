@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('service_name', $brandData['h1'])
 
 @section('title', $brandData['meta_title'])
 @section('meta_description', $brandData['meta_description'])

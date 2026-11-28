@@ -122,6 +122,14 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Google Tag Manager / GA4 (resources/views/partials/gtm-*.blade.php)
+    |--------------------------------------------------------------------------
+    */
+    'gtm_id' => env('GTM_ID', 'GTM-TT25RCWH'),
+    'ga4_id' => env('GA4_ID', 'G-SYRME1RV2V'),
+
+    /*
+    |--------------------------------------------------------------------------
     | Ad landing pages in the navbar ("Ads Live") and footer
     |--------------------------------------------------------------------------
     | Off by default: ad pages are for Google Ads visitors and are noindex.
