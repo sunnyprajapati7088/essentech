@@ -83,8 +83,6 @@ class Offer extends Model
 
     public function getEffectiveCanonicalUrlAttribute(): string
     {
-        return !empty($this->canonical_url)
-            ? $this->canonical_url
-            : url('/offers/' . $this->slug);
+        return \App\Support\Seo::url(!empty($this->canonical_url) ? $this->canonical_url : '/offers/' . $this->slug);
     }
 }

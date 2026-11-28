@@ -1,4 +1,5 @@
 @extends('layouts.app')
+@section('robots', 'noindex, follow')
 
 @section('title', 'Message Sent Successfully | Essen Techs')
 

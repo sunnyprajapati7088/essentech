@@ -1,4 +1,5 @@
 @extends('layouts.app') {{-- Optional, use your layout --}}
+@section('robots', 'noindex, follow')
 @section('title', 'Page Not Found')
 
 @section('content')

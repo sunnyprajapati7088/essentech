@@ -9,15 +9,22 @@
     {{-- Dynamic SEO Meta --}}
     <meta name="description" content="@yield('meta_description', 'Reliable home appliance repair services in Kochi, Kerala by EssenTechs. Fast on-site repair for AC, washing machine, refrigerator, and microwave oven.')">
     <meta name="keywords" content="@yield('meta_keywords', 'AC repair, appliance service, refrigerator repair, washing machine repair, microwave oven service, Kochi, Kerala')">
-    <meta name="robots" content="@yield('robots', 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large')">
-    <link rel="canonical" href="@yield('canonical', url()->current())">
+    @php
+        // One absolute canonical per page: https://essentechs.com/path, no trailing slash, no query string
+        // (so ?utm_..., ?gclid=..., ?page=2 and www./IP hosts all point to the clean URL).
+        $seoCanonical = \App\Support\Seo::url(html_entity_decode(trim($__env->yieldContent('canonical')), ENT_QUOTES) ?: null);
+        $seoRobots = trim($__env->yieldContent('robots'))
+            ?: (\App\Support\Seo::isNoindexPath('/' . request()->path()) ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large');
+    @endphp
+    <meta name="robots" content="{{ $seoRobots }}">
+    <link rel="canonical" href="{{ $seoCanonical }}">
 
     {{-- Open Graph / Social Meta --}}
     <meta property="og:locale" content="en_US">
     <meta property="og:type" content="@yield('og_type', 'website')">
     <meta property="og:title" content="@yield('title', 'EssenTechs - Home Appliance Repair Service in Kerala')">
     <meta property="og:description" content="@yield('meta_description', 'Reliable home appliance repair services in Kochi, Kerala by EssenTechs.')">
-    <meta property="og:url" content="@yield('canonical', url()->current())">
+    <meta property="og:url" content="{{ $seoCanonical }}">
     <meta property="og:site_name" content="essentechs.com">
     <meta property="og:image" content="{{ asset('img/EssenTechs-logo.jpeg') }}">
 
