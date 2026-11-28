@@ -116,6 +116,9 @@ main() {
     echo "🌱 [6/9] Seeding initial ad landing pages (only if missing)..."
     php artisan db:seed --class=AdLandingPageSeeder --force
 
+    # Real "last changed" dates for sitemap.xml (from git history)
+    php artisan seo:lastmod || true
+
     echo "🔗 [7/9] Ensuring public storage symlink..."
     php artisan storage:link || true
 
