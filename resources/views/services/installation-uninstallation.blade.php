@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Appliance Installation & Uninstallation Services in Ernakulam | Kochi | Kerala - Essentechs')
-@section('meta_description', 'Essentechs provides professional appliance installation & uninstallation services in Kochi, Ernakulam & Kerala. Trusted experts for AC, washing machines, refrigerators, microwaves, and more.')
+@section('meta_description', 'EssenTechs provides professional appliance installation & uninstallation services in Kochi, Ernakulam & Kerala. Trusted experts for AC, washing machines, refrigerators, microwaves, and more.')
 @section('schema')
 {{-- Service + provider + breadcrumb (built in App\Support\Schema) --}}
 {!! \App\Support\Schema::script([
@@ -16,7 +16,7 @@
 ]) !!}
 @endsection
 
-@section('meta_keywords', 'Installation services in Kochi, Uninstallation services in Ernakulam, Appliance setup Kerala, AC installation Kochi, Washing machine uninstallation, Refrigerator installation services, Essentechs installation experts')
+@section('meta_keywords', 'Installation services in Kochi, Uninstallation services in Ernakulam, Appliance setup Kerala, AC installation Kochi, Washing machine uninstallation, Refrigerator installation services, EssenTechs installation experts')
 
 @section('content')
     <!-- Page Header Start -->
@@ -41,7 +41,7 @@
             <!-- Hero Section -->
             <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 800px;">
                 <h1 class="display-5 mb-4">Professional Installation & Uninstallation Services in Kochi, Ernakulam & Kerala</h1>
-                <p>Looking for reliable appliance installation and uninstallation services in Kochi, Ernakulam, or anywhere in Kerala? <strong>Essentechs</strong> provides certified technicians who ensure safe, hassle-free, and professional handling of all your appliances. Whether it’s an <strong>AC, washing machine, refrigerator, microwave, or kitchen chimney</strong>, we guarantee expert service from start to finish. </p>
+                <p>Looking for reliable appliance installation and uninstallation services in Kochi, Ernakulam, or anywhere in Kerala? <strong>EssenTechs</strong> provides certified technicians who ensure safe, hassle-free, and professional handling of all your appliances. Whether it’s an <strong>AC, washing machine, refrigerator, microwave, or kitchen chimney</strong>, we guarantee expert service from start to finish. </p>
                 <a href="{{ url('/contact') }}" class="btn btn-primary btn-lg mt-3">Get a Free Quote</a>
             </div>
 
@@ -49,8 +49,8 @@
             <div class="row g-5 mb-5">
                 <div class="col-lg-6 col-md-12 wow fadeInUp" data-wow-delay="0.2s">
                     <img class="img-fluid rounded" src="{{ asset('img/installation-service.jpeg') }}"
-                         alt="Appliance installation service in Kochi by Essentechs">
-                    <p class="mt-4">We specialize in both residential and commercial appliance installation & uninstallation services across Kerala. From carefully dismantling old appliances to setting up new ones, Essentechs ensures safe handling, wiring, plumbing adjustments, and testing before delivery. </p>
+                         alt="Appliance installation service in Kochi by EssenTechs">
+                    <p class="mt-4">We specialize in both residential and commercial appliance installation & uninstallation services across Kerala. From carefully dismantling old appliances to setting up new ones, EssenTechs ensures safe handling, wiring, plumbing adjustments, and testing before delivery. </p>
                 </div>
                 <div class="col-lg-6 col-md-12 wow fadeInUp" data-wow-delay="0.3s">
                     <h3>Our Installation & Uninstallation Services Cover:</h3>
@@ -70,7 +70,7 @@
             <!-- Why Choose Us Section -->
             <div class="row g-5 mb-5">
                 <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.1s">
-                    <h2 class="text-center mb-4">Why Choose Essentechs for Installation & Uninstallation?</h2>
+                    <h2 class="text-center mb-4">Why Choose EssenTechs for Installation & Uninstallation?</h2>
                     <div class="row g-4">
                         <div class="col-md-4 col-sm-6">
                             <div class="service-item bg-light text-center h-100 p-4 rounded">
@@ -107,7 +107,7 @@
                         <li class="list-group-item"><strong>Safe Dismantling:</strong> For uninstallation, we carefully disconnect and pack your appliance for future use.</li>
                         <li class="list-group-item"><strong>Professional Installation:</strong> Our technicians set up the appliance with proper electrical and plumbing connections.</li>
                         <li class="list-group-item"><strong>Testing & Handover:</strong> We run a complete test to ensure smooth functioning before final delivery.</li>
-                        <li class="list-group-item"><strong>Follow-Up Support:</strong> Essentechs provides after-service support for maintenance and troubleshooting.</li>
+                        <li class="list-group-item"><strong>Follow-Up Support:</strong> EssenTechs provides after-service support for maintenance and troubleshooting.</li>
                     </ol>
                 </div>
             </div>
@@ -141,7 +141,7 @@
                             <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2"
                                 data-bs-parent="#installationFaq">
                                 <div class="accordion-body">
-                                    Yes, we offer same-day installation and uninstallation services in Kochi, Ernakulam, and nearby areas. Call us at <a href="tel:+919746700889">+91 9746700889</a> to schedule.
+                                    Yes, we offer same-day installation and uninstallation services in Kochi, Ernakulam, and nearby areas. Call us at <a href="tel:+919746700889">+91 97467 00889</a> to schedule.
                                 </div>
                             </div>
                         </div>
@@ -155,7 +155,7 @@
                             <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3"
                                 data-bs-parent="#installationFaq">
                                 <div class="accordion-body">
-                                    Yes, Essentechs provides a <strong>service warranty</strong> on all installations and uninstallations. Our after-service support ensures long-lasting results.
+                                    Yes, EssenTechs provides a <strong>service warranty</strong> on all installations and uninstallations. Our after-service support ensures long-lasting results.
                                 </div>
                             </div>
                         </div>
@@ -167,8 +167,8 @@
             <div class="row g-5">
                 <div class="col-lg-12 wow fadeInUp text-center" data-wow-delay="0.1s">
                     <h2 class="mb-4">Book Your Installation or Uninstallation Today</h2>
-                    <p>Essentechs is your trusted partner for hassle-free appliance installation and uninstallation in Kochi, Ernakulam, and across Kerala. Contact us now for professional, affordable, and reliable services.</p>
-                    <p><strong>Call us:</strong> <a href="tel:+919746700889">+91 9746700889</a> |
+                    <p>EssenTechs is your trusted partner for hassle-free appliance installation and uninstallation in Kochi, Ernakulam, and across Kerala. Contact us now for professional, affordable, and reliable services.</p>
+                    <p><strong>Call us:</strong> <a href="tel:+919746700889">+91 97467 00889</a> |
                        <strong>Email:</strong> <a href="mailto:info@essentechs.com">info@essentechs.com</a></p>
                     <a href="{{ url('/contact') }}" class="btn btn-primary btn-lg mt-3">Contact Us</a>
                 </div>

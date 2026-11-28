@@ -35,7 +35,7 @@
                     </div>
                     <div class="ms-4">
                         <h5 class="mb-3">Easy Booking & Quick Response – 24/7 Customer Support</h5>
-                        <span>At Essentechs, we understand how frustrating appliance breakdowns can be. That's why we
+                        <span>At EssenTechs, we understand how frustrating appliance breakdowns can be. That's why we
                             offer easy service booking, quick response times, and 24/7 customer support to resolve your
                             issues without delay. Whether it’s day or night, our expert technicians are just a call
                             away!</span>

@@ -251,88 +251,21 @@ class AdLandingPage extends Model
             return $this->custom_schema;
         }
 
-        $pageUrl = $this->effective_canonical_url;
-        $imageUrl = $this->effective_og_image_url ?: asset('img/EssenTechs-logo.jpeg');
-
-        $schema = [
-            '@context' => 'https://schema.org',
-            '@graph' => [
-                [
-                    '@type' => 'Organization',
-                    '@id' => url('/') . '#organization',
-                    'name' => 'Essen Techs',
-                    'url' => url('/'),
-                    'logo' => [
-                        '@type' => 'ImageObject',
-                        '@id' => url('/') . '#logo',
-                        'url' => asset('img/EssenTechs-logo.jpeg'),
-                        'caption' => 'Essen Techs Appliance Repair & Service'
-                    ],
-                    'contactPoint' => [
-                        '@type' => 'ContactPoint',
-                        'telephone' => $this->primary_phone ?: '+91 97467 00889',
-                        'contactType' => 'customer service',
-                        'areaServed' => 'IN',
-                        'availableLanguage' => ['en', 'hi', 'ml']
-                    ]
-                ],
-                [
-                    '@type' => 'LocalBusiness',
-                    '@id' => $pageUrl . '#localbusiness',
-                    'name' => 'Essen Techs - ' . $this->hero_title,
-                    'url' => $pageUrl,
-                    'telephone' => $this->primary_phone ?: '+91 97467 00889',
-                    'image' => $imageUrl,
-                    'priceRange' => '₹₹',
-                    'address' => [
-                        '@type' => 'PostalAddress',
-                        'addressCountry' => 'IN'
-                    ],
-                    'openingHoursSpecification' => [
-                        '@type' => 'OpeningHoursSpecification',
-                        'dayOfWeek' => [
-                            'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'
-                        ],
-                        'opens' => '08:00',
-                        'closes' => '21:00'
-                    ]
-                ],
-                [
-                    '@type' => 'Service',
-                    '@id' => $pageUrl . '#service',
-                    'name' => $this->card_title ?: $this->hero_title,
-                    'serviceType' => $this->hero_title,
-                    'provider' => [
-                        '@id' => url('/') . '#organization'
-                    ],
-                    'description' => $this->meta_description ?: $this->hero_subtitle,
-                    'offers' => [
-                        '@type' => 'Offer',
-                        'priceCurrency' => 'INR',
-                        'availability' => 'https://schema.org/InStock'
-                    ]
-                ],
-                [
-                    '@type' => 'BreadcrumbList',
-                    '@id' => $pageUrl . '#breadcrumb',
-                    'itemListElement' => [
-                        [
-                            '@type' => 'ListItem',
-                            'position' => 1,
-                            'name' => 'Home',
-                            'item' => url('/')
-                        ],
-                        [
-                            '@type' => 'ListItem',
-                            'position' => 2,
-                            'name' => $this->title,
-                            'item' => $pageUrl
-                        ]
-                    ]
-                ]
-            ]
+        // Same business name, address and phone as the rest of the site (config/seo.php)
+        $graph = [
+            \App\Support\Schema::businessRef(),
+            \App\Support\Schema::service([
+                'name' => $this->card_title ?: $this->hero_title ?: $this->title,
+                'serviceType' => $this->hero_title ?: $this->title,
+                'path' => '/' . $this->slug,
+                'description' => $this->meta_description ?: $this->hero_subtitle,
+            ]),
+            \App\Support\Schema::breadcrumb(['Home' => '/', $this->title => '/' . $this->slug]),
         ];
 
-        return json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT);
+        return json_encode(
+            ['@context' => 'https://schema.org', '@graph' => $graph],
+            JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT | JSON_HEX_TAG
+        );
     }
 }

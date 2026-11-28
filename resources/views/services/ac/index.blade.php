@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'AC Service & Repair in Kochi | Essentechs')
-@section('meta_description', 'Looking for AC service in Kochi? Essentechs provides professional AC repair and service in Kochi, Kakkanad and Ernakulam for cooling, leakage and other common AC problems.')
+@section('meta_description', 'Looking for AC service in Kochi? EssenTechs provides professional AC repair and service in Kochi, Kakkanad and Ernakulam for cooling, leakage and other common AC problems.')
 @section('meta_keywords', 'AC repair Kochi, AC service Ernakulam, air conditioner maintenance, AC gas charging R32, split AC repair, inverter AC technician, Kakkanad, Kerala')
 @section('canonical', url('/ac-service-repair-kochi'))
 
@@ -48,13 +48,13 @@
                     Professional AC service and repair at your doorstep in Kochi, Kakkanad and Ernakulam. Get reliable assistance for cooling problems, water leakage, electrical issues and other AC faults.
                 </p>
                 <p class="text-secondary mb-4">
-                    Beat the tropical heat with dependable air conditioning solutions from Essentechs. From high-pressure jet washing and pure refrigerant charging to intricate inverter PCB diagnostics and outdoor compressor repairs, our certified cooling engineers ensure uninterrupted indoor comfort.
+                    Beat the tropical heat with dependable air conditioning solutions from EssenTechs. From high-pressure jet washing and pure refrigerant charging to intricate inverter PCB diagnostics and outdoor compressor repairs, our certified cooling engineers ensure uninterrupted indoor comfort.
                 </p>
                 <div class="d-flex flex-wrap gap-3 mb-4">
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book AC Service by calling +91 97467 00889">
                         <i class="fas fa-phone-alt me-2" aria-hidden="true"></i> Book AC Service
                     </a>
-                    <a href="tel:+919746700889" class="btn btn-outline-dark btn-lg px-4 py-3" aria-label="Call Now: Essentechs technician">
+                    <a href="tel:+919746700889" class="btn btn-outline-dark btn-lg px-4 py-3" aria-label="Call Now: EssenTechs technician">
                         <i class="fas fa-phone me-2" aria-hidden="true"></i> Call Now
                     </a>
                 </div>
@@ -81,7 +81,7 @@
             </div>
             <div class="col-lg-5">
                 <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
-                    <img src="{{ asset('img/technician-ac.webp') }}" class="img-fluid w-100" alt="Essen Techs certified technician servicing air conditioner split system in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
+                    <img src="{{ asset('img/technician-ac.webp') }}" class="img-fluid w-100" alt="EssenTechs certified technician servicing air conditioner split system in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
                     <div class="card-body p-4 bg-light">
                         <h2 class="h5 fw-bold mb-2">Need Rapid AC Assistance?</h2>
                         <p class="small text-muted mb-3">Get direct telephone guidance or dispatch a certified technician to your home today.</p>
@@ -209,7 +209,7 @@
         </div>
         <div class="mt-4 p-3 bg-white border rounded text-center small text-muted">
             <i class="fas fa-info-circle me-1" aria-hidden="true"></i>
-            <em>Disclaimer: Essentechs is an independent air conditioner service provider and is not affiliated with or an authorized service center of the respective brand manufacturers. All brand names are used strictly for identification purposes.</em>
+            <em>Disclaimer: EssenTechs is an independent air conditioner service provider and is not affiliated with or an authorized service center of the respective brand manufacturers. All brand names are used strictly for identification purposes.</em>
         </div>
     </div>
 </section>

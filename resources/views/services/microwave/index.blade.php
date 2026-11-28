@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Microwave Oven Service & Repair | Essentechs')
-@section('meta_description', 'Reliable microwave oven service and repair solutions from Essentechs in Kochi. Fast troubleshooting for heating failures, magnetron sparking, and touch panel errors.')
+@section('meta_description', 'Reliable microwave oven service and repair solutions from EssenTechs in Kochi. Fast troubleshooting for heating failures, magnetron sparking, and touch panel errors.')
 @section('meta_keywords', 'microwave oven service, microwave repair Kochi, microwave oven maintenance, magnetron repair, convection microwave service, Kochi, Ernakulam')
 @section('canonical', url('/microwave-oven-repair-kochi'))
 
@@ -45,7 +45,7 @@
                 </span>
                 <h1 id="hero-title" class="display-4 fw-bold text-dark mb-4">Microwave Oven Service & Repair</h1>
                 <p class="lead text-muted mb-4">
-                    Reliable microwave oven service and repair solutions from Essentechs.
+                    Reliable microwave oven service and repair solutions from EssenTechs.
                 </p>
                 <p class="text-secondary mb-4">
                     Whether your microwave oven is experiencing heating drop-offs, sparking inside the cavity, blown safety fuses, or an unresponsive touch panel, our certified technicians provide prompt, on-site diagnostics and repairs across Kochi and Ernakulam.
@@ -81,7 +81,7 @@
             </div>
             <div class="col-lg-5">
                 <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
-                    <img src="{{ asset('img/technician-microwave.webp') }}" class="img-fluid w-100" alt="Essen Techs certified technician diagnosing microwave oven circuit" width="600" height="400" style="object-fit: cover; max-height: 400px;">
+                    <img src="{{ asset('img/technician-microwave.webp') }}" class="img-fluid w-100" alt="EssenTechs certified technician diagnosing microwave oven circuit" width="600" height="400" style="object-fit: cover; max-height: 400px;">
                     <div class="card-body p-4 bg-light">
                         <h2 class="h5 fw-bold mb-2">Need Urgent Assistance?</h2>
                         <p class="small text-muted mb-3">Speak directly with an appliance technician to discuss your microwave's symptoms.</p>
@@ -158,7 +158,7 @@
         </div>
         <div class="mt-4 p-3 bg-light rounded text-center small text-muted">
             <i class="fas fa-info-circle me-1" aria-hidden="true"></i>
-            <em>Disclaimer: Essentechs is an independent home appliance service provider and is not affiliated with or an authorized service center of the respective brand manufacturers. All brand names are used strictly for identification purposes.</em>
+            <em>Disclaimer: EssenTechs is an independent home appliance service provider and is not affiliated with or an authorized service center of the respective brand manufacturers. All brand names are used strictly for identification purposes.</em>
         </div>
     </div>
 </section>

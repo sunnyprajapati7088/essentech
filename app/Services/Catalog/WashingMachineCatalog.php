@@ -235,14 +235,14 @@ class WashingMachineCatalog
                 'name' => 'Samsung',
                 'slug' => 'samsung',
                 'meta_title' => 'Samsung Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Fast Samsung washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in EcoBubble, QuickDrive, Digital Inverter, and Wobble top loaders.',
+                'meta_description' => 'Fast Samsung washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in EcoBubble, QuickDrive, Digital Inverter, and Wobble top loaders.',
                 'h1' => 'Samsung Washing Machine Repair & Service in Kochi',
                 'badge' => 'Samsung EcoBubble Specialist',
                 'hero_subtitle' => 'Professional doorstep repair for Samsung front load, top load Wobble, and smart inverter washing machines across Kochi and Ernakulam.',
                 'intro_heading' => 'Certified Samsung Washing Machine Repair in Kochi',
                 'intro_paragraphs' => [
                     'Samsung washing machines incorporate groundbreaking laundry innovations including EcoBubble™ low-temperature foam generation, QuickDrive™ dual-rotating drums, and Digital Inverter brushless motors. When electronic errors or mechanical faults occur, specialized servicing is essential.',
-                    'Essentechs provides certified on-site diagnostic and component-level repair for Samsung washing machines across Kochi, Kakkanad, and Ernakulam. Our technicians carry genuine-grade spares to resolve spinning, drainage, and PCB faults quickly.'
+                    'EssenTechs provides certified on-site diagnostic and component-level repair for Samsung washing machines across Kochi, Kakkanad, and Ernakulam. Our technicians carry genuine-grade spares to resolve spinning, drainage, and PCB faults quickly.'
                 ],
                 'technologies' => [
                     'EcoBubble™ Gentle Bubble Wash Generation',
@@ -299,14 +299,14 @@ class WashingMachineCatalog
                 'name' => 'LG',
                 'slug' => 'lg',
                 'meta_title' => 'LG Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Expert LG washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in AI Direct Drive, 6 Motion DD, TurboWash, and Smart Inverter models.',
+                'meta_description' => 'Expert LG washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in AI Direct Drive, 6 Motion DD, TurboWash, and Smart Inverter models.',
                 'h1' => 'LG Washing Machine Repair & Service in Kochi',
                 'badge' => 'LG Direct Drive Specialist',
                 'hero_subtitle' => 'Doorstep repair for LG front load AI Direct Drive, TurboWash 360, and smart inverter top load washing machines in Kochi.',
                 'intro_heading' => 'Comprehensive Service for LG Washing Machines in Kochi',
                 'intro_paragraphs' => [
                     'LG washing machines are industry leaders with AI Direct Drive™ motors connected directly to the drum without belts, 6 Motion™ fabric-specific tumbling, and TurboWash™ 360 multi-nozzle sprays.',
-                    'Essentechs provides factory-grade repair for LG washing machines across Kochi and Ernakulam. We carry hall sensors, electronic control boards, shock absorbers, and genuine door seals.'
+                    'EssenTechs provides factory-grade repair for LG washing machines across Kochi and Ernakulam. We carry hall sensors, electronic control boards, shock absorbers, and genuine door seals.'
                 ],
                 'technologies' => [
                     'AI Direct Drive™ Motor with Beltless Architecture',
@@ -359,14 +359,14 @@ class WashingMachineCatalog
                 'name' => 'IFB',
                 'slug' => 'ifb',
                 'meta_title' => 'IFB Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Certified IFB washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in Senator, Elena, Serena, Aqua Energie, and CradleWash front loaders.',
+                'meta_description' => 'Certified IFB washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Senator, Elena, Serena, Aqua Energie, and CradleWash front loaders.',
                 'h1' => 'IFB Washing Machine Repair & Service in Kochi',
                 'badge' => 'IFB Front Load Specialist',
                 'hero_subtitle' => 'Professional doorstep repair for IFB Senator, Elena, Serena, and top load washing machines across Kochi and Ernakulam.',
                 'intro_heading' => 'Expert IFB Washing Machine Servicing Across Kochi',
                 'intro_paragraphs' => [
                     'IFB has been India’s front-load pioneer for decades, featuring Aqua Energie hard-water softeners, CradleWash™ delicate fabric care, and triadic pulsators.',
-                    'Essentechs provides specialized on-site repair for IFB washing machines in Kochi. Our technicians carry original IFB door bellows, shock dampers, drain pumps, and heating elements.'
+                    'EssenTechs provides specialized on-site repair for IFB washing machines in Kochi. Our technicians carry original IFB door bellows, shock dampers, drain pumps, and heating elements.'
                 ],
                 'technologies' => [
                     'Aqua Energie Built-in Hard Water Treatment',
@@ -418,14 +418,14 @@ class WashingMachineCatalog
                 'name' => 'Whirlpool',
                 'slug' => 'whirlpool',
                 'meta_title' => 'Whirlpool Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Fast Whirlpool washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in 360 BloomWash, Stainwash Pro, and Supreme Care models.',
+                'meta_description' => 'Fast Whirlpool washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in 360 BloomWash, Stainwash Pro, and Supreme Care models.',
                 'h1' => 'Whirlpool Washing Machine Repair & Service in Kochi',
                 'badge' => 'Whirlpool 6th Sense Specialist',
                 'hero_subtitle' => 'Reliable doorstep repair for Whirlpool 360 BloomWash top load and Supreme Care front load washing machines in Kochi.',
                 'intro_heading' => 'Dependable Whirlpool Washing Machine Repair in Kochi',
                 'intro_paragraphs' => [
                     'Whirlpool washing machines feature 6th Sense SoftMove technology, Stainwash Pro heated wash cycles, and 360 BloomWash circular tumbling.',
-                    'Essentechs provides prompt on-site diagnostics and repair for Whirlpool washing machines across Kochi and Ernakulam.'
+                    'EssenTechs provides prompt on-site diagnostics and repair for Whirlpool washing machines across Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     '6th Sense SoftMove Intelligent Drum Movements',
@@ -463,14 +463,14 @@ class WashingMachineCatalog
                 'name' => 'Bosch',
                 'slug' => 'bosch',
                 'meta_title' => 'Bosch Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'High-precision Bosch washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in Series 4, Series 6, Series 8, and EcoSilence Drive.',
+                'meta_description' => 'High-precision Bosch washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Series 4, Series 6, Series 8, and EcoSilence Drive.',
                 'h1' => 'Bosch Washing Machine Repair & Service in Kochi',
                 'badge' => 'Bosch German Engineering Specialist',
                 'hero_subtitle' => 'Precision doorstep repair for Bosch Series 4, Series 6, Series 8, and HomeProfessional front load washing machines in Kochi.',
                 'intro_heading' => 'German Precision Care for Bosch Washers in Kochi',
                 'intro_paragraphs' => [
                     'Bosch washing machines are renowned for German build quality, featuring brushless EcoSilence Drive™ motors, AntiVibration side wall designs, and ActiveWater Plus smart load sensors.',
-                    'Essentechs provides specialized component-level repair for Bosch washing machines across Kochi and Ernakulam.'
+                    'EssenTechs provides specialized component-level repair for Bosch washing machines across Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'EcoSilence Drive™ Brushless Inverter Motor',
@@ -517,14 +517,14 @@ class WashingMachineCatalog
                 'name' => 'Godrej',
                 'slug' => 'godrej',
                 'meta_title' => 'Godrej Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Fast Godrej washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Dependable service for Eon Allure, Smartwash, and top loaders.',
+                'meta_description' => 'Fast Godrej washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Dependable service for Eon Allure, Smartwash, and top loaders.',
                 'h1' => 'Godrej Washing Machine Repair & Service in Kochi',
                 'badge' => 'Godrej Appliance Specialist',
                 'hero_subtitle' => 'Reliable doorstep repair for Godrej Eon Allure and smart semi/automatic washing machines in Kochi.',
                 'intro_heading' => 'Dependable Godrej Washing Machine Repair in Kochi',
                 'intro_paragraphs' => [
                     'Godrej washing machines offer sturdy domestic washing solutions with Eco Inverter technology, Zero Pressure Fill, and Rollercoaster wash action.',
-                    'Essentechs provides prompt doorstep repair for Godrej washing machines across Kochi and Ernakulam.'
+                    'EssenTechs provides prompt doorstep repair for Godrej washing machines across Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'Eco Inverter Motor for Quiet Operation',
@@ -560,14 +560,14 @@ class WashingMachineCatalog
                 'name' => 'Haier',
                 'slug' => 'haier',
                 'meta_title' => 'Haier Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Certified Haier washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in Direct Motion Motor, Super Drum, and front loaders.',
+                'meta_description' => 'Certified Haier washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Direct Motion Motor, Super Drum, and front loaders.',
                 'h1' => 'Haier Washing Machine Repair & Service in Kochi',
                 'badge' => 'Haier Direct Motion Specialist',
                 'hero_subtitle' => 'Doorstep repair for Haier Direct Motion front load and storm wash top load washing machines in Kochi.',
                 'intro_heading' => 'Modern Repair for Haier Washing Machines in Kochi',
                 'intro_paragraphs' => [
                     'Haier washing machines feature Direct Motion motors operating below 53dB, massive 525mm Super Drums, and Anti-Bacterial Treatment (ABT) door gaskets.',
-                    'Essentechs provides factory-grade repair for Haier washing machines in Kochi and Ernakulam.'
+                    'EssenTechs provides factory-grade repair for Haier washing machines in Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'Direct Motion Direct-Drive Inverter Motor',
@@ -604,14 +604,14 @@ class WashingMachineCatalog
                 'name' => 'Panasonic',
                 'slug' => 'panasonic',
                 'meta_title' => 'Panasonic Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Reliable Panasonic washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in StainMaster+, ActiveFoam, and Econavi models.',
+                'meta_description' => 'Reliable Panasonic washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in StainMaster+, ActiveFoam, and Econavi models.',
                 'h1' => 'Panasonic Washing Machine Repair & Service in Kochi',
                 'badge' => 'Panasonic StainMaster Specialist',
                 'hero_subtitle' => 'Professional repair for Panasonic StainMaster+ top load and inverter front load washing machines in Kochi.',
                 'intro_heading' => 'Precision Panasonic Washing Machine Service in Kochi',
                 'intro_paragraphs' => [
                     'Panasonic washing machines incorporate Japanese StainMaster+ targeted stain scrubbing, ActiveFoam dense bubble saturation, and Econavi load sensors.',
-                    'Essentechs provides specialized repair for Panasonic washing machines across Kochi and Ernakulam.'
+                    'EssenTechs provides specialized repair for Panasonic washing machines across Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'StainMaster+ Heavy Scrubbing Cycles',
@@ -647,14 +647,14 @@ class WashingMachineCatalog
                 'name' => 'Electrolux',
                 'slug' => 'electrolux',
                 'meta_title' => 'Electrolux Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Certified Electrolux washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in UltimateCare, EcoInverter, and front loaders.',
+                'meta_description' => 'Certified Electrolux washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in UltimateCare, EcoInverter, and front loaders.',
                 'h1' => 'Electrolux Washing Machine Repair & Service in Kochi',
                 'badge' => 'Electrolux European Specialist',
                 'hero_subtitle' => 'Expert doorstep repair for Electrolux UltimateCare and EcoInverter front load washing machines across Kochi.',
                 'intro_heading' => 'European Engineering Care for Electrolux Washers in Kochi',
                 'intro_paragraphs' => [
                     'Electrolux washing machines feature UltimateCare fabric preservation, EcoInverter quiet motors, and VapourCare steam hygiene sanitization.',
-                    'Essentechs provides premium doorstep repair for Electrolux washing machines across Kochi and Ernakulam.'
+                    'EssenTechs provides premium doorstep repair for Electrolux washing machines across Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'EcoInverter Motor with Quiet Operation',
@@ -690,14 +690,14 @@ class WashingMachineCatalog
                 'name' => 'Siemens',
                 'slug' => 'siemens',
                 'meta_title' => 'Siemens Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Precision Siemens washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in iSensoric, iQ300, iQ500, and iQ700 front loaders.',
+                'meta_description' => 'Precision Siemens washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in iSensoric, iQ300, iQ500, and iQ700 front loaders.',
                 'h1' => 'Siemens Washing Machine Repair & Service in Kochi',
                 'badge' => 'Siemens German Engineering Specialist',
                 'hero_subtitle' => 'Specialized doorstep repair for Siemens iQ300, iQ500, iQ700, and iSensoric front load washing machines in Kochi.',
                 'intro_heading' => 'Premium Siemens Washing Machine Repair in Kochi',
                 'intro_paragraphs' => [
                     'Siemens washing machines represent peak German engineering featuring iSensoric automated dosing (i-Dos), speedPack acceleration, and brushless iQdrive motors.',
-                    'Essentechs provides specialized technician support for Siemens luxury and built-in washers across Kochi and Ernakulam.'
+                    'EssenTechs provides specialized technician support for Siemens luxury and built-in washers across Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'iQdrive Brushless Inverter Motor',
@@ -734,14 +734,14 @@ class WashingMachineCatalog
                 'name' => 'Onida',
                 'slug' => 'onida',
                 'meta_title' => 'Onida Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Affordable Onida washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Doorstep service for Crystal Drum and Hydrofalls models.',
+                'meta_description' => 'Affordable Onida washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Doorstep service for Crystal Drum and Hydrofalls models.',
                 'h1' => 'Onida Washing Machine Repair & Service in Kochi',
                 'badge' => 'Onida Service Support',
                 'hero_subtitle' => 'Doorstep repair for Onida semi-automatic and top load fully automatic washing machines in Kochi.',
                 'intro_heading' => 'Dependable Onida Washing Machine Service in Kochi',
                 'intro_paragraphs' => [
                     'Onida washing machines provide practical domestic laundry care with Crystal Drum technology, HydroFalls dynamic wash, and powerful spin extractors.',
-                    'Essentechs delivers fast doorstep troubleshooting for Onida washing machines across Kochi, Kakkanad, and Ernakulam.'
+                    'EssenTechs delivers fast doorstep troubleshooting for Onida washing machines across Kochi, Kakkanad, and Ernakulam.'
                 ],
                 'technologies' => [
                     'HydroFalls Deep Cleaning Water Shower',
@@ -777,14 +777,14 @@ class WashingMachineCatalog
                 'name' => 'Videocon',
                 'slug' => 'videocon',
                 'meta_title' => 'Videocon Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Fast Videocon washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Reliable doorstep service and spares for semi & automatic washers.',
+                'meta_description' => 'Fast Videocon washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Reliable doorstep service and spares for semi & automatic washers.',
                 'h1' => 'Videocon Washing Machine Repair & Service in Kochi',
                 'badge' => 'Videocon Service Support',
                 'hero_subtitle' => 'Reliable doorstep repair for Videocon semi-automatic and top load washing machines in Kochi.',
                 'intro_heading' => 'Dependable Videocon Washing Machine Repair Across Kochi',
                 'intro_paragraphs' => [
                     'Many households across Kerala depend on heavy-duty Videocon washing machines. When spin motors fail or pulsators wear down, reliable spares are essential.',
-                    'Essentechs carries compatible components to keep Videocon washing machines running smoothly across Kochi.'
+                    'EssenTechs carries compatible components to keep Videocon washing machines running smoothly across Kochi.'
                 ],
                 'technologies' => [
                     'Heavy Duty Copper Motor Windings',
@@ -820,14 +820,14 @@ class WashingMachineCatalog
                 'name' => 'Lloyd',
                 'slug' => 'lloyd',
                 'meta_title' => 'Lloyd Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Certified Lloyd washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Doorstep service for Havells Lloyd top load and front load models.',
+                'meta_description' => 'Certified Lloyd washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Doorstep service for Havells Lloyd top load and front load models.',
                 'h1' => 'Lloyd Washing Machine Repair & Service in Kochi',
                 'badge' => 'Lloyd Appliance Specialist',
                 'hero_subtitle' => 'Doorstep repair for Lloyd front load inverter and top load washing machines across Kochi.',
                 'intro_heading' => 'Reliable Lloyd Washing Machine Service Across Kochi',
                 'intro_paragraphs' => [
                     'Lloyd (Havells) washing machines combine modern aesthetics with Intelli-Inverter motors, warm wash cycles, and stainless steel ultra-drums.',
-                    'Essentechs provides prompt on-site repair for Lloyd washing machines across Kochi and Ernakulam.'
+                    'EssenTechs provides prompt on-site repair for Lloyd washing machines across Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'Intelli-Inverter Motor Technology',
@@ -863,14 +863,14 @@ class WashingMachineCatalog
                 'name' => 'Voltas',
                 'slug' => 'voltas',
                 'meta_title' => 'Voltas Beko Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Fast Voltas Beko washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in ProSmart Inverter and StainExpert models.',
+                'meta_description' => 'Fast Voltas Beko washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in ProSmart Inverter and StainExpert models.',
                 'h1' => 'Voltas Beko Washing Machine Repair & Service in Kochi',
                 'badge' => 'Voltas Beko Specialist',
                 'hero_subtitle' => 'Professional repair for Voltas Beko ProSmart inverter front load and top load washing machines in Kochi.',
                 'intro_heading' => 'Expert Voltas Beko Washing Machine Repair in Kochi',
                 'intro_paragraphs' => [
                     'Voltas Beko washing machines feature ProSmart Inverter brushless motors, StainExpert automated temperature cycles, and AquaWave curved drum patterns.',
-                    'Essentechs provides certified doorstep repair for Voltas Beko washing machines in Kochi and Ernakulam.'
+                    'EssenTechs provides certified doorstep repair for Voltas Beko washing machines in Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'ProSmart Inverter Motor with Low Friction',
@@ -906,14 +906,14 @@ class WashingMachineCatalog
                 'name' => 'Toshiba',
                 'slug' => 'toshiba',
                 'meta_title' => 'Toshiba Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Dependable Toshiba washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Specialists in Ultra Fine Bubble and Origin Inverter models.',
+                'meta_description' => 'Dependable Toshiba washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Ultra Fine Bubble and Origin Inverter models.',
                 'h1' => 'Toshiba Washing Machine Repair & Service in Kochi',
                 'badge' => 'Toshiba Inverter Specialist',
                 'hero_subtitle' => 'Certified doorstep repair for Toshiba Ultra Fine Bubble and Origin Inverter washing machines in Kochi.',
                 'intro_heading' => 'Japanese Engineering Care for Toshiba Washers in Kochi',
                 'intro_paragraphs' => [
                     'Toshiba washing machines feature Japanese Ultra Fine Bubble (UFB) nano-bubble soil extraction, Origin Inverter motors, and CycloneMix detergent dissolving.',
-                    'Essentechs delivers dependable on-site repair for Toshiba washing machines across Kochi and Ernakulam.'
+                    'EssenTechs delivers dependable on-site repair for Toshiba washing machines across Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'Ultra Fine Bubble (UFB) Nano Soil Penetration',
@@ -949,14 +949,14 @@ class WashingMachineCatalog
                 'name' => 'Midea',
                 'slug' => 'midea',
                 'meta_title' => 'Midea Washing Machine Repair in Kochi | Service | Essentechs',
-                'meta_description' => 'Fast Midea washing machine repair in Kochi, Kakkanad, and Ernakulam by Essentechs. Doorstep service for Lunar Dial and Inverter front/top loaders.',
+                'meta_description' => 'Fast Midea washing machine repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Doorstep service for Lunar Dial and Inverter front/top loaders.',
                 'h1' => 'Midea Washing Machine Repair & Service in Kochi',
                 'badge' => 'Midea Appliance Specialist',
                 'hero_subtitle' => 'Doorstep repair for Midea Lunar Dial front load and top load washing machines across Kochi.',
                 'intro_heading' => 'Reliable Midea Washing Machine Service in Kochi',
                 'intro_paragraphs' => [
                     'Midea washing machines combine modern Lunar Dial digital interfaces, BLDC inverter motors, and 15-minute quick wash programs.',
-                    'Essentechs provides prompt on-site diagnostics and repair for Midea washing machines in Kochi and Ernakulam.'
+                    'EssenTechs provides prompt on-site diagnostics and repair for Midea washing machines in Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'Lunar Dial Integrated Digital Knob Display',

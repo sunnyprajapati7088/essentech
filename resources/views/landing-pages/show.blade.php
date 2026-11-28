@@ -732,8 +732,8 @@
 
     <!-- TOP HEADER -->
     <header class="lp-top-bar">
-        <a href="{{ url('/') }}" title="Essen Techs">
-            <img src="{{ asset('img/EssenTechs-logo.jpeg') }}" alt="Essen Techs Doorstep Service" class="lp-logo"
+        <a href="{{ url('/') }}" title="EssenTechs">
+            <img src="{{ asset('img/EssenTechs-logo.jpeg') }}" alt="EssenTechs Doorstep Service" class="lp-logo"
                  onerror="this.src='{{ asset('img/logo.png') }}'">
         </a>
         @if($page->primary_phone)
@@ -911,7 +911,7 @@
     <!-- FOOTER -->
     <footer class="lp-footer">
         <div class="container">
-            <p class="mb-1">© {{ date('Y') }} Essen Techs. All rights reserved. Doorstep Home Appliance Repair.</p>
+            <p class="mb-1">© {{ date('Y') }} EssenTechs. All rights reserved. Doorstep Home Appliance Repair.</p>
             <p class="mb-0 small">
                 <a href="{{ url('/') }}">Home</a> • 
                 <a href="{{ url('/about') }}">About Us</a> • 
@@ -959,7 +959,7 @@
             </form>
 
             <p class="essen-wm-note">
-                Essen Techs · Guaranteed Doorstep Appliance Repair
+                EssenTechs · Guaranteed Doorstep Appliance Repair
             </p>
         </div>
     </div>

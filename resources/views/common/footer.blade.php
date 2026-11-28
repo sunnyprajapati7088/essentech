@@ -39,8 +39,8 @@
                 <h5 class="text-light mb-4">Get In Touch</h5>
                 <p class="text-white-50 mb-2">
                     <i class="fa fa-map-marker-alt me-3 text-primary" aria-hidden="true"></i>
-                    Civil Line Kakkanad - Kunneparambu Road<br>
-                    <span class="ps-4">Office No. KRA-52, Kochi, Kerala 682021</span>
+                    {{ config('seo.business.street') }},
+                    <span class="ps-4">{{ config('seo.business.locality') }}, {{ config('seo.business.region') }} {{ config('seo.business.postal_code') }}, {{ config('seo.business.country') }}</span>
                 </p>
                 <p class="text-white-50 mb-2">
                     <i class="fa fa-phone-alt me-3 text-primary" aria-hidden="true"></i>
@@ -57,7 +57,7 @@
 
                 <!-- Social Icons with Accessible Names -->
                 <div class="d-flex mt-3">
-                    <a class="btn btn-square rounded-circle me-1" href="https://x.com/TechsEssen?t=cIkK3UK98uo5XyOXJZLiwA&s=09" target="_blank" rel="noopener noreferrer" aria-label="Follow EssenTechs on X">
+                    <a class="btn btn-square rounded-circle me-1" href="https://x.com/TechsEssen" target="_blank" rel="noopener noreferrer" aria-label="Follow EssenTechs on X">
                         <span class="fw-bold">X</span>
                     </a>
                     <a class="btn btn-square rounded-circle me-1" href="https://www.facebook.com/profile.php?id=61579061198660" target="_blank" rel="noopener noreferrer" aria-label="Follow EssenTechs on Facebook">
@@ -70,6 +70,16 @@
                         <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                     </a>
                 </div>
+
+                <!-- Google Business Profile -->
+                <p class="mt-3 mb-0 small">
+                    <a href="{{ config('seo.business.google_maps_url') }}" class="text-white text-decoration-none me-3" target="_blank" rel="noopener">
+                        <i class="fab fa-google text-primary me-1" aria-hidden="true"></i> Find us on Google
+                    </a>
+                    <a href="{{ config('seo.business.google_review_url') }}" class="text-white text-decoration-none" target="_blank" rel="noopener">
+                        <i class="fas fa-star text-primary me-1" aria-hidden="true"></i> Write a review
+                    </a>
+                </p>
             </div>
 
             <!-- Our Services -->

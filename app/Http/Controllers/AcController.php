@@ -27,7 +27,7 @@ class AcController extends Controller
             ],
             [
                 'q' => 'Why is water leaking from my AC?',
-                'a' => 'Indoor water leakage occurs when the condensate drain pipe is blocked by accumulated dust and algae slime, the drain tray has developed a crack or slope sagging, or when partial ice buildup on the cooling coil melts rapidly and overflows the reservoir. Essentechs technicians clear the drain line with high-pressure suction to eliminate leaks.'
+                'a' => 'Indoor water leakage occurs when the condensate drain pipe is blocked by accumulated dust and algae slime, the drain tray has developed a crack or slope sagging, or when partial ice buildup on the cooling coil melts rapidly and overflows the reservoir. EssenTechs technicians clear the drain line with high-pressure suction to eliminate leaks.'
             ],
             [
                 'q' => 'Why is my AC making noise?',
@@ -38,12 +38,12 @@ class AcController extends Controller
                 'a' => 'You should schedule a professional AC jet clean whenever you notice a decline in air throw, musty mold odors upon turning the AC on, ice accumulating on the copper pipes, or if the unit has operated continuously for more than 4 months without a deep wash.'
             ],
             [
-                'q' => 'Does Essentechs service different AC brands?',
-                'a' => 'Yes. Essentechs services all major AC brands available in India, including Hitachi, Carrier, Panasonic, Godrej, Haier, Whirlpool, Lloyd, IFB, Mitsubishi Electric, Mitsubishi Heavy Industries, Toshiba, O General, Hisense, Cruise, Onida, Croma, Midea, Haikawa, Sansui, Akai, and Sharp. We service inverter split, non-inverter split, and window ACs.'
+                'q' => 'Does EssenTechs service different AC brands?',
+                'a' => 'Yes. EssenTechs services all major AC brands available in India, including Hitachi, Carrier, Panasonic, Godrej, Haier, Whirlpool, Lloyd, IFB, Mitsubishi Electric, Mitsubishi Heavy Industries, Toshiba, O General, Hisense, Cruise, Onida, Croma, Midea, Haikawa, Sansui, Akai, and Sharp. We service inverter split, non-inverter split, and window ACs.'
             ],
             [
                 'q' => 'How can I book AC service in Kochi?',
-                'a' => 'Booking your AC service with Essentechs is simple. You can call our team directly at +91 97467 00889, message our WhatsApp support desk at 919746700889, or fill out the service request form on this page. We provide prompt doorstep service across Kochi, Kakkanad, and Ernakulam.'
+                'a' => 'Booking your AC service with EssenTechs is simple. You can call our team directly at +91 97467 00889, message our WhatsApp support desk at +91 97467 00889, or fill out the service request form on this page. We provide prompt doorstep service across Kochi, Kakkanad, and Ernakulam.'
             ],
         ];
 

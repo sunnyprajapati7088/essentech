@@ -14,14 +14,14 @@ class ApplianceCatalogService
                 'name' => 'Samsung',
                 'slug' => 'samsung',
                 'meta_title' => 'Samsung Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Expert Samsung microwave oven repair in Kochi by Essentechs. Fast resolution for heating failures, TDS magnetron issues, touch panel errors, and HotBlast convection faults.',
+                'meta_description' => 'Expert Samsung microwave oven repair in Kochi by EssenTechs. Fast resolution for heating failures, TDS magnetron issues, touch panel errors, and HotBlast convection faults.',
                 'h1' => 'Samsung Microwave Oven Service & Repair',
                 'badge' => 'Specialized Samsung Microwave Support',
                 'hero_subtitle' => 'Professional diagnostic, component-level repair, and maintenance for Samsung solo, grill, and HotBlast™ convection microwaves.',
                 'intro_heading' => 'Comprehensive Diagnostics & Repair for Samsung Microwave Ovens',
                 'intro_paragraphs' => [
                     'Samsung microwave ovens are engineered with cutting-edge culinary technologies including the Triple Distribution System (TDS), ceramic enamel interior cavities, and HotBlast™ convection fans. When these intricate heating and moisture-sensing mechanisms experience electrical wear or component stress, accurate diagnosis is vital to prevent cavity damage.',
-                    'Essentechs provides specialized on-site repair services for Samsung microwave owners across Kochi and Ernakulam. Our certified appliance technicians use calibrated multimeters, high-voltage discharge tools, and original OEM-compatible components to troubleshoot magnetron circuits, inverter PCB boards, and touch control keypads safely.'
+                    'EssenTechs provides specialized on-site repair services for Samsung microwave owners across Kochi and Ernakulam. Our certified appliance technicians use calibrated multimeters, high-voltage discharge tools, and original OEM-compatible components to troubleshoot magnetron circuits, inverter PCB boards, and touch control keypads safely.'
                 ],
                 'technologies' => [
                     'Triple Distribution System (TDS) Multi-Angle Heat Distribution',
@@ -84,14 +84,14 @@ class ApplianceCatalogService
                     ],
                     [
                         'q' => 'What does error code C-d0 mean on a Samsung microwave?',
-                        'a' => 'Error code C-d0 indicates a door sensing fault. The control board does not detect that the primary interlock micro-switch has made full contact. Essentechs technicians inspect the door hook latch and calibrate or replace the interlock switches to resolve this safely.'
+                        'a' => 'Error code C-d0 indicates a door sensing fault. The control board does not detect that the primary interlock micro-switch has made full contact. EssenTechs technicians inspect the door hook latch and calibrate or replace the interlock switches to resolve this safely.'
                     ],
                     [
                         'q' => 'Can you repair unresponsive touch buttons on a Samsung microwave?',
                         'a' => 'Yes. Unresponsive touch membranes are common due to kitchen steam and long-term switch contact wear. We replace the front membrane interface and inspect the motherboard ribbon connector to restore 100% responsiveness.'
                     ],
                     [
-                        'q' => 'How quickly can Essentechs service my Samsung microwave in Kochi?',
+                        'q' => 'How quickly can EssenTechs service my Samsung microwave in Kochi?',
                         'a' => 'We offer convenient same-day service visits across Kochi, Kakkanad, Ernakulam, and surrounding neighborhoods. Contact our dispatch desk at +91 97467 00889 to schedule a convenient time slot.'
                     ]
                 ]
@@ -101,14 +101,14 @@ class ApplianceCatalogService
                 'name' => 'LG',
                 'slug' => 'lg',
                 'meta_title' => 'LG Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Reliable LG microwave oven service and repair in Kochi by Essentechs. Repairing Smart Inverter magnetrons, NeoChef touch controls, charcoal heaters, and turntable faults.',
+                'meta_description' => 'Reliable LG microwave oven service and repair in Kochi by EssenTechs. Repairing Smart Inverter magnetrons, NeoChef touch controls, charcoal heaters, and turntable faults.',
                 'h1' => 'LG Microwave Oven Service & Repair',
                 'badge' => 'Specialized LG Microwave Care',
                 'hero_subtitle' => 'Expert maintenance, diagnostics, and repairs for LG NeoChef, Smart Inverter, Charcoal Lighting, and conventional microwave ovens.',
                 'intro_heading' => 'Precision Repairs for LG Smart Inverter & NeoChef Microwaves',
                 'intro_paragraphs' => [
                     'LG microwave ovens, particularly the NeoChef series, feature sophisticated Smart Inverter technology that provides precise temperature graduation for melting, defrosting, and uniform baking. Unlike traditional on/off cycle transformers, LG inverter power modules require specialized electronic troubleshooting to protect delicate microprocessors.',
-                    'At Essentechs, our engineers have deep expertise in handling LG proprietary heating assemblies, Charcoal Lighting Heaters™, and anti-bacterial EasyClean™ enamel cavities. We diagnose electrical faults accurately and restore your microwave with safety-certified components.'
+                    'At EssenTechs, our engineers have deep expertise in handling LG proprietary heating assemblies, Charcoal Lighting Heaters™, and anti-bacterial EasyClean™ enamel cavities. We diagnose electrical faults accurately and restore your microwave with safety-certified components.'
                 ],
                 'technologies' => [
                     'Smart Inverter Variable Output Technology',
@@ -179,7 +179,7 @@ class ApplianceCatalogService
                     ],
                     [
                         'q' => 'Is it safe to operate an LG microwave if the interior light bulb is blown?',
-                        'a' => 'While the heating functions remain operable, a blown bulb makes it hard to detect liquid boil-overs and waveguide sparking. Essentechs can replace your high-efficiency internal LED lamp during a routine service visit.'
+                        'a' => 'While the heating functions remain operable, a blown bulb makes it hard to detect liquid boil-overs and waveguide sparking. EssenTechs can replace your high-efficiency internal LED lamp during a routine service visit.'
                     ]
                 ]
             ],
@@ -195,7 +195,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Reliable Repairs for Heavy-Duty IFB Microwave Ovens',
                 'intro_paragraphs' => [
                     'IFB microwave ovens are renowned for their heavy-duty stainless steel cavities, oil-free baking modes, and sophisticated multi-stage cooking programs. With extensive usage in Indian culinary preparation, high-heat convection cycles and continuous steam can place significant thermal strain on heating coils, thermal limiters, and cooling blowers.',
-                    'Essentechs provides dependable, professional diagnostics and repair for IFB microwave models. Whether your unit suffers from heating drop-offs, turntable stalls, or PCB controller failure, our local technicians restore your oven to peak cooking efficiency.'
+                    'EssenTechs provides dependable, professional diagnostics and repair for IFB microwave models. Whether your unit suffers from heating drop-offs, turntable stalls, or PCB controller failure, our local technicians restore your oven to peak cooking efficiency.'
                 ],
                 'technologies' => [
                     'Multi-Stage Auto Cook Programs',
@@ -251,7 +251,7 @@ class ApplianceCatalogService
                     ],
                     [
                         'q' => 'Can you repair IFB microwave ovens with burnt smells?',
-                        'a' => 'Yes. A burnt smell during microwave operation often stems from food splatters burning on the mica sheet, arcing near the waveguide, or an overheating cooling fan motor. We recommend disconnecting power and calling Essentechs immediately.'
+                        'a' => 'Yes. A burnt smell during microwave operation often stems from food splatters burning on the mica sheet, arcing near the waveguide, or an overheating cooling fan motor. We recommend disconnecting power and calling EssenTechs immediately.'
                     ],
                     [
                         'q' => 'Do you service older IFB microwave models in Kochi?',
@@ -264,14 +264,14 @@ class ApplianceCatalogService
                 'name' => 'Electrolux',
                 'slug' => 'electrolux',
                 'meta_title' => 'Electrolux Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Fast, expert Electrolux microwave oven service in Kochi by Essentechs. Repairing European-engineered built-in and countertop microwave ovens with precision.',
+                'meta_description' => 'Fast, expert Electrolux microwave oven service in Kochi by EssenTechs. Repairing European-engineered built-in and countertop microwave ovens with precision.',
                 'h1' => 'Electrolux Microwave Oven Service & Repair',
                 'badge' => 'Premium Electrolux Microwave Service',
                 'hero_subtitle' => 'Specialized technician support for Electrolux countertop and built-in premium microwave ovens across Kochi.',
                 'intro_heading' => 'Expert Care for Electrolux Kitchen Appliances',
                 'intro_paragraphs' => [
                     'Electrolux microwave ovens combine Scandinavian minimalist design with advanced culinary precision. Many homes across Kochi feature built-in Electrolux microwave-oven combos, which require careful cabinet handling, precise ventilation clearances, and specialized board diagnostics when repairs are needed.',
-                    'Essentechs provides specialized maintenance for Electrolux appliances. Our technicians understand European electrical standards and calibrate electronic components with meticulous care.'
+                    'EssenTechs provides specialized maintenance for Electrolux appliances. Our technicians understand European electrical standards and calibrate electronic components with meticulous care.'
                 ],
                 'technologies' => [
                     'Built-in Flush Kitchen Cabinet Integration',
@@ -328,14 +328,14 @@ class ApplianceCatalogService
                 'name' => 'Bosch',
                 'slug' => 'bosch',
                 'meta_title' => 'Bosch Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'German-engineered Bosch microwave oven repair in Kochi by Essentechs. Specialized service for Series 2, 4, 6, and 8 built-in & freestanding microwaves.',
+                'meta_description' => 'German-engineered Bosch microwave oven repair in Kochi by EssenTechs. Specialized service for Series 2, 4, 6, and 8 built-in & freestanding microwaves.',
                 'h1' => 'Bosch Microwave Oven Service & Repair',
                 'badge' => 'Precision Bosch Appliance Service',
                 'hero_subtitle' => 'Expert diagnostic and repair services for Bosch Series 2, Series 4, Series 6, and Series 8 microwave ovens in Kochi.',
                 'intro_heading' => 'Engineered Precision for Bosch Microwave Ovens',
                 'intro_paragraphs' => [
                     'Bosch appliances are world-renowned for German engineering rigor, sophisticated AutoPilot cooking programs, and seamless flush cabinetry design. Bosch Series 4, 6, and 8 microwaves feature delicate electronic sensors, rotary dial encoders, and inverter magnetrons that demand exact technical procedures.',
-                    'Essentechs provides specialized troubleshooting for Bosch microwave ovens in Kochi. We treat your high-end appliance with the care it deserves, utilizing accurate diagnostic meters and OEM-grade replacement parts.'
+                    'EssenTechs provides specialized troubleshooting for Bosch microwave ovens in Kochi. We treat your high-end appliance with the care it deserves, utilizing accurate diagnostic meters and OEM-grade replacement parts.'
                 ],
                 'technologies' => [
                     'AutoPilot Pre-set Cooking Automation',
@@ -392,14 +392,14 @@ class ApplianceCatalogService
                 'name' => 'Godrej',
                 'slug' => 'godrej',
                 'meta_title' => 'Godrej Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Fast and affordable Godrej microwave oven service in Kochi by Essentechs. Repairing InstaCook convection ovens, magnetrons, heating elements, and turntables.',
+                'meta_description' => 'Fast and affordable Godrej microwave oven service in Kochi by EssenTechs. Repairing InstaCook convection ovens, magnetrons, heating elements, and turntables.',
                 'h1' => 'Godrej Microwave Oven Service & Repair',
                 'badge' => 'Affordable Godrej Microwave Care',
                 'hero_subtitle' => 'Reliable doorstep repair for Godrej InstaCook, convection, grill, and solo microwave ovens in Kochi and Ernakulam.',
                 'intro_heading' => 'Trusted Doorstep Service for Godrej Microwaves',
                 'intro_paragraphs' => [
                     'Godrej microwave ovens are popular in Indian households for their InstaCook menus, energy efficiency, and value-packed performance. However, regular culinary use with oily residues and voltage fluctuations can cause magnetron wear, door switch failure, or turntable motor burnout.',
-                    'Essentechs offers quick, budget-friendly repair solutions for all Godrej microwave models in Kochi. Our technicians arrive with the right tools to fix the problem promptly on the first visit.'
+                    'EssenTechs offers quick, budget-friendly repair solutions for all Godrej microwave models in Kochi. Our technicians arrive with the right tools to fix the problem promptly on the first visit.'
                 ],
                 'technologies' => [
                     'InstaCook Multi-Cuisine Auto Menus',
@@ -456,14 +456,14 @@ class ApplianceCatalogService
                 'name' => 'Onida',
                 'slug' => 'onida',
                 'meta_title' => 'Onida Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Prompt Onida microwave oven service in Kochi by Essentechs. Repairing Power Grill, Black Beauty, and convection microwave ovens at affordable prices.',
+                'meta_description' => 'Prompt Onida microwave oven service in Kochi by EssenTechs. Repairing Power Grill, Black Beauty, and convection microwave ovens at affordable prices.',
                 'h1' => 'Onida Microwave Oven Service & Repair',
                 'badge' => 'Dependable Onida Microwave Repair',
                 'hero_subtitle' => 'Cost-effective, reliable repairs for Onida convection, grill, and solo microwave ovens across Kochi.',
                 'intro_heading' => 'Practical Solutions for Onida Microwave Ovens',
                 'intro_paragraphs' => [
                     'Onida microwave ovens, including the Black Beauty and Power Grill series, are known for their sturdy construction and customized Indian cooking presets. As appliances age, mechanical door latch wear, thermal fuse failure, and magnetron emission drops are common symptoms.',
-                    'Essentechs provides experienced doorstep technicians across Kochi to diagnose and repair Onida microwaves quickly with genuine, compatible replacement components.'
+                    'EssenTechs provides experienced doorstep technicians across Kochi to diagnose and repair Onida microwaves quickly with genuine, compatible replacement components.'
                 ],
                 'technologies' => [
                     'Calorie Meter & Auto-Cook Menus',
@@ -508,14 +508,14 @@ class ApplianceCatalogService
                 'name' => 'Whirlpool',
                 'slug' => 'whirlpool',
                 'meta_title' => 'Whirlpool Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Expert Whirlpool microwave oven repair in Kochi by Essentechs. Servicing Magicook, 6th Sense, convection, and grill microwave ovens with original parts.',
+                'meta_description' => 'Expert Whirlpool microwave oven repair in Kochi by EssenTechs. Servicing Magicook, 6th Sense, convection, and grill microwave ovens with original parts.',
                 'h1' => 'Whirlpool Microwave Oven Service & Repair',
                 'badge' => 'Whirlpool Microwave Care Specialists',
                 'hero_subtitle' => 'Professional repair and servicing for Whirlpool Magicook, 6th Sense, Jet Chef, and standard countertop microwaves in Kochi.',
                 'intro_heading' => 'Advanced Care for Whirlpool 6th Sense Microwaves',
                 'intro_paragraphs' => [
                     'Whirlpool microwave ovens, featuring Magicook technology and 6th Sense weight-and-steam sensors, are built for versatile kitchen tasks. The integration of quartz grill elements, inverter controls, and precision baking cycles requires systematic electrical diagnostics when faults appear.',
-                    'Essentechs brings reliable diagnostic tools and skilled appliance technicians to your home in Kochi to repair Whirlpool microwaves swiftly and safely.'
+                    'EssenTechs brings reliable diagnostic tools and skilled appliance technicians to your home in Kochi to repair Whirlpool microwaves swiftly and safely.'
                 ],
                 'technologies' => [
                     '6th Sense Intelligent Weight & Steam Sensing',
@@ -573,14 +573,14 @@ class ApplianceCatalogService
                 'name' => 'Panasonic',
                 'slug' => 'panasonic',
                 'meta_title' => 'Panasonic Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Precision Panasonic microwave oven repair in Kochi by Essentechs. Experts in Inverter technology, Cyclonic Inverter, and convection microwave servicing.',
+                'meta_description' => 'Precision Panasonic microwave oven repair in Kochi by EssenTechs. Experts in Inverter technology, Cyclonic Inverter, and convection microwave servicing.',
                 'h1' => 'Panasonic Microwave Oven Service & Repair',
                 'badge' => 'Panasonic Inverter Microwave Experts',
                 'hero_subtitle' => 'High-precision troubleshooting and component repair for Panasonic Inverter, Cyclonic, and conventional microwave ovens in Kochi.',
                 'intro_heading' => 'Pioneers of Inverter Microwave Technology',
                 'intro_paragraphs' => [
                     'Panasonic is the global pioneer of Inverter microwave technology, replacing traditional transformers with lightweight solid-state inverter power boards that deliver constant linear power rather than pulse cycles. This provides superior defrosting and uniform reheating, but requires specialized expertise when inverter boards or 2M261 magnetrons fail.',
-                    'Essentechs technicians are trained in the nuances of Panasonic inverter circuit boards, cyclonic wave delivery, and Genius Sensor diagnostics across Kochi and Ernakulam.'
+                    'EssenTechs technicians are trained in the nuances of Panasonic inverter circuit boards, cyclonic wave delivery, and Genius Sensor diagnostics across Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'Patented Panasonic Inverter Power Module',
@@ -625,7 +625,7 @@ class ApplianceCatalogService
                 'faqs' => [
                     [
                         'q' => 'What does error code H97 or H98 mean on a Panasonic microwave?',
-                        'a' => 'H97/H98 is a classic Panasonic inverter error. It indicates the control board is not receiving the expected high-voltage feedback signal from the inverter power supply or the magnetron is drawing excessive current. Essentechs specializes in resolving this exact fault.'
+                        'a' => 'H97/H98 is a classic Panasonic inverter error. It indicates the control board is not receiving the expected high-voltage feedback signal from the inverter power supply or the magnetron is drawing excessive current. EssenTechs specializes in resolving this exact fault.'
                     ],
                     [
                         'q' => 'Can flatbed Panasonic microwaves with no turntable be repaired?',
@@ -638,14 +638,14 @@ class ApplianceCatalogService
                 'name' => 'Videocon',
                 'slug' => 'videocon',
                 'meta_title' => 'Videocon Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Fast, affordable Videocon microwave oven repair in Kochi by Essentechs. Servicing classic grill and convection models with dependable parts.',
+                'meta_description' => 'Fast, affordable Videocon microwave oven repair in Kochi by EssenTechs. Servicing classic grill and convection models with dependable parts.',
                 'h1' => 'Videocon Microwave Oven Service & Repair',
                 'badge' => 'Reliable Videocon Microwave Support',
                 'hero_subtitle' => 'Economical and prompt doorstep service for Videocon solo, grill, and convection microwave ovens in Kochi.',
                 'intro_heading' => 'Dependable Service for Videocon Microwave Ovens',
                 'intro_paragraphs' => [
                     'Videocon microwave ovens were built with robust mechanical components that remain in use in many households. When experiencing component aging, issues like worn door switches, diode burnout, or turntable coupler slippage are easily repairable.',
-                    'Essentechs provides cost-effective repairs for Videocon microwave owners, extending the operating life of your trusty appliance without requiring premature replacement.'
+                    'EssenTechs provides cost-effective repairs for Videocon microwave owners, extending the operating life of your trusty appliance without requiring premature replacement.'
                 ],
                 'technologies' => [
                     'Heavy-Duty Step-Down High Voltage Transformer',
@@ -689,14 +689,14 @@ class ApplianceCatalogService
                 'name' => 'Sanyo',
                 'slug' => 'sanyo',
                 'meta_title' => 'Sanyo Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Dedicated Sanyo microwave oven repair in Kochi by Essentechs. Fast resolution for heating failures, timer issues, and electrical faults.',
+                'meta_description' => 'Dedicated Sanyo microwave oven repair in Kochi by EssenTechs. Fast resolution for heating failures, timer issues, and electrical faults.',
                 'h1' => 'Sanyo Microwave Oven Service & Repair',
                 'badge' => 'Sanyo Microwave Service Specialists',
                 'hero_subtitle' => 'Quality diagnostic and repair solutions for Sanyo microwave ovens throughout Kochi and Ernakulam.',
                 'intro_heading' => 'Expert Repairs for Sanyo Microwave Appliances',
                 'intro_paragraphs' => [
                     'Sanyo appliances feature classic Japanese design principles focused on durable materials and reliable cooking cycles. While long-lasting, heavy kitchen usage over years can lead to capacitor leakage, heating element fatigue, or door switch misalignments.',
-                    'Essentechs offers comprehensive diagnostic and restorative repairs for Sanyo microwave ovens in Kochi, ensuring safe operation and optimal heating efficiency.'
+                    'EssenTechs offers comprehensive diagnostic and restorative repairs for Sanyo microwave ovens in Kochi, ensuring safe operation and optimal heating efficiency.'
                 ],
                 'technologies' => [
                     'Multi-Mode Microwave Heating',
@@ -731,7 +731,7 @@ class ApplianceCatalogService
                 'faqs' => [
                     [
                         'q' => 'Is it safe to use a microwave that makes a loud humming sound?',
-                        'a' => 'A slight low hum is normal, but a loud, strained buzzing often indicates that the high-voltage diode is shorted or the transformer is under excessive load. You should discontinue use and have Essentechs inspect it.'
+                        'a' => 'A slight low hum is normal, but a loud, strained buzzing often indicates that the high-voltage diode is shorted or the transformer is under excessive load. You should discontinue use and have EssenTechs inspect it.'
                     ]
                 ]
             ],
@@ -740,14 +740,14 @@ class ApplianceCatalogService
                 'name' => 'Siemens',
                 'slug' => 'siemens',
                 'meta_title' => 'Siemens Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Expert Siemens built-in & freestanding microwave oven repair in Kochi by Essentechs. Servicing iQ300, iQ500, and iQ700 models with premium care.',
+                'meta_description' => 'Expert Siemens built-in & freestanding microwave oven repair in Kochi by EssenTechs. Servicing iQ300, iQ500, and iQ700 models with premium care.',
                 'h1' => 'Siemens Microwave Oven Service & Repair',
                 'badge' => 'Siemens Built-In Microwave Care',
                 'hero_subtitle' => 'Precision troubleshooting and component repair for Siemens iQ300, iQ500, and iQ700 built-in kitchen microwave ovens in Kochi.',
                 'intro_heading' => 'Sophisticated Diagnostics for Siemens Built-In Microwaves',
                 'intro_paragraphs' => [
                     'Siemens iQ-series built-in microwave ovens represent the peak of modern kitchen luxury, featuring cookControl Plus automation, TFT touch displays, and flush motorized door architecture. Troubleshooting these high-precision German appliances requires specialized technical knowledge to avoid damage to expensive electronic modules.',
-                    'Essentechs provides specialized on-site repair for Siemens microwave ovens in Kochi. Our engineers handle built-in cabinetry safely and calibrate sensors and inverter components to original factory specifications.'
+                    'EssenTechs provides specialized on-site repair for Siemens microwave ovens in Kochi. Our engineers handle built-in cabinetry safely and calibrate sensors and inverter components to original factory specifications.'
                 ],
                 'technologies' => [
                     'Siemens cookControl Plus Intelligent Automation',
@@ -804,14 +804,14 @@ class ApplianceCatalogService
                 'name' => 'Prestige',
                 'slug' => 'prestige',
                 'meta_title' => 'Prestige Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Fast Prestige microwave oven repair in Kochi by Essentechs. Quality service for solo, grill, and convection microwaves with doorstep support.',
+                'meta_description' => 'Fast Prestige microwave oven repair in Kochi by EssenTechs. Quality service for solo, grill, and convection microwaves with doorstep support.',
                 'h1' => 'Prestige Microwave Oven Service & Repair',
                 'badge' => 'Affordable Prestige Microwave Repair',
                 'hero_subtitle' => 'Reliable, cost-effective doorstep repairs for Prestige microwave ovens across Kochi and Ernakulam.',
                 'intro_heading' => 'Practical Kitchen Repairs for Prestige Microwaves',
                 'intro_paragraphs' => [
                     'Prestige is a staple brand in Indian kitchens, offering value-focused microwave ovens with presets for daily Indian meals. When issues like turntable stops, loss of heating, or keyboard malfunctions occur, prompt local repair restores your daily cooking routine.',
-                    'Essentechs provides swift doorstep servicing for Prestige microwave ovens in Kochi, utilizing reliable parts to keep repair costs economical.'
+                    'EssenTechs provides swift doorstep servicing for Prestige microwave ovens in Kochi, utilizing reliable parts to keep repair costs economical.'
                 ],
                 'technologies' => [
                     'Indian Cooking Auto Menus',
@@ -846,7 +846,7 @@ class ApplianceCatalogService
                 'faqs' => [
                     [
                         'q' => 'Why does my Prestige microwave turn on as soon as I plug it in?',
-                        'a' => 'This dangerous symptom occurs when a power relay on the control board gets welded in the closed position due to electrical arcing. Disconnect the wall plug immediately and call Essentechs for a relay replacement.'
+                        'a' => 'This dangerous symptom occurs when a power relay on the control board gets welded in the closed position due to electrical arcing. Disconnect the wall plug immediately and call EssenTechs for a relay replacement.'
                     ]
                 ]
             ],
@@ -855,14 +855,14 @@ class ApplianceCatalogService
                 'name' => 'Haier',
                 'slug' => 'haier',
                 'meta_title' => 'Haier Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Reliable Haier microwave oven service in Kochi by Essentechs. Repairing convection, grill, and solo models with quick turnaround.',
+                'meta_description' => 'Reliable Haier microwave oven service in Kochi by EssenTechs. Repairing convection, grill, and solo models with quick turnaround.',
                 'h1' => 'Haier Microwave Oven Service & Repair',
                 'badge' => 'Certified Haier Microwave Care',
                 'hero_subtitle' => 'Professional diagnostics and repair for Haier solo, grill, and convection microwave ovens in Kochi.',
                 'intro_heading' => 'Efficient Service for Haier Microwave Ovens',
                 'intro_paragraphs' => [
                     'Haier microwave ovens offer smart pre-programmed recipes, stainless steel cavities, and reliable cooking features. With extensive heating cycles, magnetron diodes, cooling blowers, or touch membrane keys may wear out over time.',
-                    'Essentechs offers fast, transparent diagnostic visits and repair services for Haier microwave ovens throughout Kochi and Ernakulam.'
+                    'EssenTechs offers fast, transparent diagnostic visits and repair services for Haier microwave ovens throughout Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'Haier Multi-Stage Cooking Control',
@@ -896,7 +896,7 @@ class ApplianceCatalogService
                 ],
                 'faqs' => [
                     [
-                        'q' => 'Can Essentechs fix a Haier microwave that beeps but will not start heating?',
+                        'q' => 'Can EssenTechs fix a Haier microwave that beeps but will not start heating?',
                         'a' => 'Yes. That symptom almost always points to an open door interlock switch that signals the microcomputer that the door is still ajar for safety. We replace the faulty switch at your home.'
                     ]
                 ]
@@ -906,14 +906,14 @@ class ApplianceCatalogService
                 'name' => 'Morphy Richards',
                 'slug' => 'morphy-richards',
                 'meta_title' => 'Morphy Richards Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Expert Morphy Richards microwave oven service in Kochi by Essentechs. Servicing Europa, Salute, and convection models with precision.',
+                'meta_description' => 'Expert Morphy Richards microwave oven service in Kochi by EssenTechs. Servicing Europa, Salute, and convection models with precision.',
                 'h1' => 'Morphy Richards Microwave Oven Service & Repair',
                 'badge' => 'Morphy Richards Specialists',
                 'hero_subtitle' => 'Comprehensive repair and maintenance for Morphy Richards convection, grill, and solo microwave ovens in Kochi.',
                 'intro_heading' => 'Restoring Morphy Richards Microwave Ovens',
                 'intro_paragraphs' => [
                     'Morphy Richards microwave ovens, such as the Europa and Salute series, are beloved for their mirror-glass doors, tactile jog controls, and powerful convection baking. High-temperature baking cycles can eventually fatigue convection fan motors, quartz elements, and thermal fuses.',
-                    'Essentechs provides skilled technician visits across Kochi to service Morphy Richards microwave ovens, restoring crisp baking and fast microwave reheating performance.'
+                    'EssenTechs provides skilled technician visits across Kochi to service Morphy Richards microwave ovens, restoring crisp baking and fast microwave reheating performance.'
                 ],
                 'technologies' => [
                     'Mirror-Finish Glass Door Architecture',
@@ -966,14 +966,14 @@ class ApplianceCatalogService
                 'name' => 'Daikin',
                 'slug' => 'daikin',
                 'meta_title' => 'Daikin AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Daikin AC repair and service in Kochi by Essentechs. Fast resolution for Neo Swing Inverter compressor faults, E4/U4 error codes, and gas charging.',
+                'meta_description' => 'Expert Daikin AC repair and service in Kochi by EssenTechs. Fast resolution for Neo Swing Inverter compressor faults, E4/U4 error codes, and gas charging.',
                 'h1' => 'Daikin AC Service & Repair',
                 'badge' => 'Specialized Daikin AC Support',
                 'hero_subtitle' => 'Reliable diagnostic, repair, gas charging, and routine maintenance solutions for Daikin split, inverter, and cassette air conditioners across Kochi.',
                 'intro_heading' => 'Expert Solutions for Daikin Streamer & Inverter ACs',
                 'intro_paragraphs' => [
                     'Daikin air conditioners are celebrated for their patented Neo Swing inverter compressors, PM2.5 air purification filters, and Coanda airflow technology. Engineered to provide silent operation and superior humidity control in coastal climates, these advanced Japanese cooling systems require trained technicians for PCB and inverter circuit troubleshooting.',
-                    'Essentechs provides specialized on-site diagnostic and repair services for Daikin AC owners across Kochi, Kakkanad, and Ernakulam. Our certified technicians use precision digital gauges, inverter drive analyzers, and genuine components to restore factory cooling performance.'
+                    'EssenTechs provides specialized on-site diagnostic and repair services for Daikin AC owners across Kochi, Kakkanad, and Ernakulam. Our certified technicians use precision digital gauges, inverter drive analyzers, and genuine components to restore factory cooling performance.'
                 ],
                 'technologies' => [
                     'Neo Swing Inverter Compressor Technology',
@@ -1038,14 +1038,14 @@ class ApplianceCatalogService
                 'name' => 'Voltas',
                 'slug' => 'voltas',
                 'meta_title' => 'Voltas AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Voltas AC repair and service in Kochi by Essentechs. Prompt doorstep assistance for All-Weather split & window ACs, cooling issues, E6 errors, and gas filling.',
+                'meta_description' => 'Expert Voltas AC repair and service in Kochi by EssenTechs. Prompt doorstep assistance for All-Weather split & window ACs, cooling issues, E6 errors, and gas filling.',
                 'h1' => 'Voltas AC Service & Repair',
                 'badge' => 'Specialized Voltas AC Support',
                 'hero_subtitle' => 'Doorstep diagnostic, repair, gas charging, and routine maintenance solutions for Voltas split, window, and adjustable inverter air conditioners across Kochi.',
                 'intro_heading' => 'Reliable Repairs for Voltas All-Weather Air Conditioners',
                 'intro_paragraphs' => [
                     'Voltas air conditioners, backed by Tata engineering, are celebrated across India for robust cooling under high ambient conditions (up to 52°C), All-Star Inverter technology, and 100% copper condenser tubing. High humidity in coastal Kerala can cause sensor drifts and condensate line blocks over extended cooling seasons.',
-                    'Essentechs provides specialized on-site diagnostic and maintenance services for Voltas AC owners throughout Kochi, Ernakulam, and Kakkanad. Our technicians carry diagnostic multimeters, original capacitors, sensors, and vacuum pumps for fast, reliable repair.'
+                    'EssenTechs provides specialized on-site diagnostic and maintenance services for Voltas AC owners throughout Kochi, Ernakulam, and Kakkanad. Our technicians carry diagnostic multimeters, original capacitors, sensors, and vacuum pumps for fast, reliable repair.'
                 ],
                 'technologies' => [
                     'Adjustable Inverter Dual Mode Tonnage Logic',
@@ -1110,14 +1110,14 @@ class ApplianceCatalogService
                 'name' => 'Blue Star',
                 'slug' => 'blue-star',
                 'meta_title' => 'Blue Star AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Blue Star AC repair and service in Kochi by Essentechs. Fast resolution for Precision Inverter split ACs, EC errors, gas refilling, and PCB board servicing.',
+                'meta_description' => 'Expert Blue Star AC repair and service in Kochi by EssenTechs. Fast resolution for Precision Inverter split ACs, EC errors, gas refilling, and PCB board servicing.',
                 'h1' => 'Blue Star AC Service & Repair',
                 'badge' => 'Specialized Blue Star AC Support',
                 'hero_subtitle' => 'Reliable diagnostic, repair, gas charging, and routine maintenance solutions for Blue Star split, window, and commercial cassette ACs across Kochi.',
                 'intro_heading' => 'Engineered Precision for Blue Star Air Conditioners',
                 'intro_paragraphs' => [
                     'Blue Star air conditioners are renowned for heavy-duty industrial precision, Precision Inverter technology, acoustic insulation jackets, and anti-corrosive hydrophilic blue fins. Designed for harsh tropical operation, regular maintenance is essential to prevent PCB communication faults and coil oxidation.',
-                    'Essentechs provides specialized on-site diagnostic and repair services for Blue Star AC owners across Kochi, Kakkanad, and Ernakulam. Our certified HVAC technicians restore peak efficiency and optimal cooling performance.'
+                    'EssenTechs provides specialized on-site diagnostic and repair services for Blue Star AC owners across Kochi, Kakkanad, and Ernakulam. Our certified HVAC technicians restore peak efficiency and optimal cooling performance.'
                 ],
                 'technologies' => [
                     'Precision Cooling Dual Rotor Inverter Technology',
@@ -1171,14 +1171,14 @@ class ApplianceCatalogService
                 'name' => 'LG',
                 'slug' => 'lg',
                 'meta_title' => 'LG AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert LG AC repair and service in Kochi by Essentechs. Fast resolution for LG DUAL Inverter ACs, CH error codes, gas charging, and Ocean Black Fin maintenance.',
+                'meta_description' => 'Expert LG AC repair and service in Kochi by EssenTechs. Fast resolution for LG DUAL Inverter ACs, CH error codes, gas charging, and Ocean Black Fin maintenance.',
                 'h1' => 'LG AC Service & Repair',
                 'badge' => 'Specialized LG AC Support',
                 'hero_subtitle' => 'Professional diagnostic, component-level repair, and maintenance for LG DUAL Inverter split, window, and commercial ACs across Kochi.',
                 'intro_heading' => 'Comprehensive Repairs for LG DUAL Inverter Air Conditioners',
                 'intro_paragraphs' => [
                     'LG air conditioners featuring DUAL Inverter Compressors with twin rotators offer high cooling capacity, silent operation, and Ocean Black Fin anti-corrosion protection. However, in coastal Kochi, electronic circuit boards and sensors can still experience humidity stress and voltage fluctuation issues.',
-                    'Essentechs provides specialized on-site diagnostic and repair services for LG AC owners across Kochi, Kakkanad, and Ernakulam. Our certified HVAC specialists troubleshoot PCB inverter modules, BLDC fan motors, and refrigerant lines safely.'
+                    'EssenTechs provides specialized on-site diagnostic and repair services for LG AC owners across Kochi, Kakkanad, and Ernakulam. Our certified HVAC specialists troubleshoot PCB inverter modules, BLDC fan motors, and refrigerant lines safely.'
                 ],
                 'technologies' => [
                     'DUAL Inverter Compressor with Twin Rotator',
@@ -1232,14 +1232,14 @@ class ApplianceCatalogService
                 'name' => 'Samsung',
                 'slug' => 'samsung',
                 'meta_title' => 'Samsung AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Samsung AC repair and service in Kochi by Essentechs. Fast resolution for WindFree™ cooling, Digital Inverter faults, E1/C1 error codes, and gas refilling.',
+                'meta_description' => 'Expert Samsung AC repair and service in Kochi by EssenTechs. Fast resolution for WindFree™ cooling, Digital Inverter faults, E1/C1 error codes, and gas refilling.',
                 'h1' => 'Samsung AC Service & Repair',
                 'badge' => 'Specialized Samsung AC Support',
                 'hero_subtitle' => 'Professional diagnostic, repair, gas charging, and routine maintenance solutions for Samsung WindFree™ and Digital Inverter air conditioners across Kochi.',
                 'intro_heading' => 'Specialized Diagnostics for Samsung WindFree™ & Inverter ACs',
                 'intro_paragraphs' => [
                     'Samsung air conditioners are celebrated for their WindFree™ micro-hole cooling technology, Digital Inverter Boost compressors, and DuraFin+ corrosion-resistant coils. When intricate electronic controllers or motorized louvers face wear or electrical anomalies, expert diagnosis ensures long-lasting operation.',
-                    'Essentechs provides specialized on-site diagnostic and maintenance services for Samsung AC owners across Kochi, Kakkanad, and Ernakulam. Our certified technicians carry diagnostic scanners and OEM-compatible components for prompt, reliable service.'
+                    'EssenTechs provides specialized on-site diagnostic and maintenance services for Samsung AC owners across Kochi, Kakkanad, and Ernakulam. Our certified technicians carry diagnostic scanners and OEM-compatible components for prompt, reliable service.'
                 ],
                 'technologies' => [
                     'WindFree™ Micro-Hole Still Air Cooling',
@@ -1293,14 +1293,14 @@ class ApplianceCatalogService
                 'name' => 'Hitachi',
                 'slug' => 'hitachi',
                 'meta_title' => 'Hitachi AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Hitachi AC repair and service in Kochi by Essentechs. Fast resolution for Expandable Inverter faults, cooling loss, gas leaks, and sensor error codes.',
+                'meta_description' => 'Expert Hitachi AC repair and service in Kochi by EssenTechs. Fast resolution for Expandable Inverter faults, cooling loss, gas leaks, and sensor error codes.',
                 'h1' => 'Hitachi AC Service & Repair',
                 'badge' => 'Specialized Hitachi AC Support',
                 'hero_subtitle' => 'Reliable diagnostic, repair, gas charging, and routine maintenance solutions for Hitachi split and window air conditioners across Kochi.',
                 'intro_heading' => 'Precision Repairs for Hitachi Expandable Inverter ACs',
                 'intro_paragraphs' => [
                     'Hitachi air conditioners are celebrated for their tropical performance, Expandable Inverter technology, and auto-coil cleaning mechanisms (FrostWash™). Engineered to withstand extreme tropical temperatures, these precision cooling systems rely on multi-sensor communication between indoor and outdoor inverter PCB modules.',
-                    'Essentechs provides specialized on-site diagnostic and repair services for Hitachi AC owners across Kochi and Ernakulam. Our technicians use digital manifold gauges, nitrogen pressure testing, and advanced inverter motor testers to troubleshoot cooling failures, compressor trips, and refrigerant leaks cleanly.'
+                    'EssenTechs provides specialized on-site diagnostic and repair services for Hitachi AC owners across Kochi and Ernakulam. Our technicians use digital manifold gauges, nitrogen pressure testing, and advanced inverter motor testers to troubleshoot cooling failures, compressor trips, and refrigerant leaks cleanly.'
                 ],
                 'technologies' => [
                     'Expandable Inverter Variable Tonnage Technology',
@@ -1360,7 +1360,7 @@ class ApplianceCatalogService
                         'a' => 'Due to Kochi’s coastal humidity and airborne salinity, we recommend a routine filter clean every 4–6 weeks and a professional high-pressure jet service every 4–6 months to prevent copper coil corrosion and ensure peak energy efficiency.'
                     ],
                     [
-                        'q' => 'Does Essentechs provide genuine refrigerant refilling for Hitachi ACs?',
+                        'q' => 'Does EssenTechs provide genuine refrigerant refilling for Hitachi ACs?',
                         'a' => 'Yes. We only use pure, virgin R32 and R410A refrigerants with calibrated digital scales and vacuum evacuation to ensure manufacturer-specified pressure levels and avoid compressor burnout.'
                     ],
                     [
@@ -1374,14 +1374,14 @@ class ApplianceCatalogService
                 'name' => 'Carrier',
                 'slug' => 'carrier',
                 'meta_title' => 'Carrier AC Service & Repair | Essentechs',
-                'meta_description' => 'Dependable Carrier AC service and repair in Kochi by Essentechs. Specialists in Flexicool Inverter split ACs, gas charging, blower cleaning, and PCB repair.',
+                'meta_description' => 'Dependable Carrier AC service and repair in Kochi by EssenTechs. Specialists in Flexicool Inverter split ACs, gas charging, blower cleaning, and PCB repair.',
                 'h1' => 'Carrier AC Service & Repair',
                 'badge' => 'Carrier Cooling Specialists',
                 'hero_subtitle' => 'Expert maintenance, emergency repair, and deep jet cleaning for Carrier residential and commercial air conditioners in Kochi.',
                 'intro_heading' => 'Trusted Cooling Solutions for Carrier Air Conditioners',
                 'intro_paragraphs' => [
                     'Carrier is the original inventor of modern air conditioning, known for robust engineering, Flexicool multi-tonnage modulation, and Insta-Cool turbo cooling modes. Carrier systems are designed to operate under severe voltage fluctuations and humid coastal environments.',
-                    'At Essentechs, our certified AC technicians provide comprehensive diagnostics, leak detection, and maintenance for Carrier split and window units. We ensure your AC delivers crisp, dehumidified cooling while conserving electricity.'
+                    'At EssenTechs, our certified AC technicians provide comprehensive diagnostics, leak detection, and maintenance for Carrier split and window units. We ensure your AC delivers crisp, dehumidified cooling while conserving electricity.'
                 ],
                 'technologies' => [
                     'Flexicool 6-in-1 Inverter Capacity Tonnage Control',
@@ -1433,10 +1433,10 @@ class ApplianceCatalogService
                 'faqs' => [
                     [
                         'q' => 'Why is ice forming on the copper pipes of my Carrier AC?',
-                        'a' => 'Ice on the smaller (discharge) pipe usually points to low refrigerant gas due to a slow leak. Ice on the larger (suction) pipe or indoor evaporator coil often indicates choked air filters or a dead blower motor. Essentechs technicians diagnose the exact cause.'
+                        'a' => 'Ice on the smaller (discharge) pipe usually points to low refrigerant gas due to a slow leak. Ice on the larger (suction) pipe or indoor evaporator coil often indicates choked air filters or a dead blower motor. EssenTechs technicians diagnose the exact cause.'
                     ],
                     [
-                        'q' => 'What is included in an Essentechs Carrier AC jet service?',
+                        'q' => 'What is included in an EssenTechs Carrier AC jet service?',
                         'a' => 'Our jet service includes complete dismantling of the front casing, high-pressure foam and water jet cleaning of the evaporator coil, cross-flow blower cleaning, outdoor condenser coil jet spray, drain tray clearing, and electrical terminal inspection.'
                     ],
                     [
@@ -1450,14 +1450,14 @@ class ApplianceCatalogService
                 'name' => 'Panasonic',
                 'slug' => 'panasonic',
                 'meta_title' => 'Panasonic AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Panasonic AC service in Kochi by Essentechs. Repairing Miraie smart IoT ACs, nanoe-X air purification, inverter PCBs, and refrigerant leaks.',
+                'meta_description' => 'Expert Panasonic AC service in Kochi by EssenTechs. Repairing Miraie smart IoT ACs, nanoe-X air purification, inverter PCBs, and refrigerant leaks.',
                 'h1' => 'Panasonic AC Service & Repair',
                 'badge' => 'Panasonic AC Smart Care',
                 'hero_subtitle' => 'Professional maintenance and electronic diagnostics for Panasonic Miraie IoT, Inverter, and nanoe™ split AC systems across Kochi.',
                 'intro_heading' => 'Smart Diagnostics for Panasonic Miraie & nanoe-X ACs',
                 'intro_paragraphs' => [
                     'Panasonic air conditioners are advanced climate systems featuring Miraie IoT smart connectivity, twin-cool inverter compressors, and nanoe-X hydroxyl radical air purification. Their sophisticated indoor control boards communicate wirelessly with mobile apps while actively balancing humidity and cooling output.',
-                    'Essentechs provides specialized technician visits for Panasonic ACs in Kochi. We resolve IoT connectivity drops, twin-rotary inverter drive errors, and sensor communication anomalies quickly and accurately.'
+                    'EssenTechs provides specialized technician visits for Panasonic ACs in Kochi. We resolve IoT connectivity drops, twin-rotary inverter drive errors, and sensor communication anomalies quickly and accurately.'
                 ],
                 'technologies' => [
                     'Miraie Smart IoT App & Voice Control Integration',
@@ -1505,7 +1505,7 @@ class ApplianceCatalogService
                         'a' => 'H11 is an indoor/outdoor communication error. The two microprocessors are not exchanging data. This is typically caused by corroded terminal wiring, a blown communication fuse, or a damaged outdoor inverter PCB. We carry diagnostic gear to trace the fault.'
                     ],
                     [
-                        'q' => 'How does Essentechs eliminate musty smells from Panasonic ACs?',
+                        'q' => 'How does EssenTechs eliminate musty smells from Panasonic ACs?',
                         'a' => 'We use specialized HVAC anti-fungal foam cleaners that break down organic bio-film trapped between aluminum cooling fins, followed by a high-pressure flush that leaves your room air fresh and hygienic.'
                     ]
                 ]
@@ -1515,14 +1515,14 @@ class ApplianceCatalogService
                 'name' => 'Godrej',
                 'slug' => 'godrej',
                 'meta_title' => 'Godrej AC Service & Repair | Essentechs',
-                'meta_description' => 'Affordable and reliable Godrej AC repair in Kochi by Essentechs. Servicing 5-in-1 Convertible Inverter ACs, gas leakage, coil cleaning, and compressor faults.',
+                'meta_description' => 'Affordable and reliable Godrej AC repair in Kochi by EssenTechs. Servicing 5-in-1 Convertible Inverter ACs, gas leakage, coil cleaning, and compressor faults.',
                 'h1' => 'Godrej AC Service & Repair',
                 'badge' => 'Reliable Godrej AC Care',
                 'hero_subtitle' => 'Doorstep repair and preventive maintenance for Godrej 5-in-1 convertible, inverter, and window air conditioners across Kochi.',
                 'intro_heading' => 'Practical & Eco-Friendly Godrej AC Repairs',
                 'intro_paragraphs' => [
                     'Godrej is known for introducing eco-friendly green refrigerants (R290 and R32) and durable 100% copper condenser systems designed for Indian power conditions. With heavy monsoonal humidity and coastal air in Kochi, routine servicing is essential to protect cooling fins and prevent condensate pan blockages.',
-                    'Essentechs offers fast, budget-conscious repair and servicing for Godrej air conditioners in Kochi. Our skilled technicians handle all electrical and refrigeration components safely.'
+                    'EssenTechs offers fast, budget-conscious repair and servicing for Godrej air conditioners in Kochi. Our skilled technicians handle all electrical and refrigeration components safely.'
                 ],
                 'technologies' => [
                     '5-in-1 Convertible Flexible Cooling Technology',
@@ -1569,14 +1569,14 @@ class ApplianceCatalogService
                 'name' => 'Haier',
                 'slug' => 'haier',
                 'meta_title' => 'Haier AC Service & Repair | Essentechs',
-                'meta_description' => 'Fast Haier AC service and repair in Kochi by Essentechs. Experts in Triple Inverter Plus, Self-Clean technology, PCB diagnostics, and gas charging.',
+                'meta_description' => 'Fast Haier AC service and repair in Kochi by EssenTechs. Experts in Triple Inverter Plus, Self-Clean technology, PCB diagnostics, and gas charging.',
                 'h1' => 'Haier AC Service & Repair',
                 'badge' => 'Haier Certified AC Care',
                 'hero_subtitle' => 'Doorstep repair, Self-Clean maintenance, and electronic servicing for Haier Triple Inverter and split ACs in Kochi.',
                 'intro_heading' => 'Expert Servicing for Haier Triple Inverter ACs',
                 'intro_paragraphs' => [
                     'Haier air conditioners feature Triple Inverter Plus architecture that combines TLFM, PID, and A-PAM inverter controls to achieve rapid cooling with low energy draw. Their patented Self-Clean technology freezes moisture on the evaporator to wash away dirt.',
-                    'Essentechs provides specialized technician visits across Kochi for Haier ACs. We resolve Self-Clean error codes, PCB communication faults, and gas leakage issues with reliable parts and professional care.'
+                    'EssenTechs provides specialized technician visits across Kochi for Haier ACs. We resolve Self-Clean error codes, PCB communication faults, and gas leakage issues with reliable parts and professional care.'
                 ],
                 'technologies' => [
                     'Triple Inverter Plus (TLFM, PID & A-PAM Modulation)',
@@ -1614,7 +1614,7 @@ class ApplianceCatalogService
                 'faqs' => [
                     [
                         'q' => 'What does error code E7 mean on my Haier AC?',
-                        'a' => 'E7 is an electronic communication error between the indoor and outdoor control boards. This commonly happens after heavy thunderstorms or voltage spikes. Essentechs technicians diagnose the communication rail and repair the affected PCB.'
+                        'a' => 'E7 is an electronic communication error between the indoor and outdoor control boards. This commonly happens after heavy thunderstorms or voltage spikes. EssenTechs technicians diagnose the communication rail and repair the affected PCB.'
                     ]
                 ]
             ],
@@ -1623,14 +1623,14 @@ class ApplianceCatalogService
                 'name' => 'Whirlpool',
                 'slug' => 'whirlpool',
                 'meta_title' => 'Whirlpool AC Service & Repair | Essentechs',
-                'meta_description' => 'Reliable Whirlpool AC service in Kochi by Essentechs. Servicing 6th Sense IntelliComfort, 4-in-1 convertible, and Magicool ACs with fast doorstep support.',
+                'meta_description' => 'Reliable Whirlpool AC service in Kochi by EssenTechs. Servicing 6th Sense IntelliComfort, 4-in-1 convertible, and Magicool ACs with fast doorstep support.',
                 'h1' => 'Whirlpool AC Service & Repair',
                 'badge' => 'Whirlpool AC Service Care',
                 'hero_subtitle' => 'Comprehensive diagnostics, coil deep-wash, and component repair for Whirlpool 6th Sense and split ACs in Kochi.',
                 'intro_heading' => 'Smart Cooling Repairs for Whirlpool Air Conditioners',
                 'intro_paragraphs' => [
                     'Whirlpool air conditioners utilize 6th Sense IntelliComfort sensors to automatically regulate temperature and humidity based on ambient room conditions. Featuring Turbo Cool modes and 100% copper condensers, these systems require precise sensor feedback and clean coil airflow to operate at peak efficiency.',
-                    'Essentechs provides expert diagnostic visits for Whirlpool AC owners in Kochi, addressing sensor calibration, gas leaks, and electronic board failures with safety and precision.'
+                    'EssenTechs provides expert diagnostic visits for Whirlpool AC owners in Kochi, addressing sensor calibration, gas leaks, and electronic board failures with safety and precision.'
                 ],
                 'technologies' => [
                     '6th Sense IntelliComfort Climate Control Technology',
@@ -1668,7 +1668,7 @@ class ApplianceCatalogService
                 'faqs' => [
                     [
                         'q' => 'Why is my Whirlpool AC not responding to the remote control?',
-                        'a' => 'If fresh batteries don’t resolve it, the infrared sensor receiver diode on the front display board may have failed or corroded due to humidity. Essentechs can replace the sensor module on-site.'
+                        'a' => 'If fresh batteries don’t resolve it, the infrared sensor receiver diode on the front display board may have failed or corroded due to humidity. EssenTechs can replace the sensor module on-site.'
                     ]
                 ]
             ],
@@ -1677,14 +1677,14 @@ class ApplianceCatalogService
                 'name' => 'Lloyd',
                 'slug' => 'lloyd',
                 'meta_title' => 'Lloyd AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Lloyd AC service and repair in Kochi by Essentechs. Servicing Havells Lloyd Inverter ACs, Golden Fin coils, gas leaks, and PCB faults.',
+                'meta_description' => 'Expert Lloyd AC service and repair in Kochi by EssenTechs. Servicing Havells Lloyd Inverter ACs, Golden Fin coils, gas leaks, and PCB faults.',
                 'h1' => 'Lloyd AC Service & Repair',
                 'badge' => 'Lloyd AC Care Specialists',
                 'hero_subtitle' => 'Professional doorstep repair, jet maintenance, and gas charging for Lloyd Havells split and window ACs in Kochi.',
                 'intro_heading' => 'Dependable Service for Lloyd (Havells) Air Conditioners',
                 'intro_paragraphs' => [
                     'Lloyd, a brand of Havells, has emerged as a premier air conditioning choice in India with Golden Fin corrosion protection, 4-way swing distribution, and rapid cooling down to 18°C. Built to withstand tropical coastal conditions, keeping coils clean and ensuring tight electrical terminations prevents unnecessary service calls.',
-                    'Essentechs provides dependable technician visits across Kochi for Lloyd air conditioners. We diagnose compressor starting errors, gas pressure drops, and electrical board anomalies quickly.'
+                    'EssenTechs provides dependable technician visits across Kochi for Lloyd air conditioners. We diagnose compressor starting errors, gas pressure drops, and electrical board anomalies quickly.'
                 ],
                 'technologies' => [
                     'Golden Fin Hydrophilic Anti-Rust Protection',
@@ -1731,14 +1731,14 @@ class ApplianceCatalogService
                 'name' => 'IFB',
                 'slug' => 'ifb',
                 'meta_title' => 'IFB AC Service & Repair | Essentechs',
-                'meta_description' => 'Fast IFB AC service and repair in Kochi by Essentechs. Experts in FastCool Inverter ACs, Titanium Gold fins, gas leak detection, and PCB repairs.',
+                'meta_description' => 'Fast IFB AC service and repair in Kochi by EssenTechs. Experts in FastCool Inverter ACs, Titanium Gold fins, gas leak detection, and PCB repairs.',
                 'h1' => 'IFB AC Service & Repair',
                 'badge' => 'IFB FastCool AC Support',
                 'hero_subtitle' => 'Quality maintenance and component-level repair for IFB FastCool, Titanium Gold, and heavy-duty split ACs in Kochi.',
                 'intro_heading' => 'Heavy-Duty Servicing for IFB Air Conditioners',
                 'intro_paragraphs' => [
                     'IFB air conditioners are engineered with heavy-duty cooling coils, Titanium Gold Fin coatings, and 7-stage air treatment systems. Known for high air throw and rapid cooling even in extreme ambient temperatures, IFB units require calibrated refrigerant management and sensor alignment for optimal performance.',
-                    'Essentechs provides professional technician visits across Kochi for IFB air conditioners. We diagnose electronic board errors, mechanical blower faults, and refrigerant pinholes with certified safety tools.'
+                    'EssenTechs provides professional technician visits across Kochi for IFB air conditioners. We diagnose electronic board errors, mechanical blower faults, and refrigerant pinholes with certified safety tools.'
                 ],
                 'technologies' => [
                     'FastCool Dual Heavy Inverter Technology',
@@ -1785,14 +1785,14 @@ class ApplianceCatalogService
                 'name' => 'Mitsubishi Electric',
                 'slug' => 'mitsubishi-electric',
                 'meta_title' => 'Mitsubishi Electric AC Service & Repair | Essentechs',
-                'meta_description' => 'Precision Mitsubishi Electric AC repair in Kochi by Essentechs. Servicing MSZ/MUZ Inverter split ACs, Dual Barrier Coating, and silent cooling systems.',
+                'meta_description' => 'Precision Mitsubishi Electric AC repair in Kochi by EssenTechs. Servicing MSZ/MUZ Inverter split ACs, Dual Barrier Coating, and silent cooling systems.',
                 'h1' => 'Mitsubishi Electric AC Service & Repair',
                 'badge' => 'Mitsubishi Electric Specialists',
                 'hero_subtitle' => 'Premium technical service, electronic diagnostics, and deep maintenance for Mitsubishi Electric residential and commercial ACs in Kochi.',
                 'intro_heading' => 'Japanese Engineering Excellence: Mitsubishi Electric',
                 'intro_paragraphs' => [
                     'Mitsubishi Electric air conditioners are globally acclaimed for ultra-quiet operation (down to 19 dB), legendary durability, Dual Barrier Coating, and proprietary Joint Lap DC motor technology. These premium systems deliver exceptional energy efficiency and silent cooling.',
-                    'Essentechs provides specialized technician visits for Mitsubishi Electric AC owners in Kochi and Kakkanad. Our technicians understand Mitsubishi wiring protocols, inverter pulse circuits, and delicate cross-flow fan assemblies.'
+                    'EssenTechs provides specialized technician visits for Mitsubishi Electric AC owners in Kochi and Kakkanad. Our technicians understand Mitsubishi wiring protocols, inverter pulse circuits, and delicate cross-flow fan assemblies.'
                 ],
                 'technologies' => [
                     'Dual Barrier Coating on Heat Exchangers & Blower Fan',
@@ -1829,7 +1829,7 @@ class ApplianceCatalogService
                 ],
                 'faqs' => [
                     [
-                        'q' => 'Can Essentechs service high-end Mitsubishi Electric ACs in Kochi?',
+                        'q' => 'Can EssenTechs service high-end Mitsubishi Electric ACs in Kochi?',
                         'a' => 'Yes. Our technicians have extensive hands-on experience with Mitsubishi Electric inverter split and cassette systems installed in premium villas and apartments across Kochi.'
                     ]
                 ]
@@ -1839,14 +1839,14 @@ class ApplianceCatalogService
                 'name' => 'Mitsubishi Heavy Industries',
                 'slug' => 'mitsubishi-heavy-industries',
                 'meta_title' => 'Mitsubishi Heavy Industries AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Mitsubishi Heavy Industries AC service in Kochi by Essentechs. Servicing SRK/SRC Heavy Duty Inverter split ACs and jet air distribution systems.',
+                'meta_description' => 'Expert Mitsubishi Heavy Industries AC service in Kochi by EssenTechs. Servicing SRK/SRC Heavy Duty Inverter split ACs and jet air distribution systems.',
                 'h1' => 'Mitsubishi Heavy Industries AC Service & Repair',
                 'badge' => 'MHI Heavy Duty AC Support',
                 'hero_subtitle' => 'Specialized repair, electronic troubleshooting, and precision maintenance for Mitsubishi Heavy Industries (MHI) split ACs in Kochi.',
                 'intro_heading' => 'Heavy-Duty Industrial Precision: Mitsubishi Heavy (MHI)',
                 'intro_paragraphs' => [
                     'Mitsubishi Heavy Industries (MHI) air conditioners utilize aerospace airflow engineering to deliver powerful Jet Air Scroll technology, long air throw (up to 17 meters), and durable copper heat exchangers. Engineered for heavy cooling loads, MHI systems are popular for large living halls, offices, and coastal residences.',
-                    'Essentechs provides specialized on-site diagnostic and repair support for MHI air conditioners in Kochi. We resolve refrigeration pressure faults, fan motor failures, and electronic inverter issues with meticulous precision.'
+                    'EssenTechs provides specialized on-site diagnostic and repair support for MHI air conditioners in Kochi. We resolve refrigeration pressure faults, fan motor failures, and electronic inverter issues with meticulous precision.'
                 ],
                 'technologies' => [
                     'Jet Air Technology Aerodynamic Blower Blades',
@@ -1884,7 +1884,7 @@ class ApplianceCatalogService
                 'faqs' => [
                     [
                         'q' => 'Is Mitsubishi Heavy Industries the same as Mitsubishi Electric?',
-                        'a' => 'No. While both are respected Japanese engineering giants with shared roots, they produce distinct air conditioning systems with unique electronics, error codes, and replacement components. Essentechs technicians are trained to service both brands correctly.'
+                        'a' => 'No. While both are respected Japanese engineering giants with shared roots, they produce distinct air conditioning systems with unique electronics, error codes, and replacement components. EssenTechs technicians are trained to service both brands correctly.'
                     ]
                 ]
             ],
@@ -1893,14 +1893,14 @@ class ApplianceCatalogService
                 'name' => 'Toshiba',
                 'slug' => 'toshiba',
                 'meta_title' => 'Toshiba AC Service & Repair | Essentechs',
-                'meta_description' => 'Precision Toshiba AC service and repair in Kochi by Essentechs. Servicing DC Twin-Rotary Inverter split ACs, Magic Coil, and PCB diagnostics.',
+                'meta_description' => 'Precision Toshiba AC service and repair in Kochi by EssenTechs. Servicing DC Twin-Rotary Inverter split ACs, Magic Coil, and PCB diagnostics.',
                 'h1' => 'Toshiba AC Service & Repair',
                 'badge' => 'Toshiba Inverter AC Care',
                 'hero_subtitle' => 'Professional diagnostics, Magic Coil deep cleaning, and component repair for Toshiba Inverter split air conditioners in Kochi.',
                 'intro_heading' => 'Pioneers of Inverter Air Conditioning: Toshiba',
                 'intro_paragraphs' => [
                     'Toshiba created the world’s first residential inverter air conditioner and continues to lead in compressor efficiency with their DC Twin-Rotary systems and Magic Coil aqua-resin heat exchangers. Designed to prevent oil and dust from adhering to aluminum fins, Toshiba ACs provide silky-smooth cooling when properly maintained.',
-                    'Essentechs provides specialized technician visits for Toshiba air conditioners in Kochi. We handle inverter power board diagnostics, gas charging, and coil washing with genuine expertise.'
+                    'EssenTechs provides specialized technician visits for Toshiba air conditioners in Kochi. We handle inverter power board diagnostics, gas charging, and coil washing with genuine expertise.'
                 ],
                 'technologies' => [
                     'DC Twin-Rotary Inverter Compressor Design',
@@ -1947,14 +1947,14 @@ class ApplianceCatalogService
                 'name' => 'O General',
                 'slug' => 'o-general',
                 'meta_title' => 'O General AC Service & Repair | Essentechs',
-                'meta_description' => 'Master technician service for O General AC in Kochi by Essentechs. Servicing heavy-duty tropical inverter split ACs, hyper tropical compressors, and PCB repairs.',
+                'meta_description' => 'Master technician service for O General AC in Kochi by EssenTechs. Servicing heavy-duty tropical inverter split ACs, hyper tropical compressors, and PCB repairs.',
                 'h1' => 'O General AC Service & Repair',
                 'badge' => 'O General Heavy Duty Specialists',
                 'hero_subtitle' => 'Uncompromising diagnostic, jet maintenance, and component repair for O General tropical split and window air conditioners in Kochi.',
                 'intro_heading' => 'Legendary Cooling Power: O General Air Conditioners',
                 'intro_paragraphs' => [
                     'O General (Fujitsu General) is legendary across Kerala and the Middle East for unmatched tropical cooling power, heavy-gauge copper coils, and hyper-tropical compressors that cool effectively even when ambient outdoor temperatures exceed 52°C. These heavy-duty machines are an investment in supreme comfort and durability.',
-                    'Essentechs specializes in high-caliber maintenance and repair for O General air conditioners in Kochi. Our senior technicians understand the heavy-gauge refrigeration circuits, high-torque fan motors, and sophisticated V-PAM inverter boards that power these premium machines.'
+                    'EssenTechs specializes in high-caliber maintenance and repair for O General air conditioners in Kochi. Our senior technicians understand the heavy-gauge refrigeration circuits, high-torque fan motors, and sophisticated V-PAM inverter boards that power these premium machines.'
                 ],
                 'technologies' => [
                     'Hyper Tropical Rotary & Scroll Compressors',
@@ -1999,7 +1999,7 @@ class ApplianceCatalogService
                 'faqs' => [
                     [
                         'q' => 'Why does O General AC repair require specialized technicians?',
-                        'a' => 'O General units operate with higher operating pressures, heavier condenser coils, and unique V-PAM inverter circuitry compared to standard entry-level ACs. Incorrect gas charging or unskilled board testing can damage expensive tropical compressors. Essentechs technicians are specifically trained on O General equipment.'
+                        'a' => 'O General units operate with higher operating pressures, heavier condenser coils, and unique V-PAM inverter circuitry compared to standard entry-level ACs. Incorrect gas charging or unskilled board testing can damage expensive tropical compressors. EssenTechs technicians are specifically trained on O General equipment.'
                     ],
                     [
                         'q' => 'Can you repair O General inverter outdoor PCB boards?',
@@ -2012,14 +2012,14 @@ class ApplianceCatalogService
                 'name' => 'Hisense',
                 'slug' => 'hisense',
                 'meta_title' => 'Hisense AC Service & Repair | Essentechs',
-                'meta_description' => 'Fast Hisense AC service and repair in Kochi by Essentechs. Experts in Smart Inverter ACs, gas charging, blower cleaning, and PCB repair.',
+                'meta_description' => 'Fast Hisense AC service and repair in Kochi by EssenTechs. Experts in Smart Inverter ACs, gas charging, blower cleaning, and PCB repair.',
                 'h1' => 'Hisense AC Service & Repair',
                 'badge' => 'Hisense AC Service Care',
                 'hero_subtitle' => 'Prompt doorstep service, jet cleaning, and electronic troubleshooting for Hisense split air conditioners in Kochi.',
                 'intro_heading' => 'Efficient Diagnostics for Hisense Air Conditioners',
                 'intro_paragraphs' => [
                     'Hisense air conditioners offer smart connectivity, dual-mode inverter compressors, and fast cooling modes at competitive price points. Featuring hydrophilic fins and self-cleaning capabilities, keeping the electrical controls and refrigerant charge optimized ensures long, trouble-free cooling.',
-                    'Essentechs provides quick, transparent repair visits for Hisense AC owners throughout Kochi and Ernakulam.'
+                    'EssenTechs provides quick, transparent repair visits for Hisense AC owners throughout Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'Dual-Mode Inverter Energy Saving Technology',
@@ -2054,7 +2054,7 @@ class ApplianceCatalogService
                 ],
                 'faqs' => [
                     [
-                        'q' => 'How quickly can Essentechs service my Hisense AC in Kochi?',
+                        'q' => 'How quickly can EssenTechs service my Hisense AC in Kochi?',
                         'a' => 'We offer same-day technician dispatch across Kochi, Kakkanad, and nearby areas. Call +91 97467 00889 to book your slot.'
                     ]
                 ]
@@ -2064,14 +2064,14 @@ class ApplianceCatalogService
                 'name' => 'Cruise',
                 'slug' => 'cruise',
                 'meta_title' => 'Cruise AC Service & Repair | Essentechs',
-                'meta_description' => 'Dependable Cruise AC repair in Kochi by Essentechs. Servicing VarioQool Inverter ACs, Rust-O-Shield coils, gas charging, and PCB faults.',
+                'meta_description' => 'Dependable Cruise AC repair in Kochi by EssenTechs. Servicing VarioQool Inverter ACs, Rust-O-Shield coils, gas charging, and PCB faults.',
                 'h1' => 'Cruise AC Service & Repair',
                 'badge' => 'Cruise AC Support Care',
                 'hero_subtitle' => 'Doorstep repair, preventive maintenance, and deep jet cleaning for Cruise residential air conditioners in Kochi.',
                 'intro_heading' => 'Reliable Repairs for Cruise Air Conditioners',
                 'intro_paragraphs' => [
                     'Cruise air conditioners feature VarioQool inverter compressors, Rust-O-Shield Blue Fin technology, and PM 2.5 air purification filters designed to handle heavy Indian summer heat. Ensuring clean airflow and proper refrigerant charge keeps these robust units running smoothly.',
-                    'Essentechs provides dependable, budget-friendly diagnostic and repair visits for Cruise AC owners in Kochi.'
+                    'EssenTechs provides dependable, budget-friendly diagnostic and repair visits for Cruise AC owners in Kochi.'
                 ],
                 'technologies' => [
                     'VarioQool Inverter Smart Compressor Design',
@@ -2109,14 +2109,14 @@ class ApplianceCatalogService
                 'name' => 'Onida',
                 'slug' => 'onida',
                 'meta_title' => 'Onida AC Service & Repair | Essentechs',
-                'meta_description' => 'Fast Onida AC repair and service in Kochi by Essentechs. Servicing Onida Inverter ACs, cooling issues, gas leakage, and electrical faults.',
+                'meta_description' => 'Fast Onida AC repair and service in Kochi by EssenTechs. Servicing Onida Inverter ACs, cooling issues, gas leakage, and electrical faults.',
                 'h1' => 'Onida AC Service & Repair',
                 'badge' => 'Onida AC Care Support',
                 'hero_subtitle' => 'Affordable, reliable doorstep repairs and maintenance for Onida split and window air conditioners across Kochi.',
                 'intro_heading' => 'Practical & Economical Onida AC Repairs',
                 'intro_paragraphs' => [
                     'Onida air conditioners are built with high-efficiency rotary compressors, Gold Fin evaporator coils, and rapid cooling algorithms. They offer great value for home cooling, provided regular servicing is performed to clear lint and dust from the cooling coils.',
-                    'Essentechs offers fast, economical diagnostic visits and repairs for Onida ACs in Kochi, extending the operating life of your unit.'
+                    'EssenTechs offers fast, economical diagnostic visits and repairs for Onida ACs in Kochi, extending the operating life of your unit.'
                 ],
                 'technologies' => [
                     'Gold Fin Anti-Corrosion Technology',
@@ -2154,14 +2154,14 @@ class ApplianceCatalogService
                 'name' => 'Croma',
                 'slug' => 'croma',
                 'meta_title' => 'Croma AC Service & Repair | Essentechs',
-                'meta_description' => 'Prompt Croma AC service and repair in Kochi by Essentechs. Servicing Croma Inverter split ACs, copper condensers, gas refilling, and PCB fixes.',
+                'meta_description' => 'Prompt Croma AC service and repair in Kochi by EssenTechs. Servicing Croma Inverter split ACs, copper condensers, gas refilling, and PCB fixes.',
                 'h1' => 'Croma AC Service & Repair',
                 'badge' => 'Croma AC Care Support',
                 'hero_subtitle' => 'Reliable doorstep repair, preventive service, and gas charging for Croma split and window air conditioners in Kochi.',
                 'intro_heading' => 'Quality Service for Croma Air Conditioners',
                 'intro_paragraphs' => [
                     'Croma air conditioners, manufactured with 100% copper condensers and Blue Fin protection, offer dependable domestic cooling. Keeping coils clean and protecting electronic boards from coastal moisture ensures consistent cooling performance.',
-                    'Essentechs provides certified AC technician visits across Kochi for Croma air conditioners, providing honest assessments and transparent pricing.'
+                    'EssenTechs provides certified AC technician visits across Kochi for Croma air conditioners, providing honest assessments and transparent pricing.'
                 ],
                 'technologies' => [
                     '100% Copper Condenser with Blue Fin Protection',
@@ -2200,14 +2200,14 @@ class ApplianceCatalogService
                 'name' => 'Midea',
                 'slug' => 'midea',
                 'meta_title' => 'Midea AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Midea AC repair and service in Kochi by Essentechs. Servicing Midea Inverter split ACs, Golden Fin technology, PCB errors, and gas leaks.',
+                'meta_description' => 'Expert Midea AC repair and service in Kochi by EssenTechs. Servicing Midea Inverter split ACs, Golden Fin technology, PCB errors, and gas leaks.',
                 'h1' => 'Midea AC Service & Repair',
                 'badge' => 'Midea AC Service Experts',
                 'hero_subtitle' => 'Specialized diagnostics, jet maintenance, and component repair for Midea residential and commercial air conditioners in Kochi.',
                 'intro_heading' => 'Global Cooling Technology: Midea Air Conditioners',
                 'intro_paragraphs' => [
                     'Midea is one of the world’s largest air conditioning manufacturers, engineering sophisticated inverter systems with Golden Fin anti-corrosive coatings, Smart Gear power management, and high-frequency cooling. When electronic or refrigeration faults occur, trained diagnostics protect the compressor.',
-                    'Essentechs provides specialized technician visits for Midea air conditioners in Kochi, addressing PCB communication errors, gas leaks, and fan motor issues.'
+                    'EssenTechs provides specialized technician visits for Midea air conditioners in Kochi, addressing PCB communication errors, gas leaks, and fan motor issues.'
                 ],
                 'technologies' => [
                     'Inverter Quattro Intelligent Frequency Modulation',
@@ -2247,14 +2247,14 @@ class ApplianceCatalogService
                 'name' => 'Haikawa',
                 'slug' => 'haikawa',
                 'meta_title' => 'Haikawa AC Service & Repair | Essentechs',
-                'meta_description' => 'Reliable Haikawa AC service and repair in Kochi by Essentechs. Servicing split ACs, cooling issues, gas leakage, and electrical maintenance.',
+                'meta_description' => 'Reliable Haikawa AC service and repair in Kochi by EssenTechs. Servicing split ACs, cooling issues, gas leakage, and electrical maintenance.',
                 'h1' => 'Haikawa AC Service & Repair',
                 'badge' => 'Haikawa AC Support Care',
                 'hero_subtitle' => 'Prompt doorstep service, jet cleaning, and component repair for Haikawa split air conditioners in Kochi.',
                 'intro_heading' => 'Dependable Service for Haikawa Air Conditioners',
                 'intro_paragraphs' => [
                     'Haikawa air conditioners offer functional domestic cooling with copper condenser circuits and user-friendly digital controls. Like all air conditioners in coastal regions, routine seasonal maintenance is vital to prevent dust buildup and coil corrosion.',
-                    'Essentechs provides expert, affordable technician visits for Haikawa air conditioners across Kochi and Ernakulam.'
+                    'EssenTechs provides expert, affordable technician visits for Haikawa air conditioners across Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'Copper Tube Heat Exchanger Architecture',
@@ -2282,7 +2282,7 @@ class ApplianceCatalogService
                 ],
                 'faqs' => [
                     [
-                        'q' => 'Can Essentechs fix water leakage from my Haikawa AC?',
+                        'q' => 'Can EssenTechs fix water leakage from my Haikawa AC?',
                         'a' => 'Yes. Water dripping from the indoor unit is quickly resolved by clearing clogged drain lines and re-leveling the indoor mounting plate.'
                     ]
                 ]
@@ -2292,14 +2292,14 @@ class ApplianceCatalogService
                 'name' => 'Sansui',
                 'slug' => 'sansui',
                 'meta_title' => 'Sansui AC Service & Repair | Essentechs',
-                'meta_description' => 'Fast Sansui AC service in Kochi by Essentechs. Quality repairs for split and window ACs, gas leakage, compressor issues, and blower faults.',
+                'meta_description' => 'Fast Sansui AC service in Kochi by EssenTechs. Quality repairs for split and window ACs, gas leakage, compressor issues, and blower faults.',
                 'h1' => 'Sansui AC Service & Repair',
                 'badge' => 'Sansui AC Service Support',
                 'hero_subtitle' => 'Economical doorstep repair and maintenance for Sansui split and window air conditioners across Kochi.',
                 'intro_heading' => 'Cost-Effective Service for Sansui Air Conditioners',
                 'intro_paragraphs' => [
                     'Sansui air conditioners are known for straightforward operation and reliable rotary cooling compressors. As units age, capacitor degradation, fan motor resistance, and slow refrigerant leaks are common issues that our technicians can resolve on-site.',
-                    'Essentechs offers fast, budget-friendly diagnostic visits for Sansui air conditioners in Kochi, restoring cool air to your home.'
+                    'EssenTechs offers fast, budget-friendly diagnostic visits for Sansui air conditioners in Kochi, restoring cool air to your home.'
                 ],
                 'technologies' => [
                     'Rotary Compressor Cooling Circuit',
@@ -2328,7 +2328,7 @@ class ApplianceCatalogService
                 'faqs' => [
                     [
                         'q' => 'Why is my Sansui outdoor fan not spinning?',
-                        'a' => 'A failed dual run capacitor is the most common cause. The capacitor provides the starting phase torque for the fan motor. Essentechs technicians carry replacement capacitors on every visit.'
+                        'a' => 'A failed dual run capacitor is the most common cause. The capacitor provides the starting phase torque for the fan motor. EssenTechs technicians carry replacement capacitors on every visit.'
                     ]
                 ]
             ],
@@ -2337,14 +2337,14 @@ class ApplianceCatalogService
                 'name' => 'Akai',
                 'slug' => 'akai',
                 'meta_title' => 'Akai AC Service & Repair | Essentechs',
-                'meta_description' => 'Prompt Akai AC repair in Kochi by Essentechs. Servicing split and window ACs with dependable parts, gas charging, and jet cleaning.',
+                'meta_description' => 'Prompt Akai AC repair in Kochi by EssenTechs. Servicing split and window ACs with dependable parts, gas charging, and jet cleaning.',
                 'h1' => 'Akai AC Service & Repair',
                 'badge' => 'Akai AC Repair Support',
                 'hero_subtitle' => 'Reliable diagnostic and repair solutions for Akai residential air conditioners across Kochi and Ernakulam.',
                 'intro_heading' => 'Dependable Servicing for Akai Air Conditioners',
                 'intro_paragraphs' => [
                     'Akai air conditioners feature Japanese-inspired styling and reliable rotary compressors designed for domestic cooling. To keep power consumption low and cooling delivery crisp, regular coil maintenance and electrical checks are recommended.',
-                    'Essentechs provides dependable, prompt technician visits across Kochi for Akai air conditioners.'
+                    'EssenTechs provides dependable, prompt technician visits across Kochi for Akai air conditioners.'
                 ],
                 'technologies' => [
                     'High-Efficiency Rotary Compressor',
@@ -2372,7 +2372,7 @@ class ApplianceCatalogService
                 ],
                 'faqs' => [
                     [
-                        'q' => 'Can Essentechs service Akai ACs in Kakkanad and Kochi?',
+                        'q' => 'Can EssenTechs service Akai ACs in Kakkanad and Kochi?',
                         'a' => 'Yes! We cover all areas across Kochi, Kakkanad, Edappally, Aluva, and nearby Ernakulam regions.'
                     ]
                 ]
@@ -2382,14 +2382,14 @@ class ApplianceCatalogService
                 'name' => 'Sharp',
                 'slug' => 'sharp',
                 'meta_title' => 'Sharp AC Service & Repair | Essentechs',
-                'meta_description' => 'Precision Sharp AC repair in Kochi by Essentechs. Specialists in Plasmacluster ion technology, J-Tech Inverter compressors, and PCB diagnostics.',
+                'meta_description' => 'Precision Sharp AC repair in Kochi by EssenTechs. Specialists in Plasmacluster ion technology, J-Tech Inverter compressors, and PCB diagnostics.',
                 'h1' => 'Sharp AC Service & Repair',
                 'badge' => 'Sharp Plasmacluster Care',
                 'hero_subtitle' => 'Expert diagnostic, electronic repair, and maintenance for Sharp J-Tech Inverter and Plasmacluster air conditioners in Kochi.',
                 'intro_heading' => 'Advanced Air Purification & Cooling: Sharp Air Conditioners',
                 'intro_paragraphs' => [
                     'Sharp air conditioners are celebrated for their patented Plasmacluster Ion technology that actively sanitizes indoor air by eliminating airborne microbes, paired with J-Tech Inverter compressors that modulate energy in fine 0.5°C increments. These refined Japanese climate systems require careful electronic handling.',
-                    'Essentechs provides specialized technician visits for Sharp air conditioners in Kochi. We service Plasmacluster ionizers, J-Tech inverter control boards, and multi-sensor cooling loops with utmost care.'
+                    'EssenTechs provides specialized technician visits for Sharp air conditioners in Kochi. We service Plasmacluster ionizers, J-Tech inverter control boards, and multi-sensor cooling loops with utmost care.'
                 ],
                 'technologies' => [
                     'Patented Plasmacluster Ion High-Density Air Purification',

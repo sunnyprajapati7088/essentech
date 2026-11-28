@@ -48,13 +48,13 @@
                     Professional refrigerator and fridge repair service in Kochi, Kakkanad and Ernakulam. Get reliable assistance for cooling problems, water leakage, freezer issues, unusual noise and other common refrigerator faults.
                 </p>
                 <p class="text-secondary mb-4">
-                    Whether you have a single door direct cool fridge, a frost-free double door, or a premium side-by-side smart inverter refrigerator, Essentechs provides prompt doorstep diagnostics, original-specification spare replacements, and eco-friendly gas refilling across Kochi, Kakkanad, and Ernakulam.
+                    Whether you have a single door direct cool fridge, a frost-free double door, or a premium side-by-side smart inverter refrigerator, EssenTechs provides prompt doorstep diagnostics, original-specification spare replacements, and eco-friendly gas refilling across Kochi, Kakkanad, and Ernakulam.
                 </p>
                 <div class="d-flex flex-wrap gap-3 mb-4">
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book Refrigerator Service by calling +91 97467 00889">
                         <i class="fas fa-phone-alt me-2" aria-hidden="true"></i> Book Refrigerator Service
                     </a>
-                    <a href="tel:+919746700889" class="btn btn-outline-dark btn-lg px-4 py-3" aria-label="Call Now: Essentechs technician">
+                    <a href="tel:+919746700889" class="btn btn-outline-dark btn-lg px-4 py-3" aria-label="Call Now: EssenTechs technician">
                         <i class="fas fa-phone me-2" aria-hidden="true"></i> Call Now
                     </a>
                 </div>
@@ -81,7 +81,7 @@
             </div>
             <div class="col-lg-5">
                 <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
-                    <img src="{{ asset('img/technician-refrigerator.webp') }}" class="img-fluid w-100" alt="Essen Techs professional technician repairing refrigerator compressor in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
+                    <img src="{{ asset('img/technician-refrigerator.webp') }}" class="img-fluid w-100" alt="EssenTechs professional technician repairing refrigerator compressor in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
                     <div class="card-body p-4 bg-light">
                         <h2 class="h5 fw-bold mb-2">Need Rapid Fridge Assistance?</h2>
                         <p class="small text-muted mb-3">Speak directly with a refrigeration specialist to explain your fridge symptoms.</p>
@@ -209,7 +209,7 @@
         </div>
         <div class="mt-4 p-3 bg-white rounded border text-center small text-muted">
             <i class="fas fa-info-circle me-1" aria-hidden="true"></i>
-            <em>Disclaimer: Essentechs is an independent home appliance service provider and is not affiliated with or an authorized service center of the respective brand manufacturers. All brand names are used strictly for identification purposes.</em>
+            <em>Disclaimer: EssenTechs is an independent home appliance service provider and is not affiliated with or an authorized service center of the respective brand manufacturers. All brand names are used strictly for identification purposes.</em>
         </div>
     </div>
 </section>

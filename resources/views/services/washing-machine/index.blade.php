@@ -54,7 +54,7 @@
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book Washing Machine Service by calling +91 97467 00889">
                         <i class="fas fa-phone-alt me-2" aria-hidden="true"></i> Book Washing Machine Service
                     </a>
-                    <a href="tel:+919746700889" class="btn btn-outline-dark btn-lg px-4 py-3" aria-label="Call Now: Essentechs technician">
+                    <a href="tel:+919746700889" class="btn btn-outline-dark btn-lg px-4 py-3" aria-label="Call Now: EssenTechs technician">
                         <i class="fas fa-phone me-2" aria-hidden="true"></i> Call Now
                     </a>
                 </div>
@@ -81,7 +81,7 @@
             </div>
             <div class="col-lg-5">
                 <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
-                    <img src="{{ asset('img/technician-washing-machine.jpg') }}" class="img-fluid w-100" alt="Essen Techs certified technician diagnosing washing machine drum in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
+                    <img src="{{ asset('img/technician-washing-machine.jpg') }}" class="img-fluid w-100" alt="EssenTechs certified technician diagnosing washing machine drum in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
                     <div class="card-body p-4 bg-light">
                         <h2 class="h5 fw-bold mb-2">Need Rapid Washer Assistance?</h2>
                         <p class="small text-muted mb-3">Speak directly with a washing machine specialist to diagnose your machine's symptoms.</p>
@@ -209,7 +209,7 @@
         </div>
         <div class="mt-4 p-3 bg-white rounded border text-center small text-muted">
             <i class="fas fa-info-circle me-1" aria-hidden="true"></i>
-            <em>Disclaimer: Essentechs is an independent home appliance service provider and is not affiliated with or an authorized service center of the respective brand manufacturers. All brand names are used strictly for identification purposes.</em>
+            <em>Disclaimer: EssenTechs is an independent home appliance service provider and is not affiliated with or an authorized service center of the respective brand manufacturers. All brand names are used strictly for identification purposes.</em>
         </div>
     </div>
 </section>

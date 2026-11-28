@@ -84,6 +84,17 @@ class Seo
         );
     }
 
+    /**
+     * The business address written the same way everywhere:
+     * "Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52, Kochi, Kerala 682021, India".
+     */
+    public static function addressLine(): string
+    {
+        $b = (array) config('seo.business');
+
+        return "{$b['street']}, {$b['locality']}, {$b['region']} {$b['postal_code']}, {$b['country']}";
+    }
+
     /** True when $canonical (empty = self) points at $path itself. */
     public static function isSelfCanonical(?string $canonical, string $path): bool
     {

@@ -42,12 +42,12 @@ class WashingMachineController extends Controller
                 'a' => 'Yes. EssenTechs provides component-level repair for front-load, top-load, and semi-automatic washing machines across all leading brands including IFB, LG, Samsung, Bosch, and Whirlpool.'
             ],
             [
-                'q' => 'Does Essentechs service all major washing machine brands in Kochi?',
+                'q' => 'Does EssenTechs service all major washing machine brands in Kochi?',
                 'a' => 'Yes. We service Samsung, LG, IFB, Whirlpool, Bosch, Godrej, Haier, Panasonic, Electrolux, Siemens, Onida, Videocon, Lloyd, Voltas Beko, Toshiba, and Midea washing machines.'
             ],
             [
                 'q' => 'How can I book washing machine repair in Kochi?',
-                'a' => 'Booking service with Essentechs is simple. Call our helpline at +91 97467 00889, chat with us on WhatsApp at 919746700889, or fill out the booking form on this page for prompt doorstep assistance across Kochi, Kakkanad, and Ernakulam.'
+                'a' => 'Booking service with EssenTechs is simple. Call our helpline at +91 97467 00889, chat with us on WhatsApp at +91 97467 00889, or fill out the booking form on this page for prompt doorstep assistance across Kochi, Kakkanad, and Ernakulam.'
             ],
         ];
 

@@ -1,0 +1,54 @@
+<?php
+
+namespace Tests\Feature;
+
+use Illuminate\Foundation\Testing\RefreshDatabase;
+use Tests\TestCase;
+
+class LocalSignalsTest extends TestCase
+{
+    use RefreshDatabase;
+
+    private const ADDRESS = 'Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52, Kochi, Kerala 682021, India';
+
+    public function test_footer_links_to_google_business_profile(): void
+    {
+        $html = $this->get('/about')->assertOk()->getContent();
+
+        $this->assertStringContainsString('href="https://maps.google.com/?cid=10422584105156359141"', $html);
+        $this->assertStringContainsString('Find us on Google', $html);
+        $this->assertStringContainsString('href="https://search.google.com/local/writereview?placeid=ChIJ4QsLTosNCDsR5TN6vQV1pJA"', $html);
+        $this->assertStringContainsString('Write a review', $html);
+    }
+
+    public function test_contact_page_has_nap_google_links_and_map(): void
+    {
+        $html = $this->get('/contact')->assertOk()->getContent();
+
+        $this->assertStringContainsString(self::ADDRESS, $html);
+        $this->assertStringContainsString('+91 97467 00889', $html);
+        $this->assertStringContainsString('info@essentechs.com', $html);
+        $this->assertStringContainsString('Find us on Google', $html);
+        $this->assertStringContainsString('Write a review', $html);
+        $this->assertStringContainsString('src="https://maps.google.com/maps?cid=10422584105156359141&amp;output=embed"', $html);
+    }
+
+    public static function pages(): array
+    {
+        return array_map(fn ($p) => [$p], ['/', '/about', '/contact', '/terms', '/service/amc', '/service/installation-uninstallation',
+            '/ac-service-repair-kochi', '/refrigerator-repair-service-kochi', '/washing-machine-repair-service-kochi',
+            '/microwave-oven-repair-kochi', '/water-purifier', '/ac/daikin']);
+    }
+
+    /** @dataProvider pages */
+    public function test_name_and_phone_are_written_one_way_in_page_text(string $path): void
+    {
+        $html = $this->get($path)->assertOk()->getContent();
+        $body = preg_replace('#<head>.*?</head>#s', '', $html); // <title> wording waits for the owner's approval (task 7)
+        $text = strip_tags(preg_replace('#<(script|style)\b.*?</\1>#s', '', $body));
+
+        $this->assertDoesNotMatchRegularExpression('/\bEssentechs\b|\bEssen Techs\b/', $text);
+        $this->assertDoesNotMatchRegularExpression('/\+91 ?9746700889|\+91-9746700889/', $text);
+        $this->assertStringNotContainsString('682030', $html);
+    }
+}

@@ -38,8 +38,8 @@ class RefrigeratorController extends Controller
                 'a' => 'We recommend professional maintenance once every 12 months. This includes vacuuming dust from the condenser coils, clearing the defrost drain weep tube, checking door seal airtightness, and inspecting refrigerant operating pressures.'
             ],
             [
-                'q' => 'Does Essentechs service all major refrigerator brands?',
-                'a' => 'Yes. Essentechs services all major refrigerator brands including Samsung, LG, Whirlpool, Godrej, Haier, Panasonic, IFB, Bosch, Electrolux, Hitachi, Voltas Beko, Videocon, Kelvinator, Siemens, and Onida.'
+                'q' => 'Does EssenTechs service all major refrigerator brands?',
+                'a' => 'Yes. EssenTechs services all major refrigerator brands including Samsung, LG, Whirlpool, Godrej, Haier, Panasonic, IFB, Bosch, Electrolux, Hitachi, Voltas Beko, Videocon, Kelvinator, Siemens, and Onida.'
             ],
             [
                 'q' => 'Do you service double door, side-by-side, and inverter refrigerators?',
@@ -47,7 +47,7 @@ class RefrigeratorController extends Controller
             ],
             [
                 'q' => 'How can I book refrigerator service in Kochi?',
-                'a' => 'You can call our direct customer helpline at +91 97467 00889, message our WhatsApp support desk at 919746700889, or fill out the booking form on this page for doorstep assistance across Kochi, Kakkanad, and Ernakulam.'
+                'a' => 'You can call our direct customer helpline at +91 97467 00889, message our WhatsApp support desk at +91 97467 00889, or fill out the booking form on this page for doorstep assistance across Kochi, Kakkanad, and Ernakulam.'
             ],
         ];
 

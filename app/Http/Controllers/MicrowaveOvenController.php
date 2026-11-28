@@ -87,12 +87,12 @@ class MicrowaveOvenController extends Controller
                 'a' => 'Microwave doors rely on primary, secondary, and monitor micro-switches connected to physical spring-loaded latch hooks. If a hook chips, a spring fatigues, or the micro-switch sticks, the door may not latch or the microwave may refuse to initiate cooking for safety reasons.'
             ],
             [
-                'q' => 'Does Essentechs service different microwave oven brands?',
-                'a' => 'Yes. Essentechs services all major microwave oven brands including Samsung, LG, IFB, Electrolux, Bosch, Godrej, Onida, Whirlpool, Panasonic, Videocon, Sanyo, Siemens, Prestige, Haier, and Morphy Richards. We carry genuine-grade replacement components for solo, grill, and convection models.'
+                'q' => 'Does EssenTechs service different microwave oven brands?',
+                'a' => 'Yes. EssenTechs services all major microwave oven brands including Samsung, LG, IFB, Electrolux, Bosch, Godrej, Onida, Whirlpool, Panasonic, Videocon, Sanyo, Siemens, Prestige, Haier, and Morphy Richards. We carry genuine-grade replacement components for solo, grill, and convection models.'
             ],
             [
                 'q' => 'How can I book microwave oven service?',
-                'a' => 'Booking service with Essentechs is quick and convenient. You can call our direct customer helpline at +91 97467 00889, message our WhatsApp support desk at 919746700889, or fill out the booking form on this page for doorstep assistance across Kochi and Ernakulam.'
+                'a' => 'Booking service with EssenTechs is quick and convenient. You can call our direct customer helpline at +91 97467 00889, message our WhatsApp support desk at +91 97467 00889, or fill out the booking form on this page for doorstep assistance across Kochi and Ernakulam.'
             ],
         ];
 

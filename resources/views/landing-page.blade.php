@@ -2,10 +2,10 @@
 
 @section('title', 'Essen Techs- Top AC Repair Services in Kerala | Best mechanic for ac installation in Kerala')
 @section('meta_description',
-    'Essentechs is a leading provider of AC repair services & installation in Kerala. Contact
+    'EssenTechs is a leading provider of AC repair services & installation in Kerala. Contact
     us for the best AC repair mechanic in the area.')
 @section('meta_keywords',
-    'Essentechs is a leading provider of AC repair services & installation in Kerala. Contact us
+    'EssenTechs is a leading provider of AC repair services & installation in Kerala. Contact us
     for the best AC repair mechanic in the area.')
 @section('schema')
 @section('content')
@@ -182,7 +182,7 @@
                             </div>
                             <div class="ms-4">
                                 <h3 class="h5 mb-3">Easy Booking & 24/7 Customer Support</h3>
-                                <span>At Essentechs, we understand how frustrating appliance breakdowns can be. That's why
+                                <span>At EssenTechs, we understand how frustrating appliance breakdowns can be. That's why
                                     we
                                     offer easy service booking, quick response times, and 24/7 customer support to resolve
                                     your

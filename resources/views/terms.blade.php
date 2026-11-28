@@ -57,7 +57,7 @@
                 <p class="text-muted mb-4">
                     For any questions regarding these Terms & Conditions, please contact us at:<br>
                     <strong>EssenTechs</strong><br>
-                    Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52, Kochi, Kerala 682030<br>
+                    {{ \App\Support\Seo::addressLine() }}<br>
                     Phone: <a href="tel:+919746700889" class="text-decoration-none">+91 97467 00889</a> | Email: <a href="mailto:info@essentechs.com" class="text-decoration-none">info@essentechs.com</a>
                 </p>
             </div>

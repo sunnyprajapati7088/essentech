@@ -137,7 +137,7 @@
                         <strong class="text-danger">Cause:</strong> <span class="text-muted">{{ $issue['cause'] }}</span>
                     </div>
                     <div class="small mt-auto pt-2 border-top">
-                        <strong class="text-success">Essentechs Solution:</strong> <span class="text-muted">{{ $issue['solution'] }}</span>
+                        <strong class="text-success">EssenTechs Solution:</strong> <span class="text-muted">{{ $issue['solution'] }}</span>
                     </div>
                 </div>
             </div>

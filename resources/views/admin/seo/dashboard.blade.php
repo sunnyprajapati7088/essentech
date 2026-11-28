@@ -105,7 +105,7 @@
                     <div class="col-md-6">
                         <div class="p-3 border rounded-3 bg-light">
                             <h6 class="fw-bold mb-2"><i class="bi bi-geo-alt-fill text-danger me-2"></i>Verified Local NAP</h6>
-                            <p class="text-muted small mb-2">Civil Line Kakkanad, Kochi, Kerala 682030 | +91 97467 00889</p>
+                            <p class="text-muted small mb-2">Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52, Kochi, Kerala 682021, India | +91 97467 00889</p>
                             <span class="badge bg-success"><i class="bi bi-check2 me-1"></i>LocalBusiness Schema Active</span>
                         </div>
                     </div>

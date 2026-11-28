@@ -353,7 +353,7 @@
                         </div>
                         <div class="ms-4">
                             <h3 class="h5 mb-3 fw-bold">Easy Booking & 24/7 Support</h3>
-                            <span class="text-muted">At Essentechs, we understand how frustrating appliance breakdowns can be. That's why we offer easy service booking, quick response times, and 24/7 customer support to resolve your issues without delay.</span>
+                            <span class="text-muted">At EssenTechs, we understand how frustrating appliance breakdowns can be. That's why we offer easy service booking, quick response times, and 24/7 customer support to resolve your issues without delay.</span>
                         </div>
                     </div>
                 </div>

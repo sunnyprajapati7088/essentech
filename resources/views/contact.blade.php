@@ -80,12 +80,32 @@
                         </div>
                     </form>
                 </div>
-                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s" style="min-height: 450px;">
-                    <div class="position-relative overflow-hidden h-100 rounded-3 shadow-sm">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                    {{-- Name, address and phone: written exactly as on Google Business Profile and in the footer (config/seo.php) --}}
+                    <div class="mb-4">
+                        <h2 class="h5 mb-3">{{ config('seo.business.name') }}</h2>
+                        <p class="mb-2">
+                            <i class="fa fa-map-marker-alt text-primary me-2" aria-hidden="true"></i>{{ \App\Support\Seo::addressLine() }}
+                        </p>
+                        <p class="mb-2">
+                            <i class="fa fa-phone-alt text-primary me-2" aria-hidden="true"></i><a href="tel:{{ config('seo.business.phone_link') }}" class="text-decoration-none">{{ config('seo.business.phone') }}</a>
+                            <span class="mx-2 text-muted">|</span>
+                            <i class="fa fa-envelope text-primary me-2" aria-hidden="true"></i><a href="mailto:{{ config('seo.business.email') }}" class="text-decoration-none">{{ config('seo.business.email') }}</a>
+                        </p>
+                        <p class="mb-0 mt-3">
+                            <a href="{{ config('seo.business.google_maps_url') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3 me-2 mb-2" target="_blank" rel="noopener">
+                                <i class="fab fa-google me-1" aria-hidden="true"></i> Find us on Google
+                            </a>
+                            <a href="{{ config('seo.business.google_review_url') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3 mb-2" target="_blank" rel="noopener">
+                                <i class="fas fa-star me-1" aria-hidden="true"></i> Write a review
+                            </a>
+                        </p>
+                    </div>
+                    <div class="position-relative overflow-hidden rounded-3 shadow-sm">
                         <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.6915662791384!2d76.35092087494714!3d10.042290390065256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080bdbcdeb93e1%3A0x55d1863026bb19f0!2sEdappally%20-%20Pukkattupady%20Rd%2C%20Kerala!5e0!3m2!1sen!2sin!4v1753694520035!5m2!1sen!2sin"
-                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                            title="EssenTechs Office Location Map"
+                            src="{{ config('seo.business.google_maps_embed') }}"
+                            width="600" height="380" style="border:0; width:100%;" allowfullscreen="" loading="lazy"
+                            title="EssenTechs office location on Google Maps"
                             referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
                 </div>

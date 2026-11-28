@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Annual Maintenance Contracts (AMC) in Kochi | Appliance AMC Services in Ernakulam & Kerala - Essentechs')
-@section('meta_description', 'Essentechs offers Annual Maintenance Contracts (AMC) in Kochi, Ernakulam & Kerala for appliances like AC, washing machines, refrigerators & more. Affordable AMC plans with expert support.')
+@section('meta_description', 'EssenTechs offers Annual Maintenance Contracts (AMC) in Kochi, Ernakulam & Kerala for appliances like AC, washing machines, refrigerators & more. Affordable AMC plans with expert support.')
 @section('schema')
 {{-- Service + provider + breadcrumb (built in App\Support\Schema) --}}
 {!! \App\Support\Schema::script([
@@ -16,7 +16,7 @@
 ]) !!}
 @endsection
 
-@section('meta_keywords', 'Annual Maintenance Contract Kochi, AMC services Kerala, Appliance AMC Ernakulam, AC AMC Kochi, Washing machine AMC Kerala, Refrigerator AMC services, Essentechs AMC plans')
+@section('meta_keywords', 'Annual Maintenance Contract Kochi, AMC services Kerala, Appliance AMC Ernakulam, AC AMC Kochi, Washing machine AMC Kerala, Refrigerator AMC services, EssenTechs AMC plans')
 
 @section('content')
     <!-- Blog Header Start -->
@@ -42,7 +42,7 @@
 
                     <!-- Introduction -->
                     <h2 class="mb-4">What is an Annual Maintenance Contract (AMC)?</h2>
-                    <p>An <strong>Annual Maintenance Contract (AMC)</strong> is a service agreement that ensures your home and office appliances remain in excellent working condition throughout the year. At <strong>Essentechs</strong>, we provide professional AMC services in Kochi, Ernakulam, and across Kerala for appliances such as <strong>air conditioners, washing machines, refrigerators, water purifiers, microwaves, and more</strong>. Our goal is to provide you with peace of mind, cost savings, and uninterrupted appliance performance.</p>
+                    <p>An <strong>Annual Maintenance Contract (AMC)</strong> is a service agreement that ensures your home and office appliances remain in excellent working condition throughout the year. At <strong>EssenTechs</strong>, we provide professional AMC services in Kochi, Ernakulam, and across Kerala for appliances such as <strong>air conditioners, washing machines, refrigerators, water purifiers, microwaves, and more</strong>. Our goal is to provide you with peace of mind, cost savings, and uninterrupted appliance performance.</p>
 
                     <!-- Why AMC is Important -->
                     <h3 class="mt-5">Why Do You Need AMC for Appliances?</h3>
@@ -56,7 +56,7 @@
 
                     <!-- Types of AMC -->
                     <h3 class="mt-5">Types of AMC Services We Offer</h3>
-                    <p>Essentechs offers flexible AMC plans designed for both residential and commercial needs:</p>
+                    <p>EssenTechs offers flexible AMC plans designed for both residential and commercial needs:</p>
                     <ul>
                         <li><strong>Comprehensive AMC:</strong> Includes both labor and spare parts, ensuring complete peace of mind.</li>
                         <li><strong>Non-Comprehensive AMC:</strong> Covers labor and routine maintenance; spare parts are charged separately.</li>
@@ -75,7 +75,7 @@
                     </ul>
 
                     <!-- Benefits Section -->
-                    <h3 class="mt-5">Benefits of Choosing Essentechs AMC Services</h3>
+                    <h3 class="mt-5">Benefits of Choosing EssenTechs AMC Services</h3>
                     <div class="row g-4">
                         <div class="col-md-6">
                             <div class="p-3 border rounded bg-light h-100">
@@ -120,7 +120,7 @@
                             <h2 class="accordion-header" id="faq1">
                                 <button class="accordion-button" type="button" data-bs-toggle="collapse"
                                     data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
-                                    What appliances are covered under Essentechs AMC?
+                                    What appliances are covered under EssenTechs AMC?
                                 </button>
                             </h2>
                             <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="faq1"
@@ -154,16 +154,16 @@
                             <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3"
                                 data-bs-parent="#amcFaq">
                                 <div class="accordion-body">
-                                    AMC costs vary depending on the type of appliance and whether you choose a comprehensive or non-comprehensive plan. Contact us at <a href="tel:+919746700889">+91 9746700889</a> for a free quote.
+                                    AMC costs vary depending on the type of appliance and whether you choose a comprehensive or non-comprehensive plan. Contact us at <a href="tel:+919746700889">+91 97467 00889</a> for a free quote.
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <!-- Conclusion -->
-                    <h3 class="mt-5">Why Choose Essentechs for AMC?</h3>
-                    <p>At Essentechs, we understand how important it is to keep your appliances functioning smoothly. Our AMC services not only save you money but also provide peace of mind with round-the-clock support, professional service, and reliable maintenance. Whether it’s a single household appliance or a large set of commercial equipment, our AMC contracts in Kochi, Ernakulam, and Kerala are designed to suit every need.</p>
-                    <p><strong>Contact us today at <a href="tel:+919746700889">+91 9746700889</a> or email <a href="mailto:info@essentechs.com">info@essentechs.com</a> to get your AMC plan.</strong></p>
+                    <h3 class="mt-5">Why Choose EssenTechs for AMC?</h3>
+                    <p>At EssenTechs, we understand how important it is to keep your appliances functioning smoothly. Our AMC services not only save you money but also provide peace of mind with round-the-clock support, professional service, and reliable maintenance. Whether it’s a single household appliance or a large set of commercial equipment, our AMC contracts in Kochi, Ernakulam, and Kerala are designed to suit every need.</p>
+                    <p><strong>Contact us today at <a href="tel:+919746700889">+91 97467 00889</a> or email <a href="mailto:info@essentechs.com">info@essentechs.com</a> to get your AMC plan.</strong></p>
                 </div>
 
                 <!-- Sidebar -->
