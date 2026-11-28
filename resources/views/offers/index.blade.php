@@ -17,9 +17,9 @@
       "name": "Appliance Service Offers & Discounts in Kochi",
       "description": "Verified seasonal offers and discount deals on AC, refrigerator, washing machine, and microwave repairs in Kochi.",
       "publisher": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs"
+        "@@type": "HomeAndConstructionBusiness",
+        "@@id": "https://essentechs.com/#business",
+        "name": "EssenTechs"
       }
     },
     {

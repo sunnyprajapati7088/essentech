@@ -6,80 +6,18 @@
 @section('canonical', url('/refrigerator-repair-service-kochi'))
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "Service",
-      "@@id": "{{ url('/refrigerator-repair-service-kochi') }}#service",
-      "name": "Refrigerator Repair & Service in Kochi",
-      "provider": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs",
-        "telephone": "+919746700889",
-        "email": "info@essentechs.com",
-        "address": {
-          "@@type": "PostalAddress",
-          "streetAddress": "Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52",
-          "addressLocality": "Kochi",
-          "addressRegion": "Kerala",
-          "postalCode": "682030",
-          "addressCountry": "IN"
-        }
-      },
-      "serviceType": "Refrigerator Repair and Fridge Maintenance",
-      "areaServed": [
-        {"@@type": "City", "name": "Kochi"},
-        {"@@type": "City", "name": "Kakkanad"},
-        {"@@type": "AdministrativeArea", "name": "Ernakulam, Kerala"}
-      ],
-      "description": "Professional refrigerator and fridge repair service in Kochi, Kakkanad and Ernakulam for cooling problems, water leakage, freezer issues, unusual noise and other common refrigerator faults."
-    },
-    {
-      "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/refrigerator-repair-service-kochi') }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ url('/') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "{{ url('/services') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 3,
-          "name": "Refrigerator Service & Repair",
-          "item": "{{ url('/refrigerator-repair-service-kochi') }}"
-        }
-      ]
-    },
-    {
-      "@@type": "FAQPage",
-      "@@id": "{{ url('/refrigerator-repair-service-kochi') }}#faq",
-      "mainEntity": [
-        @foreach($faqs as $index => $faq)
-        {
-          "@@type": "Question",
-          "name": "{{ $faq['q'] }}",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "{{ $faq['a'] }}"
-          }
-        }@if(!$loop->last),@endif
-        @endforeach
-      ]
-    }
-  ]
-}
-</script>
+{{-- Service + provider + breadcrumb + FAQ (built in App\Support\Schema) --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::service([
+        'name' => 'Refrigerator Repair & Service in Kochi',
+        'serviceType' => 'Refrigerator Repair and Fridge Maintenance',
+        'path' => '/refrigerator-repair-service-kochi',
+        'description' => 'Professional refrigerator and fridge repair service in Kochi, Kakkanad and Ernakulam for cooling problems, water leakage, freezer issues, unusual noise and other common refrigerator faults.',
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Refrigerator Service & Repair' => '/refrigerator-repair-service-kochi']),
+    \App\Support\Schema::faq('/refrigerator-repair-service-kochi', $faqs ?? []),
+]) !!}
 @endsection
 
 @section('content')

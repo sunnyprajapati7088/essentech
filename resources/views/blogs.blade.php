@@ -17,9 +17,9 @@
       "url": "{{ url('/blog') }}",
       "description": "Expert advice, common fault guides, and DIY maintenance tips for household appliances in Kochi, Kerala.",
       "publisher": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs"
+        "@@type": "HomeAndConstructionBusiness",
+        "@@id": "https://essentechs.com/#business",
+        "name": "EssenTechs"
       }
     },
     {

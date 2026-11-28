@@ -6,80 +6,18 @@
 @section('canonical', url('/washing-machine-repair-service-kochi'))
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "Service",
-      "@@id": "{{ url('/washing-machine-repair-service-kochi') }}#service",
-      "name": "Washing Machine Repair & Service in Kochi",
-      "provider": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs",
-        "telephone": "+919746700889",
-        "email": "info@essentechs.com",
-        "address": {
-          "@@type": "PostalAddress",
-          "streetAddress": "Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52",
-          "addressLocality": "Kochi",
-          "addressRegion": "Kerala",
-          "postalCode": "682030",
-          "addressCountry": "IN"
-        }
-      },
-      "serviceType": "Washing Machine Repair and Laundry Appliance Maintenance",
-      "areaServed": [
-        {"@@type": "City", "name": "Kochi"},
-        {"@@type": "City", "name": "Kakkanad"},
-        {"@@type": "AdministrativeArea", "name": "Ernakulam, Kerala"}
-      ],
-      "description": "Professional washing machine repair and service in Kochi, Kakkanad and Ernakulam for drainage, spinning, water leakage, vibration, door and other common washing machine problems."
-    },
-    {
-      "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/washing-machine-repair-service-kochi') }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ url('/') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "{{ url('/services') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 3,
-          "name": "Washing Machine Service & Repair",
-          "item": "{{ url('/washing-machine-repair-service-kochi') }}"
-        }
-      ]
-    },
-    {
-      "@@type": "FAQPage",
-      "@@id": "{{ url('/washing-machine-repair-service-kochi') }}#faq",
-      "mainEntity": [
-        @foreach($faqs as $index => $faq)
-        {
-          "@@type": "Question",
-          "name": "{{ $faq['q'] }}",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "{{ $faq['a'] }}"
-          }
-        }@if(!$loop->last),@endif
-        @endforeach
-      ]
-    }
-  ]
-}
-</script>
+{{-- Service + provider + breadcrumb + FAQ (built in App\Support\Schema) --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::service([
+        'name' => 'Washing Machine Repair & Service in Kochi',
+        'serviceType' => 'Washing Machine Repair and Laundry Appliance Maintenance',
+        'path' => '/washing-machine-repair-service-kochi',
+        'description' => 'Professional washing machine repair and service in Kochi, Kakkanad and Ernakulam for drainage, spinning, water leakage, vibration, door and other common washing machine problems.',
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Washing Machine Service & Repair' => '/washing-machine-repair-service-kochi']),
+    \App\Support\Schema::faq('/washing-machine-repair-service-kochi', $faqs ?? []),
+]) !!}
 @endsection
 
 @section('content')

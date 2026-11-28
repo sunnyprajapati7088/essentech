@@ -6,80 +6,18 @@
 @section('canonical', url('/ac-service-repair-kochi'))
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "Service",
-      "@@id": "{{ url('/ac-service-repair-kochi') }}#service",
-      "name": "AC Service & Repair in Kochi",
-      "provider": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs",
-        "telephone": "+919746700889",
-        "email": "info@essentechs.com",
-        "address": {
-          "@@type": "PostalAddress",
-          "streetAddress": "Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52",
-          "addressLocality": "Kochi",
-          "addressRegion": "Kerala",
-          "postalCode": "682030",
-          "addressCountry": "IN"
-        }
-      },
-      "serviceType": "Air Conditioning Service and Repair",
-      "areaServed": [
-        {"@@type": "City", "name": "Kochi"},
-        {"@@type": "City", "name": "Kakkanad"},
-        {"@@type": "AdministrativeArea", "name": "Ernakulam, Kerala"}
-      ],
-      "description": "Professional AC service and repair at your doorstep in Kochi, Kakkanad and Ernakulam. Get reliable assistance for cooling problems, water leakage, electrical issues and other AC faults."
-    },
-    {
-      "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/ac-service-repair-kochi') }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ url('/') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "{{ url('/services') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 3,
-          "name": "AC Service & Repair",
-          "item": "{{ url('/ac-service-repair-kochi') }}"
-        }
-      ]
-    },
-    {
-      "@@type": "FAQPage",
-      "@@id": "{{ url('/ac-service-repair-kochi') }}#faq",
-      "mainEntity": [
-        @foreach($faqs as $index => $faq)
-        {
-          "@@type": "Question",
-          "name": "{{ $faq['q'] }}",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "{{ $faq['a'] }}"
-          }
-        }@if(!$loop->last),@endif
-        @endforeach
-      ]
-    }
-  ]
-}
-</script>
+{{-- Service + provider + breadcrumb + FAQ (built in App\Support\Schema) --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::service([
+        'name' => 'AC Service & Repair in Kochi',
+        'serviceType' => 'Air Conditioning Service and Repair',
+        'path' => '/ac-service-repair-kochi',
+        'description' => 'Professional AC service and repair at your doorstep in Kochi, Kakkanad and Ernakulam. Get reliable assistance for cooling problems, water leakage, electrical issues and other AC faults.',
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'AC Service & Repair' => '/ac-service-repair-kochi']),
+    \App\Support\Schema::faq('/ac-service-repair-kochi', $faqs ?? []),
+]) !!}
 @endsection
 
 @section('content')

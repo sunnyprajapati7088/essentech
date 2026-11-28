@@ -3,6 +3,14 @@
 @section('meta_description', 'Contact EssenTechs for fast, reliable doorstep repair of ACs, washing machines, refrigerators, and microwave ovens in Kochi and Ernakulam. Call +91 97467 00889.')
 @section('meta_keywords', 'contact EssenTechs, appliance repair contact, AC mechanic Kochi, Ernakulam appliance service')
 @section('canonical', url('/contact'))
+@section('schema')
+{{-- LocalBusiness (HomeAndConstructionBusiness) + breadcrumb, built in App\Support\Schema --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::business(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Contact' => '/contact']),
+]) !!}
+@endsection
+
 
 @section('content')
     <!-- Contact Start -->

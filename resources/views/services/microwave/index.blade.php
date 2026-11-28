@@ -6,69 +6,18 @@
 @section('canonical', url('/microwave-oven-repair-kochi'))
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "Service",
-      "@@id": "{{ url('/microwave-oven-repair-kochi') }}#service",
-      "name": "Microwave Oven Service & Repair",
-      "provider": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs"
-      },
-      "serviceType": "Appliance Repair",
-      "areaServed": {
-        "@@type": "AdministrativeArea",
-        "name": "Kochi, Kerala"
-      },
-      "description": "Reliable microwave oven service and repair solutions from Essentechs. Component-level diagnostics for solo, grill, and convection microwaves."
-    },
-    {
-      "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/microwave-oven-repair-kochi') }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ url('/') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "{{ url('/services') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 3,
-          "name": "Microwave Oven",
-          "item": "{{ url('/microwave-oven-repair-kochi') }}"
-        }
-      ]
-    },
-    {
-      "@@type": "FAQPage",
-      "@@id": "{{ url('/microwave-oven-repair-kochi') }}#faq",
-      "mainEntity": [
-        @foreach($faqs as $index => $faq)
-        {
-          "@@type": "Question",
-          "name": "{{ $faq['q'] }}",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "{{ $faq['a'] }}"
-          }
-        }@if(!$loop->last),@endif
-        @endforeach
-      ]
-    }
-  ]
-}
-</script>
+{{-- Service + provider + breadcrumb + FAQ (built in App\Support\Schema) --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::service([
+        'name' => 'Microwave Oven Service & Repair in Kochi',
+        'serviceType' => 'Microwave Oven Repair and Service',
+        'path' => '/microwave-oven-repair-kochi',
+        'description' => 'Reliable microwave oven service and repair from EssenTechs in Kochi, Kakkanad and Ernakulam. Component-level diagnostics for solo, grill, and convection microwaves.',
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Microwave Oven Service & Repair' => '/microwave-oven-repair-kochi']),
+    \App\Support\Schema::faq('/microwave-oven-repair-kochi', $faqs ?? []),
+]) !!}
 @endsection
 
 @section('content')

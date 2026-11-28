@@ -6,23 +6,8 @@
 @section('canonical', url('/'))
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "WebSite",
-      "@@id": "https://essentechs.com/#website",
-      "url": "https://essentechs.com/",
-      "name": "EssenTechs",
-      "description": "Leading home appliance repair service provider in Kochi, Kerala",
-      "publisher": {
-        "@@id": "https://essentechs.com/#organization"
-      }
-    }
-  ]
-}
-</script>
+{{-- WebSite + LocalBusiness (HomeAndConstructionBusiness), built in App\Support\Schema --}}
+{!! \App\Support\Schema::script([\App\Support\Schema::website(), \App\Support\Schema::business()]) !!}
 @endsection
 
 @section('preload')

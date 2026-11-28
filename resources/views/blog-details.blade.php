@@ -6,64 +6,11 @@
 @section('canonical', $blog->effective_canonical_url)
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "{{ $blog->schema_type ?? 'Article' }}",
-      "@@id": "{{ $blog->effective_canonical_url }}#article",
-      "headline": "{{ addslashes($blog->title) }}",
-      "description": "{{ addslashes(strip_tags($blog->effective_meta_description)) }}",
-      "url": "{{ $blog->effective_canonical_url }}",
-      "datePublished": "{{ $blog->published_at ? $blog->published_at->toIso8601String() : $blog->created_at->toIso8601String() }}",
-      "dateModified": "{{ $blog->updated_at->toIso8601String() }}",
-      "author": {
-        "@@type": "Organization",
-        "name": "{{ $blog->author_name ?? 'EssenTechs Technical Team' }}",
-        "url": "https://essentechs.com/"
-      },
-      "publisher": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs",
-        "logo": {
-          "@@type": "ImageObject",
-          "url": "https://essentechs.com/img/EssenTechs-logo.jpeg"
-        }
-      },
-      "mainEntityOfPage": {
-        "@@type": "WebPage",
-        "@@id": "{{ $blog->effective_canonical_url }}"
-      }
-    },
-    {
-      "@@type": "BreadcrumbList",
-      "@@id": "{{ $blog->effective_canonical_url }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ url('/') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 2,
-          "name": "Blog",
-          "item": "{{ url('/blog') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 3,
-          "name": "{{ addslashes($blog->title) }}",
-          "item": "{{ $blog->effective_canonical_url }}"
-        }
-      ]
-    }
-  ]
-}
-</script>
+{{-- Uses the post's schema_type (Article, BlogPosting, TechArticle or HowTo), built in App\Support\Schema --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::article($blog),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Blog' => '/blog', $blog->title => '/blog/' . $blog->slug]),
+]) !!}
 @endsection
 
 @section('content')

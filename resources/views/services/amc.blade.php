@@ -2,6 +2,20 @@
 
 @section('title', 'Annual Maintenance Contracts (AMC) in Kochi | Appliance AMC Services in Ernakulam & Kerala - Essentechs')
 @section('meta_description', 'Essentechs offers Annual Maintenance Contracts (AMC) in Kochi, Ernakulam & Kerala for appliances like AC, washing machines, refrigerators & more. Affordable AMC plans with expert support.')
+@section('schema')
+{{-- Service + provider + breadcrumb (built in App\Support\Schema) --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::service([
+        'name' => 'Annual Maintenance Contracts (AMC) in Kochi',
+        'serviceType' => 'Home Appliance Annual Maintenance Contract',
+        'path' => '/service/amc',
+        'description' => 'Annual Maintenance Contracts (AMC) in Kochi, Ernakulam and Kerala for ACs, washing machines, refrigerators and more, with expert support.',
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Annual Maintenance Contracts (AMC)' => '/service/amc']),
+]) !!}
+@endsection
+
 @section('meta_keywords', 'Annual Maintenance Contract Kochi, AMC services Kerala, Appliance AMC Ernakulam, AC AMC Kochi, Washing machine AMC Kerala, Refrigerator AMC services, Essentechs AMC plans')
 
 @section('content')

@@ -6,75 +6,18 @@
 @section('canonical', url('/ac/' . $brandData['slug']))
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "Service",
-      "@@id": "{{ url('/ac/' . $brandData['slug']) }}#service",
-      "name": "{{ $brandData['h1'] }}",
-      "provider": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs"
-      },
-      "serviceType": "Air Conditioner Repair",
-      "areaServed": {
-        "@@type": "AdministrativeArea",
-        "name": "Kochi, Kerala"
-      },
-      "description": "{{ $brandData['meta_description'] }}"
-    },
-    {
-      "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/ac/' . $brandData['slug']) }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ url('/') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "{{ url('/services') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 3,
-          "name": "AC",
-          "item": "{{ url('/ac-service-repair-kochi') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 4,
-          "name": "{{ $brandData['name'] }}",
-          "item": "{{ url('/ac/' . $brandData['slug']) }}"
-        }
-      ]
-    },
-    {
-      "@@type": "FAQPage",
-      "@@id": "{{ url('/ac/' . $brandData['slug']) }}#faq",
-      "mainEntity": [
-        @foreach($brandData['faqs'] as $index => $faq)
-        {
-          "@@type": "Question",
-          "name": "{{ $faq['q'] }}",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "{{ $faq['a'] }}"
-          }
-        }@if(!$loop->last),@endif
-        @endforeach
-      ]
-    }
-  ]
-}
-</script>
+{{-- Brand service + provider + breadcrumb + FAQ (built in App\Support\Schema) --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::service([
+        'name' => $brandData['h1'] . ' in Kochi',
+        'serviceType' => $brandData['name'] . ' Air Conditioner Repair',
+        'path' => '/ac/' . $brandData['slug'],
+        'description' => $brandData['meta_description'] ?? null,
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'AC Service & Repair' => '/ac-service-repair-kochi', $brandData['name'] => '/ac/' . $brandData['slug']]),
+    \App\Support\Schema::faq('/ac/' . $brandData['slug'], $brandData['faqs'] ?? []),
+]) !!}
 @endsection
 
 @section('content')

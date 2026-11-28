@@ -34,67 +34,9 @@
     <meta name="twitter:description" content="@yield('meta_description', 'Reliable home appliance repair services in Kochi, Kerala by EssenTechs.')">
     <meta name="twitter:image" content="{{ asset('img/EssenTechs-logo.jpeg') }}">
 
-    {{-- Default Global Structured Data --}}
-    <script type="application/ld+json">
-    {
-      "@@context": "https://schema.org",
-      "@@graph": [
-        {
-          "@@type": "Organization",
-          "@@id": "https://essentechs.com/#organization",
-          "name": "Essentechs",
-          "url": "https://essentechs.com/",
-          "logo": "https://essentechs.com/img/EssenTechs-logo.jpeg",
-          "email": "info@essentechs.com",
-          "telephone": "+919746700889",
-          "contactPoint": {
-            "@@type": "ContactPoint",
-            "telephone": "+91-9746700889",
-            "contactType": "customer service",
-            "areaServed": "IN",
-            "availableLanguage": ["English", "Malayalam", "Hindi"]
-          }
-        },
-        {
-          "@@type": "LocalBusiness",
-          "@@id": "https://essentechs.com/#localbusiness",
-          "name": "Essentechs Home Appliance Repair",
-          "image": "https://essentechs.com/img/EssenTechs-logo.jpeg",
-          "telephone": "+919746700889",
-          "email": "info@essentechs.com",
-          "priceRange": "₹₹",
-          "address": {
-            "@@type": "PostalAddress",
-            "streetAddress": "Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52",
-            "addressLocality": "Kochi",
-            "addressRegion": "Kerala",
-            "postalCode": "682021",
-            "addressCountry": "IN"
-          },
-          "aggregateRating": {
-            "@@type": "AggregateRating",
-            "ratingValue": "4.8",
-            "reviewCount": "427",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
-          "geo": {
-            "@@type": "GeoCoordinates",
-            "latitude": 10.0159,
-            "longitude": 76.3419
-          },
-          "openingHoursSpecification": {
-            "@@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "08:00",
-            "closes": "21:00"
-          }
-        }
-      ]
-    }
-    </script>
-
-    {{-- Additional Page-Specific Schema --}}
+    {{-- Structured data (JSON-LD). Each page adds its own via @section('schema'), built in App\Support\Schema:
+         home + /contact = LocalBusiness, service pages = Service + BreadcrumbList, blog posts = Article/HowTo/...
+         No aggregateRating/review markup: Google does not allow self-serving reviews for local businesses. --}}
     @yield('schema')
 
     <!-- Favicon -->

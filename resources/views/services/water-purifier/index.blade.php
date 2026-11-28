@@ -6,70 +6,18 @@
 @section('canonical', url('/water-purifier'))
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "Service",
-      "@@id": "{{ url('/water-purifier') }}#service",
-      "name": "RO & Water Purifier Service in Kochi",
-      "provider": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs"
-      },
-      "serviceType": "Water Purifier Repair",
-      "areaServed": [
-        {"@@type": "City", "name": "Kochi"},
-        {"@@type": "City", "name": "Kakkanad"},
-        {"@@type": "AdministrativeArea", "name": "Ernakulam, Kerala"}
-      ],
-      "description": "Expert doorstep RO and water purifier maintenance in Kochi, Kakkanad, and Ernakulam. Specializing in membrane replacement, booster pump repair, and sediment pre-filter servicing."
-    },
-    {
-      "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/water-purifier') }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ url('/') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "{{ url('/services') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 3,
-          "name": "Water Purifier Service",
-          "item": "{{ url('/water-purifier') }}"
-        }
-      ]
-    },
-    {
-      "@@type": "FAQPage",
-      "@@id": "{{ url('/water-purifier') }}#faq",
-      "mainEntity": [
-        @foreach($faqs as $index => $faq)
-        {
-          "@@type": "Question",
-          "name": "{{ $faq['q'] }}",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "{{ $faq['a'] }}"
-          }
-        }@if(!$loop->last),@endif
-        @endforeach
-      ]
-    }
-  ]
-}
-</script>
+{{-- Service + provider + breadcrumb + FAQ (built in App\Support\Schema) --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::service([
+        'name' => 'RO & Water Purifier Service in Kochi',
+        'serviceType' => 'Water Purifier Repair and RO Service',
+        'path' => '/water-purifier',
+        'description' => 'Expert doorstep RO and water purifier maintenance in Kochi, Kakkanad, and Ernakulam. Specializing in membrane replacement, booster pump repair, and sediment pre-filter servicing.',
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Water Purifier Service' => '/water-purifier']),
+    \App\Support\Schema::faq('/water-purifier', $faqs ?? []),
+]) !!}
 @endsection
 
 @section('content')

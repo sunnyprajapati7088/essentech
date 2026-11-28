@@ -21,9 +21,9 @@
       "priceValidUntil": "{{ $offer->end_date->format('Y-m-d') }}",
       @endif
       "seller": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs"
+        "@@type": "HomeAndConstructionBusiness",
+        "@@id": "https://essentechs.com/#business",
+        "name": "EssenTechs"
       },
       "areaServed": {
         "@@type": "AdministrativeArea",

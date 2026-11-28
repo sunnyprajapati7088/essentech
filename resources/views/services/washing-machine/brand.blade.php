@@ -6,86 +6,18 @@
 @section('canonical', url('/washing-machine/' . $brandData['slug']))
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "Service",
-      "@@id": "{{ url('/washing-machine/' . $brandData['slug']) }}#service",
-      "name": "{{ $brandData['h1'] }}",
-      "provider": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs",
-        "telephone": "+919746700889",
-        "email": "info@essentechs.com",
-        "address": {
-          "@@type": "PostalAddress",
-          "streetAddress": "Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52",
-          "addressLocality": "Kochi",
-          "addressRegion": "Kerala",
-          "postalCode": "682030",
-          "addressCountry": "IN"
-        }
-      },
-      "serviceType": "Washing Machine Repair and Laundry Appliance Servicing",
-      "areaServed": [
-        {"@@type": "City", "name": "Kochi"},
-        {"@@type": "City", "name": "Kakkanad"},
-        {"@@type": "AdministrativeArea", "name": "Ernakulam, Kerala"}
-      ],
-      "description": "{{ $brandData['meta_description'] }}"
-    },
-    {
-      "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/washing-machine/' . $brandData['slug']) }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ url('/') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "{{ url('/services') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 3,
-          "name": "Washing Machine",
-          "item": "{{ url('/washing-machine-repair-service-kochi') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 4,
-          "name": "{{ $brandData['name'] }}",
-          "item": "{{ url('/washing-machine/' . $brandData['slug']) }}"
-        }
-      ]
-    },
-    {
-      "@@type": "FAQPage",
-      "@@id": "{{ url('/washing-machine/' . $brandData['slug']) }}#faq",
-      "mainEntity": [
-        @foreach($brandData['faqs'] as $index => $faq)
-        {
-          "@@type": "Question",
-          "name": "{{ $faq['q'] }}",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "{{ $faq['a'] }}"
-          }
-        }@if(!$loop->last),@endif
-        @endforeach
-      ]
-    }
-  ]
-}
-</script>
+{{-- Brand service + provider + breadcrumb + FAQ (built in App\Support\Schema) --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::service([
+        'name' => $brandData['h1'] . ' in Kochi',
+        'serviceType' => $brandData['name'] . ' Washing Machine Repair',
+        'path' => '/washing-machine/' . $brandData['slug'],
+        'description' => $brandData['meta_description'] ?? null,
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Washing Machine Service & Repair' => '/washing-machine-repair-service-kochi', $brandData['name'] => '/washing-machine/' . $brandData['slug']]),
+    \App\Support\Schema::faq('/washing-machine/' . $brandData['slug'], $brandData['faqs'] ?? []),
+]) !!}
 @endsection
 
 @section('content')

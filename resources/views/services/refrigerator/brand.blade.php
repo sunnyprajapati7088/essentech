@@ -6,86 +6,18 @@
 @section('canonical', url('/refrigerator/' . $brandData['slug']))
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "Service",
-      "@@id": "{{ url('/refrigerator/' . $brandData['slug']) }}#service",
-      "name": "{{ $brandData['h1'] }}",
-      "provider": {
-        "@@type": "LocalBusiness",
-        "@@id": "https://essentechs.com/#localbusiness",
-        "name": "Essentechs",
-        "telephone": "+919746700889",
-        "email": "info@essentechs.com",
-        "address": {
-          "@@type": "PostalAddress",
-          "streetAddress": "Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52",
-          "addressLocality": "Kochi",
-          "addressRegion": "Kerala",
-          "postalCode": "682030",
-          "addressCountry": "IN"
-        }
-      },
-      "serviceType": "Refrigerator Repair and Fridge Servicing",
-      "areaServed": [
-        {"@@type": "City", "name": "Kochi"},
-        {"@@type": "City", "name": "Kakkanad"},
-        {"@@type": "AdministrativeArea", "name": "Ernakulam, Kerala"}
-      ],
-      "description": "{{ $brandData['meta_description'] }}"
-    },
-    {
-      "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/refrigerator/' . $brandData['slug']) }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ url('/') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "{{ url('/services') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 3,
-          "name": "Refrigerator",
-          "item": "{{ url('/refrigerator-repair-service-kochi') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 4,
-          "name": "{{ $brandData['name'] }}",
-          "item": "{{ url('/refrigerator/' . $brandData['slug']) }}"
-        }
-      ]
-    },
-    {
-      "@@type": "FAQPage",
-      "@@id": "{{ url('/refrigerator/' . $brandData['slug']) }}#faq",
-      "mainEntity": [
-        @foreach($brandData['faqs'] as $index => $faq)
-        {
-          "@@type": "Question",
-          "name": "{{ $faq['q'] }}",
-          "acceptedAnswer": {
-            "@@type": "Answer",
-            "text": "{{ $faq['a'] }}"
-          }
-        }@if(!$loop->last),@endif
-        @endforeach
-      ]
-    }
-  ]
-}
-</script>
+{{-- Brand service + provider + breadcrumb + FAQ (built in App\Support\Schema) --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::service([
+        'name' => $brandData['h1'] . ' in Kochi',
+        'serviceType' => $brandData['name'] . ' Refrigerator Repair',
+        'path' => '/refrigerator/' . $brandData['slug'],
+        'description' => $brandData['meta_description'] ?? null,
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Refrigerator Service & Repair' => '/refrigerator-repair-service-kochi', $brandData['name'] => '/refrigerator/' . $brandData['slug']]),
+    \App\Support\Schema::faq('/refrigerator/' . $brandData['slug'], $brandData['faqs'] ?? []),
+]) !!}
 @endsection
 
 @section('content')

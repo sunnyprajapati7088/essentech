@@ -2,6 +2,20 @@
 
 @section('title', 'Appliance Installation & Uninstallation Services in Ernakulam | Kochi | Kerala - Essentechs')
 @section('meta_description', 'Essentechs provides professional appliance installation & uninstallation services in Kochi, Ernakulam & Kerala. Trusted experts for AC, washing machines, refrigerators, microwaves, and more.')
+@section('schema')
+{{-- Service + provider + breadcrumb (built in App\Support\Schema) --}}
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::service([
+        'name' => 'Appliance Installation & Uninstallation in Kochi',
+        'serviceType' => 'Home Appliance Installation and Uninstallation',
+        'path' => '/service/installation-uninstallation',
+        'description' => 'Professional installation and uninstallation of ACs, washing machines, refrigerators, microwaves and more in Kochi, Ernakulam and Kerala.',
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Installation & Uninstallation' => '/service/installation-uninstallation']),
+]) !!}
+@endsection
+
 @section('meta_keywords', 'Installation services in Kochi, Uninstallation services in Ernakulam, Appliance setup Kerala, AC installation Kochi, Washing machine uninstallation, Refrigerator installation services, Essentechs installation experts')
 
 @section('content')

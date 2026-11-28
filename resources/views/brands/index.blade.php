@@ -29,10 +29,10 @@
       ]
     },
     {
-      "@@type": "LocalBusiness",
-      "@@id": "https://essentechs.com/#localbusiness",
-      "name": "Essentechs",
-      "telephone": "+919746700889",
+      "@@type": "HomeAndConstructionBusiness",
+      "@@id": "https://essentechs.com/#business",
+      "name": "EssenTechs",
+      "telephone": "+91 97467 00889",
       "email": "info@essentechs.com",
       "address": {
         "@@type": "PostalAddress",

@@ -14,6 +14,59 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Business facts (NAP) - used by the JSON-LD and the footer/contact page
+    |--------------------------------------------------------------------------
+    | Keep these written exactly the same everywhere (and on Google Business Profile).
+    */
+    'business' => [
+        'name' => 'EssenTechs',
+        'phone' => '+91 97467 00889',          // shown on the site
+        'phone_link' => '+919746700889',       // tel: links
+        'whatsapp' => '919746700889',
+        'email' => 'info@essentechs.com',
+        'street' => 'Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52',
+        'locality' => 'Kochi',
+        'region' => 'Kerala',
+        'postal_code' => '682021',
+        'country' => 'India',
+        'country_code' => 'IN',
+
+        // Pin of the Google Business Profile listing
+        'latitude' => 10.014182,
+        'longitude' => 76.326185,
+
+        'logo' => 'img/EssenTechs-logo.jpeg',
+        'images' => ['img/technician-ac.jpg', 'img/carousel-1.jpg'],
+        'price_range' => '₹₹',
+
+        // Google Business Profile ("Essen Techs", Kakkanad). Resolved from https://share.google/hbOKEqrrOlPtRd8YE
+        'google_maps_url' => 'https://maps.google.com/?cid=10422584105156359141',
+        'google_review_url' => 'https://search.google.com/local/writereview?placeid=ChIJ4QsLTosNCDsR5TN6vQV1pJA',
+        'google_maps_embed' => 'https://maps.google.com/maps?cid=10422584105156359141&output=embed',
+
+        'social' => [
+            'facebook' => 'https://www.facebook.com/profile.php?id=61579061198660',
+            'instagram' => 'https://www.instagram.com/essentechs/',
+            'x' => 'https://x.com/TechsEssen',
+            'linkedin' => 'https://www.linkedin.com/in/essentechs-info-57464b37b/',
+        ],
+
+        // Service area: within 30 km of Kakkanad
+        'service_radius_km' => 30,
+        'service_areas' => [
+            'Kakkanad', 'Infopark', 'Thrikkakara', 'Edappally', 'Palarivattom', 'Kalamassery', 'Kaloor',
+            'Vyttila', 'Tripunithura', 'Aluva', 'Fort Kochi', 'Angamaly', 'Perumbavoor', 'Kochi', 'Ernakulam',
+        ],
+
+        // TODO(owner): confirm. The site said Mon-Sun 08:00-21:00, but the Google Business
+        // Profile shows Mon-Sat 07:00-18:00 and Sun 08:00-18:00. Google wants both to match.
+        'opening_hours' => [
+            ['days' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], 'opens' => '08:00', 'closes' => '21:00'],
+        ],
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
     | Permanent (301) redirects: old/duplicate URL => the one final URL
     |--------------------------------------------------------------------------
     | Also used by App\Http\Middleware\CanonicalUrl so that "/ac/" or
