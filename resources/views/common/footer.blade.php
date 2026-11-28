@@ -74,7 +74,7 @@
                 <!-- Google Business Profile -->
                 <p class="mt-3 mb-0 small">
                     <a href="{{ config('seo.business.google_maps_url') }}" class="text-white text-decoration-none me-3" target="_blank" rel="noopener">
-                        <i class="fab fa-google text-primary me-1" aria-hidden="true"></i> Find us on Google
+                        <i class="fas fa-map-marker-alt text-primary me-1" aria-hidden="true"></i> Find us on Google
                     </a>
                     <a href="{{ config('seo.business.google_review_url') }}" class="text-white text-decoration-none" target="_blank" rel="noopener">
                         <i class="fas fa-star text-primary me-1" aria-hidden="true"></i> Write a review
@@ -159,31 +159,31 @@
                 <div class="row text-center g-3">
                     <div class="col-4">
                         <a href="{{ url('/ac-service-repair-kochi') }}" class="text-decoration-none text-dark">
-                            <img src="{{ asset('img/air-conditioner.png') }}" loading="lazy" decoding="async" alt="Air Conditioner Repair" width="40" height="40">
+                            <img src="{{ asset('img/air-conditioner.png') }}" alt="Air Conditioner Repair" width="40" height="40">
                             <div class="small mt-2 fw-semibold">AC Repair</div>
                         </a>
                     </div>
                     <div class="col-4">
                         <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="text-decoration-none text-dark">
-                            <img src="{{ asset('img/fridge-repair.png') }}" loading="lazy" decoding="async" alt="Refrigerator Repair" width="40" height="40">
+                            <img src="{{ asset('img/fridge-repair.png') }}" alt="Refrigerator Repair" width="40" height="40">
                             <div class="small mt-2 fw-semibold">Refrigerator</div>
                         </a>
                     </div>
                     <div class="col-4">
                         <a href="{{ url('/washing-machine-repair-service-kochi') }}" class="text-decoration-none text-dark">
-                            <img src="{{ asset('img/washer.png') }}" loading="lazy" decoding="async" alt="Washing Machine Repair" width="40" height="40">
+                            <img src="{{ asset('img/washer.png') }}" alt="Washing Machine Repair" width="40" height="40">
                             <div class="small mt-2 fw-semibold">Washing Machine</div>
                         </a>
                     </div>
                     <div class="col-6">
                         <a href="{{ url('/microwave-oven-repair-kochi') }}" class="text-decoration-none text-dark">
-                            <img src="{{ asset('img/microwave-oven.png') }}" loading="lazy" decoding="async" alt="Microwave Oven Repair" width="40" height="40">
+                            <img src="{{ asset('img/microwave-oven.png') }}" alt="Microwave Oven Repair" width="40" height="40">
                             <div class="small mt-2 fw-semibold">Microwave Oven</div>
                         </a>
                     </div>
                     <div class="col-6">
                         <a href="{{ url('/service/installation-uninstallation') }}" class="text-decoration-none text-dark">
-                            <img src="{{ asset('img/wrench.png') }}" loading="lazy" decoding="async" alt="Installation and Uninstallation" width="40" height="40">
+                            <img src="{{ asset('img/wrench.png') }}" alt="Installation and Uninstallation" width="40" height="40">
                             <div class="small mt-2 fw-semibold">Installation</div>
                         </a>
                     </div>

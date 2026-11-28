@@ -94,7 +94,7 @@
                         </p>
                         <p class="mb-0 mt-3">
                             <a href="{{ config('seo.business.google_maps_url') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3 me-2 mb-2" target="_blank" rel="noopener">
-                                <i class="fab fa-google me-1" aria-hidden="true"></i> Find us on Google
+                                <i class="fas fa-map-marker-alt me-1" aria-hidden="true"></i> Find us on Google
                             </a>
                             <a href="{{ config('seo.business.google_review_url') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3 mb-2" target="_blank" rel="noopener">
                                 <i class="fas fa-star me-1" aria-hidden="true"></i> Write a review

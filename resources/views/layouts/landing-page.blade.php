@@ -6,9 +6,6 @@
     <title>@yield('title', 'EssenTechs - AC Repair Website')</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    {{-- Google Tag Manager + call/WhatsApp click events (as high in <head> as possible) --}}
-    @include('partials.gtm-head')
-
     {{-- Dynamic SEO Meta --}}
     <meta name="description" content="@yield('meta_description', 'Best AC repair and home appliance services in Kerala by EssenTechs.')">
     <meta name="keywords" content="@yield('meta_keywords', 'AC repair, appliance service, refrigerator repair, washing machine repair')">
@@ -74,6 +71,9 @@
         }
     </style>
 
+
+    {{-- Google Tag Manager + call/WhatsApp click events (in <head>; GTM itself starts on first interaction or after 5 s) --}}
+    @include('partials.gtm-head')
 </head>
 
 <body @hasSection('service_name') data-service="@yield('service_name')" @endif>
