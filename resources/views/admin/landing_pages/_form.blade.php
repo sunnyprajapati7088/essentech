@@ -396,8 +396,8 @@
                             <div class="col-md-5">
                                 <label class="form-label fw-semibold">Robots Meta Tag</label>
                                 <input type="text" name="robots" class="form-control" 
-                                       value="{{ old('robots', $page->robots ?: 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large') }}">
-                                <div class="form-text">Controls crawler indexing (e.g. index, follow).</div>
+                                       value="{{ old('robots', $page->robots ?: \App\Models\AdLandingPage::DEFAULT_ROBOTS) }}">
+                                <div class="form-text">Default <code>noindex, follow</code>: ad pages are for Google Ads visitors and stay out of Google search, so they do not compete with the main service pages.</div>
                             </div>
 
                             <hr class="my-3">

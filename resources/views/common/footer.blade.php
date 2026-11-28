@@ -95,7 +95,10 @@
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/contact') }}">Contact Us</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/terms') }}">Terms & Conditions</a>
                 @php
-                    $footerAds = \App\Models\AdLandingPage::where('status', 'published')->take(3)->get();
+                    // Ad landing pages are hidden from the footer unless SHOW_AD_PAGES_IN_MENUS=true
+                    $footerAds = config('seo.show_ad_pages_in_menus')
+                        ? \App\Models\AdLandingPage::where('status', 'published')->take(3)->get()
+                        : collect();
                 @endphp
                 @foreach($footerAds as $fad)
                     <a class="btn btn-link text-warning text-start" href="{{ url('/' . $fad->slug) }}"><i class="fas fa-bolt me-1 small"></i> {{ $fad->title }}</a>

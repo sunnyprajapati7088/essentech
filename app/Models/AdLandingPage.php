@@ -9,6 +9,25 @@ class AdLandingPage extends Model
 {
     use HasFactory;
 
+    /**
+     * Ad landing pages are for Google Ads traffic only: keep them out of Google's index
+     * (they compete with the main service pages), but let crawlers follow their links.
+     */
+    public const DEFAULT_ROBOTS = 'noindex, follow';
+
+    protected $attributes = [
+        'robots' => self::DEFAULT_ROBOTS,
+    ];
+
+    protected static function booted(): void
+    {
+        static::saving(function (self $page) {
+            if (blank($page->robots)) {
+                $page->robots = self::DEFAULT_ROBOTS;
+            }
+        });
+    }
+
     protected $fillable = [
         'title',
         'slug',

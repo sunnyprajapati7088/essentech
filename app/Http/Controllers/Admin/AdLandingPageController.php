@@ -84,7 +84,7 @@ class AdLandingPageController extends Controller
             'whatsapp_custom_message' => 'Hello Essen Techs, I want to book Washing Machine Repair Service.',
             'show_floating_button' => true,
             'floating_button_type' => 'both',
-            'robots' => 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large',
+            'robots' => AdLandingPage::DEFAULT_ROBOTS,
             'og_type' => 'article',
             'twitter_card' => 'summary_large_image',
             'schema_type' => 'Service',

@@ -11,7 +11,7 @@
     @if($page->meta_keywords)
         <meta name="keywords" content="{{ $page->meta_keywords }}">
     @endif
-    <meta name="robots" content="{{ $page->robots ?: 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large' }}">
+    <meta name="robots" content="{{ $page->robots ?: \App\Models\AdLandingPage::DEFAULT_ROBOTS }}">
     <link rel="canonical" href="{{ $page->effective_canonical_url }}">
 
     <!-- Open Graph / Facebook / WhatsApp -->

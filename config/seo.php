@@ -69,6 +69,15 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Ad landing pages in the navbar ("Ads Live") and footer
+    |--------------------------------------------------------------------------
+    | Off by default: ad pages are for Google Ads visitors and are noindex.
+    | Set SHOW_AD_PAGES_IN_MENUS=true in .env (then php artisan config:cache) to show them again.
+    */
+    'show_ad_pages_in_menus' => (bool) env('SHOW_AD_PAGES_IN_MENUS', false),
+
+    /*
+    |--------------------------------------------------------------------------
     | Pages that must not be indexed
     |--------------------------------------------------------------------------
     | Exact paths (no trailing slash). They get "noindex, follow" and are left

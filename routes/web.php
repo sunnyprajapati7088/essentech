@@ -149,13 +149,7 @@ Route::post('/lp/lead/submit', [\App\Http\Controllers\AdLandingPageController::c
 
 Route::get('/{menu_slug}/{page_slug}', [PageController::class, 'detailsPage'])->name('pages.show');
 
-// Fallback direct slug match for landing pages (e.g. /ads-washing-machine-repair)
-Route::get('/{slug}', function ($slug) {
-    $landingPage = \App\Models\AdLandingPage::where('slug', $slug)
-        ->where('status', 'published')
-        ->first();
-    if ($landingPage) {
-        return view('landing-pages.show', ['page' => $landingPage]);
-    }
-    abort(404);
-})->name('landing.direct')->where('slug', '[a-zA-Z0-9\-_]+');
+// Ad landing pages by slug (e.g. /ads-washing-machine-repair). Only PUBLISHED pages are public:
+// drafts return 404; admins see drafts at /admin/landing-pages/{id}/preview (login required).
+Route::get('/{slug}', [\App\Http\Controllers\AdLandingPageController::class, 'show'])
+    ->name('landing.direct')->where('slug', '[a-zA-Z0-9\-_]+');

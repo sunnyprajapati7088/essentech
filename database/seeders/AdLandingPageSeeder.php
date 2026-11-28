@@ -97,8 +97,8 @@ class AdLandingPageSeeder extends Seeder
                 'meta_title' => 'Ads Washing Machine Repair - essentechs.com',
                 'meta_description' => 'ESSENTECHS · DOORSTEP SERVICE Washing Machine Service Centre. Professional repair and service at your doorstep. Experienced technicians, 30 min arrival, warranty on eligible repairs.',
                 'meta_keywords' => 'washing machine repair, washing machine service centre, washing machine mechanic, Essen Techs doorstep service, LG, Samsung, IFB, Whirlpool washing machine repair, Kochi, Ernakulam',
-                'canonical_url' => 'https://essentechs.com/ads-washing-machine-repair/',
-                'robots' => 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large',
+                'canonical_url' => 'https://essentechs.com/ads-washing-machine-repair',
+                'robots' => 'noindex, follow',
                 
                 // Open Graph
                 'og_title' => 'Ads Washing Machine Repair - essentechs.com',

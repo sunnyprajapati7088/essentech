@@ -97,12 +97,12 @@
                 </div>
             </div>
 
-            <!-- Ads Dropdown (Dynamic from Admin "Ad Landing Pages") -->
+            <!-- Ads Dropdown (Dynamic from Admin "Ad Landing Pages").
+                 Off by default: ad pages are for Google Ads visitors only. Turn on with SHOW_AD_PAGES_IN_MENUS=true. -->
             @php
-                $publishedAds = \App\Models\AdLandingPage::where('status', 'published')
-                    ->orderBy('updated_at', 'desc')
-                    ->take(6)
-                    ->get();
+                $publishedAds = config('seo.show_ad_pages_in_menus')
+                    ? \App\Models\AdLandingPage::where('status', 'published')->orderBy('updated_at', 'desc')->take(6)->get()
+                    : collect();
             @endphp
             @if($publishedAds->count() > 0)
             <div class="nav-item dropdown">
