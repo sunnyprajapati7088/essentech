@@ -123,7 +123,7 @@
                         <h3 class="h5 mb-3 fw-bold">AC Repair</h3>
                         <p class="text-muted small mb-4 flex-grow-1">Professional AC repair services including gas refilling, part replacement, servicing, and installation — ensuring cool, clean, and uninterrupted comfort.</p>
                         <div class="d-flex flex-column gap-2 mt-auto">
-                            <a href="{{ url('/ac/') }}" class="btn btn-primary">View AC Services</a>
+                            <a href="{{ url('/ac-service-repair-kochi') }}" class="btn btn-primary">View AC Services</a>
                             <a href="tel:+919746700889" class="btn btn-outline-dark btn-sm" aria-label="Call Now for AC Repair">Call Now</a>
                         </div>
                     </div>
@@ -135,7 +135,7 @@
                         <h3 class="h5 mb-3 fw-bold">Microwave Oven Repair</h3>
                         <p class="text-muted small mb-4 flex-grow-1">Safe and prompt repairs for all microwave oven issues — heating failures, sparking, keypad errors, or turntable malfunctions.</p>
                         <div class="d-flex flex-column gap-2 mt-auto">
-                            <a href="{{ url('/microwave-oven/') }}" class="btn btn-primary">View Microwave Services</a>
+                            <a href="{{ url('/microwave-oven-repair-kochi') }}" class="btn btn-primary">View Microwave Services</a>
                             <a href="tel:+919746700889" class="btn btn-outline-dark btn-sm" aria-label="Call Now for Microwave Repair">Call Now</a>
                         </div>
                     </div>
@@ -159,7 +159,7 @@
                         <h3 class="h5 mb-3 fw-bold">Refrigerator Repair & Service</h3>
                         <p class="text-muted small mb-4 flex-grow-1">Quick and dependable fridge repairs, gas refilling, compressor checks, and thermostat servicing to keep your food fresh and cool.</p>
                         <div class="d-flex flex-column gap-2 mt-auto">
-                            <a href="{{ url('/service/refrigerator-repair') }}" class="btn btn-primary">View Refrigerator Services</a>
+                            <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="btn btn-primary">View Refrigerator Services</a>
                             <a href="tel:+919746700889" class="btn btn-outline-dark btn-sm" aria-label="Call Now for Refrigerator Repair">Call Now</a>
                         </div>
                     </div>
@@ -397,7 +397,7 @@
                             <div class="service-icon flex-shrink-0 bg-primary p-2 rounded-circle">
                                 <img class="img-fluid" src="{{ asset('img/icon/icon-01-light.png') }}" alt="AC Icon" width="30" height="30" loading="lazy" decoding="async">
                             </div>
-                            <a class="h5 mx-3 mb-0 fw-bold text-dark text-decoration-none" href="{{ url('/ac/') }}">Air Conditioner (AC) Repair</a>
+                            <a class="h5 mx-3 mb-0 fw-bold text-dark text-decoration-none" href="{{ url('/ac-service-repair-kochi') }}">Air Conditioner (AC) Repair</a>
                         </div>
                     </div>
                 </div>
@@ -408,7 +408,7 @@
                             <div class="service-icon flex-shrink-0 bg-primary p-2 rounded-circle">
                                 <img class="img-fluid" src="{{ asset('img/icon/icon-02-light.png') }}" alt="Washer Icon" width="30" height="30" loading="lazy" decoding="async">
                             </div>
-                            <a class="h5 mx-3 mb-0 fw-bold text-dark text-decoration-none" href="{{ route('washingMachine') }}">Washing Machine Repair</a>
+                            <a class="h5 mx-3 mb-0 fw-bold text-dark text-decoration-none" href="{{ url('/washing-machine-repair-service-kochi') }}">Washing Machine Repair</a>
                         </div>
                     </div>
                 </div>
@@ -419,7 +419,7 @@
                             <div class="service-icon flex-shrink-0 bg-primary p-2 rounded-circle">
                                 <img class="img-fluid" src="{{ asset('img/icon/icon-03-light.png') }}" alt="Fridge Icon" width="30" height="30" loading="lazy" decoding="async">
                             </div>
-                            <a class="h5 mx-3 mb-0 fw-bold text-dark text-decoration-none" href="{{ route('refrigerator') }}">Refrigerator Repair</a>
+                            <a class="h5 mx-3 mb-0 fw-bold text-dark text-decoration-none" href="{{ url('/refrigerator-repair-service-kochi') }}">Refrigerator Repair</a>
                         </div>
                     </div>
                 </div>
@@ -430,7 +430,7 @@
                             <div class="service-icon flex-shrink-0 bg-primary p-2 rounded-circle">
                                 <img class="img-fluid" src="{{ asset('img/icon/icon-04-light.png') }}" alt="Microwave Icon" width="30" height="30" loading="lazy" decoding="async">
                             </div>
-                            <a class="h5 mx-3 mb-0 fw-bold text-dark text-decoration-none" href="{{ url('/microwave-oven/') }}">Microwave Oven Repair</a>
+                            <a class="h5 mx-3 mb-0 fw-bold text-dark text-decoration-none" href="{{ url('/microwave-oven-repair-kochi') }}">Microwave Oven Repair</a>
                         </div>
                     </div>
                 </div>

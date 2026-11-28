@@ -67,7 +67,7 @@
                             <div class="service-item bg-light text-center h-100 p-4 rounded d-flex flex-column">
                                 <h3 class="h4 fw-bold mb-3">Air Conditioner (AC) Repair</h3>
                                 <p class="text-muted small mb-4 flex-grow-1">Stay cool with our expert AC repair services. We fix cooling issues, inverter PCB boards, and gas leaks for all AC types.</p>
-                                <a href="{{ url('/ac/') }}" class="btn btn-primary mt-auto" aria-label="Learn more about AC repair services">Learn More</a>
+                                <a href="{{ url('/ac-service-repair-kochi') }}" class="btn btn-primary mt-auto" aria-label="Learn more about AC repair services">Learn More</a>
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-3 col-sm-12">
@@ -81,14 +81,14 @@
                             <div class="service-item bg-light text-center h-100 p-4 rounded d-flex flex-column">
                                 <h3 class="h4 fw-bold mb-3">Refrigerator Repair</h3>
                                 <p class="text-muted small mb-4 flex-grow-1">Ensure your food stays fresh with our refrigerator repair services. We fix cooling problems, compressor failures, and gas leaks.</p>
-                                <a href="{{ url('/service/refrigerator-repair') }}" class="btn btn-primary mt-auto" aria-label="Learn more about refrigerator repair">Learn More</a>
+                                <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="btn btn-primary mt-auto" aria-label="Learn more about refrigerator repair">Learn More</a>
                             </div>
                         </div>
                         <div class="col-md-6 col-lg-3 col-sm-12">
                             <div class="service-item bg-light text-center h-100 p-4 rounded d-flex flex-column">
                                 <h3 class="h4 fw-bold mb-3">Microwave Oven Repair</h3>
                                 <p class="text-muted small mb-4 flex-grow-1">Get your microwave back in action with our repair services. We fix heating issues, control panel malfunctions, and magnetrons.</p>
-                                <a href="{{ url('/microwave-oven/') }}" class="btn btn-primary mt-auto" aria-label="Learn more about microwave oven repair">Learn More</a>
+                                <a href="{{ url('/microwave-oven-repair-kochi') }}" class="btn btn-primary mt-auto" aria-label="Learn more about microwave oven repair">Learn More</a>
                             </div>
                         </div>
                     </div>

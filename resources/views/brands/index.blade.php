@@ -98,7 +98,7 @@
             @foreach($applianceBrands['ac']['brands'] as $b)
             @php $logo = \App\Services\ApplianceCatalogService::getBrandLogo($b['slug']); @endphp
             <div class="col-lg-3 col-md-4 col-sm-6">
-                <a href="{{ url('/ac/' . $b['slug'] . '/') }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
+                <a href="{{ url('/ac/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
                             <img src="{{ $logo }}" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
@@ -134,7 +134,7 @@
             @foreach($applianceBrands['refrigerator']['brands'] as $b)
             @php $logo = \App\Services\ApplianceCatalogService::getBrandLogo($b['slug']); @endphp
             <div class="col-lg-3 col-md-4 col-sm-6">
-                <a href="{{ url('/refrigerator/' . $b['slug'] . '/') }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
+                <a href="{{ url('/refrigerator/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
                             <img src="{{ $logo }}" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
@@ -170,7 +170,7 @@
             @foreach($applianceBrands['washing_machine']['brands'] as $b)
             @php $logo = \App\Services\ApplianceCatalogService::getBrandLogo($b['slug']); @endphp
             <div class="col-lg-3 col-md-4 col-sm-6">
-                <a href="{{ url('/washing-machine/' . $b['slug'] . '/') }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
+                <a href="{{ url('/washing-machine/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
                             <img src="{{ $logo }}" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
@@ -198,7 +198,7 @@
                 <span class="badge bg-warning text-dark px-3 py-1 rounded-pill mb-1">Kitchen Appliances</span>
                 <h2 id="microwave-heading" class="h3 fw-bold mb-0">Microwave Oven Brands We Service</h2>
             </div>
-            <a href="{{ url('/microwave-oven/') }}" class="btn btn-sm btn-dark fw-semibold">
+            <a href="{{ url('/microwave-oven-repair-kochi') }}" class="btn btn-sm btn-dark fw-semibold">
                 View Microwave Service Hub <i class="fas fa-arrow-right ms-1"></i>
             </a>
         </div>
@@ -206,7 +206,7 @@
             @foreach($applianceBrands['microwave']['brands'] as $b)
             @php $logo = \App\Services\ApplianceCatalogService::getBrandLogo($b['slug']); @endphp
             <div class="col-lg-3 col-md-4 col-sm-6">
-                <a href="{{ url('/microwave-oven/' . $b['slug'] . '/') }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
+                <a href="{{ url('/microwave-oven/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
                             <img src="{{ $logo }}" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">

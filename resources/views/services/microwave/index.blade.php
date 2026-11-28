@@ -3,7 +3,7 @@
 @section('title', 'Microwave Oven Service & Repair | Essentechs')
 @section('meta_description', 'Reliable microwave oven service and repair solutions from Essentechs in Kochi. Fast troubleshooting for heating failures, magnetron sparking, and touch panel errors.')
 @section('meta_keywords', 'microwave oven service, microwave repair Kochi, microwave oven maintenance, magnetron repair, convection microwave service, Kochi, Ernakulam')
-@section('canonical', url('/microwave-oven/'))
+@section('canonical', url('/microwave-oven-repair-kochi'))
 
 @section('schema')
 <script type="application/ld+json">
@@ -12,7 +12,7 @@
   "@@graph": [
     {
       "@@type": "Service",
-      "@@id": "{{ url('/microwave-oven/') }}#service",
+      "@@id": "{{ url('/microwave-oven-repair-kochi') }}#service",
       "name": "Microwave Oven Service & Repair",
       "provider": {
         "@@type": "LocalBusiness",
@@ -28,7 +28,7 @@
     },
     {
       "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/microwave-oven/') }}#breadcrumb",
+      "@@id": "{{ url('/microwave-oven-repair-kochi') }}#breadcrumb",
       "itemListElement": [
         {
           "@@type": "ListItem",
@@ -46,13 +46,13 @@
           "@@type": "ListItem",
           "position": 3,
           "name": "Microwave Oven",
-          "item": "{{ url('/microwave-oven/') }}"
+          "item": "{{ url('/microwave-oven-repair-kochi') }}"
         }
       ]
     },
     {
       "@@type": "FAQPage",
-      "@@id": "{{ url('/microwave-oven/') }}#faq",
+      "@@id": "{{ url('/microwave-oven-repair-kochi') }}#faq",
       "mainEntity": [
         @foreach($faqs as $index => $faq)
         {
@@ -189,7 +189,7 @@
             @foreach($brands as $b)
             @php $logo = \App\Services\ApplianceCatalogService::getBrandLogo($b['slug']); @endphp
             <div class="col-lg-4 col-md-6">
-                <a href="{{ url('/microwave-oven/' . $b['slug'] . '/') }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
+                <a href="{{ url('/microwave-oven/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom">
                         <div class="d-flex align-items-center" style="height: 48px;">
                             @if($logo)

@@ -6,10 +6,10 @@
 
     // Static services dropdown
     $services = [
-        ['title' => 'Air Conditioner (AC) Repair', 'route' => 'acServices'],
-        ['title' => 'Washing Machine Repair', 'route' => 'washingMachine'],
-        ['title' => 'Refrigerator Repair & Service', 'route' => 'refrigerator'],
-        ['title' => 'Microwave Oven Repair', 'route' => 'microWaveOpen'],
+        ['title' => 'Air Conditioner (AC) Repair', 'route' => 'ac.recommended'],
+        ['title' => 'Washing Machine Repair', 'route' => 'washingMachine.recommended'],
+        ['title' => 'Refrigerator Repair & Service', 'route' => 'refrigerator.recommended'],
+        ['title' => 'Microwave Oven Repair', 'route' => 'microwave.recommended'],
         ['title' => 'Installation & Uninstallation', 'route' => 'installationUninstallation'],
         ['title' => 'Annual Maintenance Contracts (AMC)', 'route' => 'amc'],
     ];

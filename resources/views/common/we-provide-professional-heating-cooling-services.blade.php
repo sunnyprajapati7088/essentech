@@ -12,7 +12,7 @@
                         <div class="service-icon flex-shrink-0 bg-primary">
                             <img class="img-fluid" src="{{ asset('img/icon/icon-01-light.png') }}" alt="">
                         </div>
-                        <a class="h4 mx-4 mb-0" href="{{route('acServices')}}">Air Conditioner (AC) Repair</a>
+                        <a class="h4 mx-4 mb-0" href="{{url('/ac-service-repair-kochi')}}">Air Conditioner (AC) Repair</a>
                     </div>
                 </div>
             </div>
@@ -23,7 +23,7 @@
                         <div class="service-icon flex-shrink-0 bg-primary">
                             <img class="img-fluid" src="{{ asset('img/icon/icon-02-light.png') }}" alt="">
                         </div>
-                        <a class="h4 mx-4 mb-0" href={{route('washingMachine')}}>Washing Machine Repair</a>
+                        <a class="h4 mx-4 mb-0" href={{url('/washing-machine-repair-service-kochi')}}>Washing Machine Repair</a>
                     </div>
                 </div>
             </div>
@@ -34,7 +34,7 @@
                         <div class="service-icon flex-shrink-0 bg-primary">
                             <img class="img-fluid" src="{{ asset('img/icon/icon-03-light.png') }}" alt="">
                         </div>
-                        <a class="h4 mx-4 mb-0" href="{{route('refrigerator')}}">Refrigerator Repair & Service</a>
+                        <a class="h4 mx-4 mb-0" href="{{url('/refrigerator-repair-service-kochi')}}">Refrigerator Repair & Service</a>
                     </div>
                 </div>
             </div>
@@ -45,7 +45,7 @@
                         <div class="service-icon flex-shrink-0 bg-primary">
                             <img class="img-fluid" src="{{ asset('img/icon/icon-04-light.png') }}" alt="">
                         </div>
-                        <a class="h4 mx-4 mb-0" href="{{route('microWaveOpen')}}">Microwave Oven Repair</a>
+                        <a class="h4 mx-4 mb-0" href="{{url('/microwave-oven-repair-kochi')}}">Microwave Oven Repair</a>
                     </div>
                 </div>
             </div>

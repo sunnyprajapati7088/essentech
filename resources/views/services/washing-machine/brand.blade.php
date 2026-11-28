@@ -3,7 +3,7 @@
 @section('title', $brandData['meta_title'])
 @section('meta_description', $brandData['meta_description'])
 @section('meta_keywords', strtolower($brandData['name']) . ' washing machine repair, ' . strtolower($brandData['name']) . ' washer service Kochi, front load repair, spin problem, drain error, Kakkanad, Ernakulam')
-@section('canonical', url('/washing-machine/' . $brandData['slug'] . '/'))
+@section('canonical', url('/washing-machine/' . $brandData['slug']))
 
 @section('schema')
 <script type="application/ld+json">
@@ -12,7 +12,7 @@
   "@@graph": [
     {
       "@@type": "Service",
-      "@@id": "{{ url('/washing-machine/' . $brandData['slug'] . '/') }}#service",
+      "@@id": "{{ url('/washing-machine/' . $brandData['slug']) }}#service",
       "name": "{{ $brandData['h1'] }}",
       "provider": {
         "@@type": "LocalBusiness",
@@ -39,7 +39,7 @@
     },
     {
       "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/washing-machine/' . $brandData['slug'] . '/') }}#breadcrumb",
+      "@@id": "{{ url('/washing-machine/' . $brandData['slug']) }}#breadcrumb",
       "itemListElement": [
         {
           "@@type": "ListItem",
@@ -63,13 +63,13 @@
           "@@type": "ListItem",
           "position": 4,
           "name": "{{ $brandData['name'] }}",
-          "item": "{{ url('/washing-machine/' . $brandData['slug'] . '/') }}"
+          "item": "{{ url('/washing-machine/' . $brandData['slug']) }}"
         }
       ]
     },
     {
       "@@type": "FAQPage",
-      "@@id": "{{ url('/washing-machine/' . $brandData['slug'] . '/') }}#faq",
+      "@@id": "{{ url('/washing-machine/' . $brandData['slug']) }}#faq",
       "mainEntity": [
         @foreach($brandData['faqs'] as $index => $faq)
         {
@@ -294,13 +294,13 @@
         <h2 id="other-brands-heading" class="h4 fw-bold mb-4 text-center">Explore Other Washing Machine Brands We Service</h2>
         <div class="d-flex flex-wrap gap-2 justify-content-center mb-4">
             @foreach($otherBrands as $ob)
-            <a href="{{ url('/washing-machine/' . $ob['slug'] . '/') }}" class="btn btn-sm btn-outline-secondary rounded-pill bg-white px-3 py-2">
+            <a href="{{ url('/washing-machine/' . $ob['slug']) }}" class="btn btn-sm btn-outline-secondary rounded-pill bg-white px-3 py-2">
                 {{ $ob['name'] }} Washer
             </a>
             @endforeach
         </div>
         <div class="p-3 bg-white rounded-3 border text-center small text-muted mx-auto" style="max-width: 800px;">
-            Looking for other home appliance services? We also provide certified <a href="{{ url('/ac-service-repair-kochi') }}" class="text-primary fw-semibold text-decoration-underline">AC Repair</a>, <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Refrigerator Repair</a>, and <a href="{{ url('/microwave-oven/') }}" class="text-primary fw-semibold text-decoration-underline">Microwave Oven Repair</a> across Kochi.
+            Looking for other home appliance services? We also provide certified <a href="{{ url('/ac-service-repair-kochi') }}" class="text-primary fw-semibold text-decoration-underline">AC Repair</a>, <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Refrigerator Repair</a>, and <a href="{{ url('/microwave-oven-repair-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Microwave Oven Repair</a> across Kochi.
         </div>
     </div>
 </section>

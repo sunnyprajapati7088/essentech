@@ -157,10 +157,10 @@
                     <div class="p-4 bg-light rounded">
                         <h4 class="mb-4">Other Services</h4>
                         <ul class="list-unstyled">
-                            <li><a href="{{ url('/services/washing-machine-repair') }}">Washing Machine Repair</a></li>
-                            <li><a href="{{ url('/services/installation-uninstallation') }}">Installation & Uninstallation</a></li>
-                            <li><a href="{{ url('/services/ac-repair') }}">AC Repair</a></li>
-                            <li><a href="{{ url('/services/refrigerator-repair') }}">Refrigerator Repair</a></li>
+                            <li><a href="{{ url('/washing-machine-repair-service-kochi') }}">Washing Machine Repair</a></li>
+                            <li><a href="{{ url('/service/installation-uninstallation') }}">Installation & Uninstallation</a></li>
+                            <li><a href="{{ url('/ac-service-repair-kochi') }}">AC Repair</a></li>
+                            <li><a href="{{ url('/refrigerator-repair-service-kochi') }}">Refrigerator Repair</a></li>
                         </ul>
                     </div>
                 </div>

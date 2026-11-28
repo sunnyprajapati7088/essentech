@@ -111,7 +111,7 @@
                         @endif
 
                         <div class="blog-post-content fs-5 text-secondary leading-relaxed mb-5">
-                            {!! $blog->content !!}
+                            {!! \App\Support\Seo::fixInternalLinks($blog->content) !!}
                         </div>
 
                         <!-- Contextual Service Silo Internal Linking Box -->
@@ -119,10 +119,10 @@
                             <h3 class="h5 mb-3 text-dark">Need Expert Doorstep Appliance Service in Kochi?</h3>
                             <p class="text-muted small mb-3">Don't let faulty appliances interrupt your daily comfort. EssenTechs provides prompt on-site diagnostics, original spare replacements, and certified technician visits across Kochi, Kakkanad, and Ernakulam.</p>
                             <div class="d-flex flex-wrap gap-2 mb-3">
-                                <a href="{{ url('/ac') }}" class="btn btn-sm btn-outline-primary rounded-pill">AC Repair Kochi</a>
-                                <a href="{{ url('/microwave-oven') }}" class="btn btn-sm btn-outline-primary rounded-pill">Microwave Service</a>
-                                <a href="{{ url('/refrigerator') }}" class="btn btn-sm btn-outline-primary rounded-pill">Refrigerator Repair</a>
-                                <a href="{{ url('/washing-machine') }}" class="btn btn-sm btn-outline-primary rounded-pill">Washing Machine Service</a>
+                                <a href="{{ url('/ac-service-repair-kochi') }}" class="btn btn-sm btn-outline-primary rounded-pill">AC Repair Kochi</a>
+                                <a href="{{ url('/microwave-oven-repair-kochi') }}" class="btn btn-sm btn-outline-primary rounded-pill">Microwave Service</a>
+                                <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="btn btn-sm btn-outline-primary rounded-pill">Refrigerator Repair</a>
+                                <a href="{{ url('/washing-machine-repair-service-kochi') }}" class="btn btn-sm btn-outline-primary rounded-pill">Washing Machine Service</a>
                                 <a href="{{ url('/water-purifier') }}" class="btn btn-sm btn-outline-primary rounded-pill">RO Purifier Service</a>
                                 <a href="{{ url('/offers') }}" class="btn btn-sm btn-warning rounded-pill fw-bold text-dark"><i class="fas fa-percent me-1"></i>View Current Offers</a>
                             </div>
@@ -176,10 +176,10 @@
                     <div class="card border-0 shadow-sm rounded-4 p-4">
                         <h4 class="h5 mb-3 border-bottom pb-2">Our Appliance Services</h4>
                         <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
-                            <li><a href="{{ url('/ac') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>Air Conditioner Repair & Servicing</a></li>
-                            <li><a href="{{ url('/microwave-oven') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>Microwave Oven Service & Repair</a></li>
-                            <li><a href="{{ url('/refrigerator') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>Refrigerator & Fridge Repair</a></li>
-                            <li><a href="{{ url('/washing-machine') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>Washing Machine Service</a></li>
+                            <li><a href="{{ url('/ac-service-repair-kochi') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>Air Conditioner Repair & Servicing</a></li>
+                            <li><a href="{{ url('/microwave-oven-repair-kochi') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>Microwave Oven Service & Repair</a></li>
+                            <li><a href="{{ url('/refrigerator-repair-service-kochi') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>Refrigerator & Fridge Repair</a></li>
+                            <li><a href="{{ url('/washing-machine-repair-service-kochi') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>Washing Machine Service</a></li>
                             <li><a href="{{ url('/water-purifier') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>RO Water Purifier Repair</a></li>
                         </ul>
                     </div>

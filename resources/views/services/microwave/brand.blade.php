@@ -3,7 +3,7 @@
 @section('title', $brandData['meta_title'])
 @section('meta_description', $brandData['meta_description'])
 @section('meta_keywords', strtolower($brandData['name']) . ' microwave repair, ' . strtolower($brandData['name']) . ' microwave service Kochi, magnetron replacement, ' . strtolower($brandData['name']) . ' oven technician')
-@section('canonical', url('/microwave-oven/' . $brandData['slug'] . '/'))
+@section('canonical', url('/microwave-oven/' . $brandData['slug']))
 
 @section('schema')
 <script type="application/ld+json">
@@ -12,7 +12,7 @@
   "@@graph": [
     {
       "@@type": "Service",
-      "@@id": "{{ url('/microwave-oven/' . $brandData['slug'] . '/') }}#service",
+      "@@id": "{{ url('/microwave-oven/' . $brandData['slug']) }}#service",
       "name": "{{ $brandData['h1'] }}",
       "provider": {
         "@@type": "LocalBusiness",
@@ -28,7 +28,7 @@
     },
     {
       "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/microwave-oven/' . $brandData['slug'] . '/') }}#breadcrumb",
+      "@@id": "{{ url('/microwave-oven/' . $brandData['slug']) }}#breadcrumb",
       "itemListElement": [
         {
           "@@type": "ListItem",
@@ -46,19 +46,19 @@
           "@@type": "ListItem",
           "position": 3,
           "name": "Microwave Oven",
-          "item": "{{ url('/microwave-oven/') }}"
+          "item": "{{ url('/microwave-oven-repair-kochi') }}"
         },
         {
           "@@type": "ListItem",
           "position": 4,
           "name": "{{ $brandData['name'] }}",
-          "item": "{{ url('/microwave-oven/' . $brandData['slug'] . '/') }}"
+          "item": "{{ url('/microwave-oven/' . $brandData['slug']) }}"
         }
       ]
     },
     {
       "@@type": "FAQPage",
-      "@@id": "{{ url('/microwave-oven/' . $brandData['slug'] . '/') }}#faq",
+      "@@id": "{{ url('/microwave-oven/' . $brandData['slug']) }}#faq",
       "mainEntity": [
         @foreach($brandData['faqs'] as $index => $faq)
         {
@@ -85,7 +85,7 @@
             <ol class="breadcrumb mb-0">
                 <li class="breadcrumb-item"><a href="{{ url('/') }}" class="text-decoration-none">Home</a></li>
                 <li class="breadcrumb-item"><a href="{{ url('/services') }}" class="text-decoration-none">Services</a></li>
-                <li class="breadcrumb-item"><a href="{{ url('/microwave-oven/') }}" class="text-decoration-none">Microwave Oven</a></li>
+                <li class="breadcrumb-item"><a href="{{ url('/microwave-oven-repair-kochi') }}" class="text-decoration-none">Microwave Oven</a></li>
                 <li class="breadcrumb-item active" aria-current="page">{{ $brandData['name'] }}</li>
             </ol>
         </nav>
@@ -283,13 +283,13 @@
         <h2 id="other-brands-heading" class="h4 fw-bold mb-4 text-center">Explore Other Microwave Oven Brands We Service</h2>
         <div class="d-flex flex-wrap gap-2 justify-content-center mb-4">
             @foreach($otherBrands as $ob)
-            <a href="{{ url('/microwave-oven/' . $ob['slug'] . '/') }}" class="btn btn-sm btn-outline-secondary rounded-pill bg-white px-3 py-2">
+            <a href="{{ url('/microwave-oven/' . $ob['slug']) }}" class="btn btn-sm btn-outline-secondary rounded-pill bg-white px-3 py-2">
                 {{ $ob['name'] }} Microwave
             </a>
             @endforeach
         </div>
         <div class="p-3 bg-white rounded-3 border text-center small text-muted mx-auto" style="max-width: 800px;">
-            Looking for other home appliance services? We also provide certified <a href="{{ url('/ac/') }}" class="text-primary fw-semibold text-decoration-underline">Air Conditioner (AC) Repair</a>, <a href="{{ url('/service/washing-machine-repair') }}" class="text-primary fw-semibold text-decoration-underline">Washing Machine Repair</a>, and <a href="{{ url('/service/refrigerator-repair') }}" class="text-primary fw-semibold text-decoration-underline">Refrigerator Repair</a> across Kochi.
+            Looking for other home appliance services? We also provide certified <a href="{{ url('/ac-service-repair-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Air Conditioner (AC) Repair</a>, <a href="{{ url('/washing-machine-repair-service-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Washing Machine Repair</a>, and <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Refrigerator Repair</a> across Kochi.
         </div>
     </div>
 </section>

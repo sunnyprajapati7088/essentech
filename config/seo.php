@@ -14,6 +14,26 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Permanent (301) redirects: old/duplicate URL => the one final URL
+    |--------------------------------------------------------------------------
+    | Also used by App\Http\Middleware\CanonicalUrl so that "/ac/" or
+    | "www.essentechs.com/ac" go to the final page in ONE hop (no chains).
+    | "/blogs/{slug}" -> "/blog/{slug}" is handled as a prefix.
+    */
+    'redirects' => [
+        '/ac' => '/ac-service-repair-kochi',
+        '/service/ac-service' => '/ac-service-repair-kochi',
+        '/refrigerator' => '/refrigerator-repair-service-kochi',
+        '/service/refrigerator-repair' => '/refrigerator-repair-service-kochi',
+        '/washing-machine' => '/washing-machine-repair-service-kochi',
+        '/service/washing-machine-repair' => '/washing-machine-repair-service-kochi',
+        '/microwave-oven' => '/microwave-oven-repair-kochi',
+        '/service/microwave-oven-repair' => '/microwave-oven-repair-kochi',
+        '/blogs' => '/blog',
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
     | Sitemap
     |--------------------------------------------------------------------------
     | The XML is cached and rebuilt automatically when a blog post or offer is

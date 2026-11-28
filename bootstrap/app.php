@@ -16,7 +16,9 @@ return Application::configure(basePath: dirname(__DIR__))
         $middleware->validateCsrfTokens(except: [
             'lp/lead/submit',
         ]);
-        $middleware->web(append: [
+        $middleware->web(prepend: [
+            \App\Http\Middleware\CanonicalUrl::class, // www -> non-www, no trailing slash (301)
+        ], append: [
             \App\Http\Middleware\SecurityHeaders::class,
         ]);
     })

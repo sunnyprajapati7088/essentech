@@ -251,7 +251,7 @@
             @foreach($brands as $b)
             @php $logo = \App\Services\ApplianceCatalogService::getBrandLogo($b['slug']); @endphp
             <div class="col-lg-4 col-md-6">
-                <a href="{{ url('/washing-machine/' . $b['slug'] . '/') }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
+                <a href="{{ url('/washing-machine/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom">
                         <div class="d-flex align-items-center" style="height: 48px;">
                             @if($logo)

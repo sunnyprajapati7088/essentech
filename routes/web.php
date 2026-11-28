@@ -13,6 +13,7 @@ use App\Http\Controllers\ContactController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\OfferController;
 use App\Http\Controllers\PageController;
+use App\Http\Controllers\PermanentRedirectController;
 use App\Http\Controllers\RefrigeratorController;
 use App\Http\Controllers\ServiceController;
 use App\Http\Controllers\MicrowaveOvenController;
@@ -30,22 +31,36 @@ Route::get('/gallery', [PageController::class, 'gallery'])->name('gallery');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
 Route::get('/terms', [PageController::class, 'terms'])->name('terms');
 
-// Dedicated SEO Appliance Service Hubs & Recommended URLs
+// Main appliance service pages (the one URL per service that should rank).
+// The short duplicate URLs (/ac, /microwave-oven, ...) 301 to these; see "Old URLs" below.
 Route::get('/ac-service-repair-kochi', [AcController::class, 'index'])->name('ac.recommended');
-Route::get('/ac', [AcController::class, 'index'])->name('ac.index');
 Route::get('/ac/{brand}', [AcController::class, 'showBrand'])->name('ac.brand');
 
 Route::get('/microwave-oven-repair-kochi', [MicrowaveOvenController::class, 'index'])->name('microwave.recommended');
-Route::get('/microwave-oven', [MicrowaveOvenController::class, 'index'])->name('microwave.index');
 Route::get('/microwave-oven/{brand}', [MicrowaveOvenController::class, 'showBrand'])->name('microwave.brand');
 
 Route::get('/refrigerator-repair-service-kochi', [RefrigeratorController::class, 'index'])->name('refrigerator.recommended');
-Route::get('/refrigerator', [RefrigeratorController::class, 'index'])->name('refrigerator.index');
 Route::get('/refrigerator/{brand}', [RefrigeratorController::class, 'showBrand'])->name('refrigerator.brand');
 
 Route::get('/washing-machine-repair-service-kochi', [WashingMachineController::class, 'index'])->name('washingMachine.recommended');
-Route::get('/washing-machine', [WashingMachineController::class, 'index'])->name('washingMachine.index');
 Route::get('/washing-machine/{brand}', [WashingMachineController::class, 'showBrand'])->name('washingMachine.brand');
+
+// Old / duplicate URLs -> 301 to the one final URL (list in config/seo.php, query string is kept).
+// The old route names are kept so any route('...') call left somewhere still works.
+$oldRouteNames = [
+    '/ac' => 'ac.index', '/service/ac-service' => 'acServices',
+    '/refrigerator' => 'refrigerator.index', '/service/refrigerator-repair' => 'refrigerator',
+    '/washing-machine' => 'washingMachine.index', '/service/washing-machine-repair' => 'washingMachine',
+    '/microwave-oven' => 'microwave.index', '/service/microwave-oven-repair' => 'microWaveOpen',
+    '/blogs' => 'blogs',
+];
+foreach (config('seo.redirects', []) as $from => $to) {
+    $route = Route::get($from, PermanentRedirectController::class)->defaults('to', $to);
+    if (isset($oldRouteNames[$from])) {
+        $route->name($oldRouteNames[$from]);
+    }
+}
+Route::get('/blogs/{slug}', PermanentRedirectController::class)->defaults('to', '/blog/{slug}')->name('blogs.details');
 
 Route::get('/water-purifier', [WaterPurifierController::class, 'index'])->name('waterPurifier.index');
 
@@ -62,20 +77,14 @@ Route::get('/robots.txt', function () {
     return response(file_get_contents(public_path('robots.txt')), 200, ['Content-Type' => 'text/plain']);
 })->name('robots.txt');
 
-// Legacy Service Routes (Preserved for Backwards Compatibility & Direct Bookings)
-Route::get('/service/ac-service', [ServiceController::class, 'acService'])->name('acServices');
-Route::get('/service/washing-machine-repair', [ServiceController::class, 'washingMachineRepair'])->name('washingMachine');
-Route::get('/service/refrigerator-repair', [ServiceController::class, 'refrigeratorRepair'])->name('refrigerator');
-Route::get('/service/microwave-oven-repair', [ServiceController::class, 'microwaveOvenRepair'])->name('microWaveOpen');
+// Service pages under /service/ (the old AC, fridge, washing machine and microwave ones redirect, see above)
 Route::get('/service/installation-uninstallation', [ServiceController::class, 'installationUninstallation'])->name('installationUninstallation');
 Route::get('/service/amc', [ServiceController::class, 'amc'])->name('amc');
 Route::post('/contact/store', [ContactController::class, 'store'])->name('contact.store');
 
-// Blog Routes (support both /blog and /blogs)
+// Blog Routes (/blogs and /blogs/{slug} redirect here, see above)
 Route::get('/blog', [PageController::class, 'blog'])->name('blog');
-Route::get('/blogs', [PageController::class, 'blog'])->name('blogs');
 Route::get('/blog/{slug}', [PageController::class, 'blogDetails'])->name('blog.details');
-Route::get('/blogs/{slug}', [PageController::class, 'blogDetails'])->name('blogs.details');
 Route::get('/contact/success', function () {
     return view('success');
 })->name('contact.success');

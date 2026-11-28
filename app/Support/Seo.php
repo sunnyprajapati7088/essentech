@@ -50,6 +50,40 @@ class Seo
             : $url;
     }
 
+    /**
+     * Final form of one of our links: old URLs from config('seo.redirects') are swapped for
+     * their target and trailing slashes removed, so links never point at a redirect.
+     * Other sites' links, anchors, tel:, mailto: etc. are returned unchanged.
+     */
+    public static function finalHref(string $href): string
+    {
+        if (! preg_match('#^(?:https?://(?:www\.)?essentechs\.com)?(/[^?\#]*)?([?\#].*)?$#i', trim($href), $m) || ($m[1] ?? '') === '') {
+            return $href;
+        }
+
+        $path = '/' . trim(preg_replace('#/+#', '/', $m[1]), '/');
+        $redirects = (array) config('seo.redirects', []);
+        if (isset($redirects[$path])) {
+            $path = $redirects[$path];
+        } elseif (str_starts_with($path, '/blogs/')) {
+            $path = '/blog/' . substr($path, strlen('/blogs/'));
+        }
+
+        $absolute = preg_match('#^https?://#i', trim($href));
+
+        return ($absolute ? self::base() : '') . $path . ($m[2] ?? '');
+    }
+
+    /** Rewrite every internal href in an HTML fragment (blog content from the admin) with finalHref(). */
+    public static function fixInternalLinks(?string $html): string
+    {
+        return (string) preg_replace_callback(
+            '#(<a\b[^>]*?\bhref\s*=\s*)(["\'])(.*?)\2#is',
+            fn ($m) => $m[1] . $m[2] . self::finalHref($m[3]) . $m[2],
+            (string) $html
+        );
+    }
+
     /** True when $canonical (empty = self) points at $path itself. */
     public static function isSelfCanonical(?string $canonical, string $path): bool
     {

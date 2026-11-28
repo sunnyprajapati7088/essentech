@@ -78,7 +78,7 @@
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/ac-service-repair-kochi') }}">Air Conditioner (AC) Service</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/refrigerator-repair-service-kochi') }}">Refrigerator Repair & Service</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/washing-machine-repair-service-kochi') }}">Washing Machine Repair</a>
-                <a class="btn btn-link text-white-50 text-start" href="{{ url('/microwave-oven/') }}">Microwave Oven Repair</a>
+                <a class="btn btn-link text-white-50 text-start" href="{{ url('/microwave-oven-repair-kochi') }}">Microwave Oven Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/water-purifier') }}">RO & Water Purifier Service</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/service/amc') }}">Annual Maintenance (AMC)</a>
                 <a class="btn btn-link text-warning text-start fw-semibold" href="{{ url('/offers') }}">Offers & Deals</a>
@@ -145,25 +145,25 @@
             <div class="modal-body">
                 <div class="row text-center g-3">
                     <div class="col-4">
-                        <a href="{{ url('/ac/') }}" class="text-decoration-none text-dark">
+                        <a href="{{ url('/ac-service-repair-kochi') }}" class="text-decoration-none text-dark">
                             <img src="{{ asset('img/air-conditioner.png') }}" alt="Air Conditioner Repair" width="40" height="40">
                             <div class="small mt-2 fw-semibold">AC Repair</div>
                         </a>
                     </div>
                     <div class="col-4">
-                        <a href="{{ url('/service/refrigerator-repair') }}" class="text-decoration-none text-dark">
+                        <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="text-decoration-none text-dark">
                             <img src="{{ asset('img/fridge-repair.png') }}" alt="Refrigerator Repair" width="40" height="40">
                             <div class="small mt-2 fw-semibold">Refrigerator</div>
                         </a>
                     </div>
                     <div class="col-4">
-                        <a href="{{ url('/service/washing-machine-repair') }}" class="text-decoration-none text-dark">
+                        <a href="{{ url('/washing-machine-repair-service-kochi') }}" class="text-decoration-none text-dark">
                             <img src="{{ asset('img/washer.png') }}" alt="Washing Machine Repair" width="40" height="40">
                             <div class="small mt-2 fw-semibold">Washing Machine</div>
                         </a>
                     </div>
                     <div class="col-6">
-                        <a href="{{ url('/microwave-oven/') }}" class="text-decoration-none text-dark">
+                        <a href="{{ url('/microwave-oven-repair-kochi') }}" class="text-decoration-none text-dark">
                             <img src="{{ asset('img/microwave-oven.png') }}" alt="Microwave Oven Repair" width="40" height="40">
                             <div class="small mt-2 fw-semibold">Microwave Oven</div>
                         </a>
