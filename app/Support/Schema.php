@@ -114,6 +114,7 @@ class Schema
             'logo' => ['@type' => 'ImageObject', 'url' => self::asset(self::b('logo'))],
             'image' => self::asset(((array) self::b('images', []))[0] ?? self::b('logo')),
             'telephone' => self::b('phone'),
+            'priceRange' => self::b('price_range'),
             'address' => self::address(),
         ];
     }
