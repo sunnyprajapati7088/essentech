@@ -11,6 +11,7 @@
 {!! \App\Support\Schema::script([
     \App\Support\Schema::article($blog),
     \App\Support\Schema::breadcrumb(['Home' => '/', 'Blog' => '/blog', $blog->title => '/blog/' . $blog->slug]),
+    \App\Support\Schema::faq('/blog/' . $blog->slug, \App\Support\Schema::faqsFromHtml((string) $blog->content)),
 ]) !!}
 @endsection
 

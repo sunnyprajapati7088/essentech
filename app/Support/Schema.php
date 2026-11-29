@@ -195,6 +195,31 @@ class Schema
         ];
     }
 
+    /**
+     * Question/answer pairs from a blog post's own "Frequently Asked Questions" section:
+     * each <h3> question under that <h2>, with the paragraph(s) that follow it as the answer.
+     * Only text that is visible on the page is used, as Google requires.
+     *
+     * @return array<int, array{q: string, a: string}>
+     */
+    public static function faqsFromHtml(string $html): array
+    {
+        if (! preg_match('#<h2\b[^>]*>\s*(?:Frequently Asked Questions|FAQs?)\b.*?</h2>(.*?)(?=<h2\b|$)#is', $html, $section)) {
+            return [];
+        }
+        preg_match_all('#<h3\b[^>]*>(.*?)</h3>(.*?)(?=<h3\b|$)#is', $section[1], $pairs, PREG_SET_ORDER);
+        $faqs = [];
+        foreach ($pairs as [, $question, $answer]) {
+            $q = trim(html_entity_decode(strip_tags($question), ENT_QUOTES | ENT_HTML5));
+            $a = trim(preg_replace('/\s+/', ' ', html_entity_decode(strip_tags($answer), ENT_QUOTES | ENT_HTML5)));
+            if ($q !== '' && $a !== '') {
+                $faqs[] = ['q' => $q, 'a' => $a];
+            }
+        }
+
+        return $faqs;
+    }
+
     /** Blog post, using its schema_type (Article, BlogPosting, TechArticle or HowTo). */
     public static function article(Blog $blog): array
     {
