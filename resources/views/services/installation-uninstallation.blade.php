@@ -15,6 +15,11 @@
     ]),
     \App\Support\Schema::businessRef(),
     \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Installation & Uninstallation' => '/service/installation-uninstallation']),
+    \App\Support\Schema::faq('/service/installation-uninstallation', [
+        ['q' => 'What appliances do you install and uninstall?', 'a' => 'We provide installation and uninstallation for ACs, washing machines, refrigerators, microwaves, TVs, chimneys, dishwashers, and water purifiers. We also handle commercial appliances for offices and shops.'],
+        ['q' => 'Do you provide same-day service in Kochi and Ernakulam?', 'a' => 'Yes, we offer same-day installation and uninstallation services in Kochi, Ernakulam, and nearby areas. Call us at +91 97467 00889 to schedule.'],
+        ['q' => 'Do you provide warranty on installation?', 'a' => 'Yes, EssenTechs provides a service warranty on all installations and uninstallations. Our after-service support ensures long-lasting results.'],
+    ]),
 ]) !!}
 @endsection
 

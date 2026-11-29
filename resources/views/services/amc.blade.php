@@ -14,6 +14,11 @@
     ]),
     \App\Support\Schema::businessRef(),
     \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Annual Maintenance Contracts (AMC)' => '/service/amc']),
+    \App\Support\Schema::faq('/service/amc', [
+        ['q' => 'What appliances are covered under EssenTechs AMC?', 'a' => 'Our AMC covers ACs, washing machines, refrigerators, water purifiers, microwaves, and kitchen appliances. We also offer AMC contracts for commercial appliances in offices and businesses.'],
+        ['q' => 'Do you provide AMC services in all parts of Kerala?', 'a' => 'Yes, we provide AMC services in Kochi, Ernakulam, Thrissur, Trivandrum, Calicut, and across Kerala.'],
+        ['q' => 'How much does an AMC cost?', 'a' => 'AMC costs vary depending on the type of appliance and whether you choose a comprehensive or non-comprehensive plan. Contact us at +91 97467 00889 for a free quote.'],
+    ]),
 ]) !!}
 @endsection
 

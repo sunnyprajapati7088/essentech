@@ -1,5 +1,17 @@
 @extends('layouts.app')
 
+@php
+    // Homepage FAQ: shown on the page and sent to Google as FAQPage, from this one list.
+    $homeFaqs = [
+        ['q' => 'Which home appliances does EssenTechs repair?', 'a' => 'We repair and service split, inverter and window ACs, washing machines (front load, top load and semi-automatic), refrigerators, microwave ovens and RO water purifiers. We also install and uninstall appliances and offer Annual Maintenance Contracts (AMC).'],
+        ['q' => 'Which areas in Kochi do you cover?', 'a' => 'From our office in Kakkanad we cover homes and offices within about 30 km, including Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, Vyttila, Tripunithura, Aluva, Fort Kochi, Angamaly and Perumbavoor.'],
+        ['q' => 'Do your technicians come to my home?', 'a' => 'Yes. EssenTechs is a doorstep service: a technician visits your home or office, checks the appliance, explains the fault and repairs it on site where possible.'],
+        ['q' => 'How do I book an appliance repair?', 'a' => 'Call or WhatsApp us on +91 97467 00889, or send the form on our contact page. Tell us the appliance, its brand, the problem you see and your area, and we will arrange a visit.'],
+        ['q' => 'Which brands do you service?', 'a' => 'We service all major brands, including Samsung, LG, Whirlpool, IFB, Bosch, Haier, Godrej, Panasonic, Voltas, Daikin, Hitachi, Blue Star, Carrier and Lloyd. See our brands page for the full list.'],
+        ['q' => 'How much does an appliance repair cost?', 'a' => 'The cost depends on the appliance, the fault and any spare parts needed. Call or WhatsApp us with the problem for an estimate, and check our offers page for current discounts.'],
+    ];
+@endphp
+
 @section('title', 'Home Appliance Repair in Kochi & Kakkanad | EssenTechs')
 @section('meta_description', 'EssenTechs provides trusted, fast on-site repair services in Kochi, Kerala for ACs, washing machines, refrigerators, and microwave ovens. Call +91 97467 00889.')
 @section('meta_keywords', 'AC repair Kochi, appliance service Kerala, refrigerator repair, washing machine repair, microwave oven service')
@@ -7,7 +19,7 @@
 
 @section('schema')
 {{-- WebSite + LocalBusiness (HomeAndConstructionBusiness), built in App\Support\Schema --}}
-{!! \App\Support\Schema::script([\App\Support\Schema::website(), \App\Support\Schema::business()]) !!}
+{!! \App\Support\Schema::script([\App\Support\Schema::website(), \App\Support\Schema::business(), \App\Support\Schema::faq('/', $homeFaqs)]) !!}
 @endsection
 
 @section('preload')
@@ -606,4 +618,13 @@
             </div>
         </div>
     </div>
+
+    <!-- FAQ Start -->
+    @include('common.faq-section', [
+        'faqId' => 'home-faq',
+        'faqTitle' => 'Frequently Asked Questions',
+        'faqIntro' => 'Quick answers about our appliance repair service in Kochi.',
+        'faqs' => $homeFaqs,
+    ])
+    <!-- FAQ End -->
 @endsection

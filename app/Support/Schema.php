@@ -237,6 +237,11 @@ class Schema
         if ($blog->category) {
             $node['articleSection'] = $blog->category;
         }
+        // Voice assistants: the title and the opening "quick answer" paragraph are the parts to read aloud.
+        $node['speakable'] = [
+            '@type' => 'SpeakableSpecification',
+            'cssSelector' => ['h1', '.blog-post-content > p:first-of-type'],
+        ];
 
         return array_filter($node, fn ($v) => $v !== null && $v !== '');
     }
