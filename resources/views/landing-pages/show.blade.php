@@ -685,6 +685,12 @@
                 text-align: center;
             }
 
+            /* Full width from the first paint (it ends up full width anyway). Without this the column
+               shrink-wraps to ~90px until the photo has loaded, then jumps: a big layout shift. */
+            .lphero-image-col {
+                width: 100%;
+            }
+
             .lphero-subtitle-box {
                 text-align: center;
             }
