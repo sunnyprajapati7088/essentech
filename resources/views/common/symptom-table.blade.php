@@ -1,9 +1,14 @@
 {{--
     "Problem -> likely cause -> what to do" table for a service page.
     Tables like this are what Google lifts into table answers and AI search quotes.
-    Params: $tableId (string), $tableTitle (string), $tableIntro (string), $rows (array of [problem, cause, action])
+    Params: $tableId (string), $tableTitle (string), $tableIntro (string), $rows (array of 3-item rows)
+    Optional: $headers (3 column headings), $caption (note under the table; '' for none), $bg (section background class)
 --}}
-<section class="py-5 bg-white" aria-labelledby="{{ $tableId }}">
+@php
+    $headers = $headers ?? ['Problem you notice', 'Most likely cause', 'What to do'];
+    $caption = $caption ?? 'If you smell burning, see sparks or the MCB trips, switch off at the mains and call a technician.';
+@endphp
+<section class="py-5 {{ $bg ?? 'bg-white' }}" aria-labelledby="{{ $tableId }}">
     <div class="container py-4">
         <div class="text-center mx-auto mb-4" style="max-width: 750px;">
             <h2 id="{{ $tableId }}" class="display-6 fw-bold mb-3">{{ $tableTitle }}</h2>
@@ -13,12 +18,14 @@
             <div class="col-lg-10">
                 <div class="table-responsive">
                     <table class="table table-bordered align-middle bg-white mb-2">
-                        <caption class="small text-muted">If you smell burning, see sparks or the MCB trips, switch off at the mains and call a technician.</caption>
+                        @if ($caption !== '')
+                            <caption class="small text-muted">{{ $caption }}</caption>
+                        @endif
                         <thead class="table-light">
                             <tr>
-                                <th scope="col">Problem you notice</th>
-                                <th scope="col">Most likely cause</th>
-                                <th scope="col">What to do</th>
+                                @foreach ($headers as $header)
+                                    <th scope="col">{{ $header }}</th>
+                                @endforeach
                             </tr>
                         </thead>
                         <tbody>

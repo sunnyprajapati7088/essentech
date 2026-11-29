@@ -119,6 +119,39 @@
                         <li><strong>Renewal:</strong> Easy annual renewal options for continued peace of mind.</li>
                     </ol>
 
+                    <!-- AMC vs Pay Per Visit -->
+                    <h3 class="mt-5" id="amc-vs-visit">AMC or pay per visit: which is better?</h3>
+                    <p>An Annual Maintenance Contract (AMC) is a yearly agreement for planned servicing of your appliances, so they are checked before they break down. Pay per visit means you call a technician only when something goes wrong. This comparison shows how they differ.</p>
+                    <div class="table-responsive">
+                        <table class="table table-bordered align-middle mb-4">
+                            <thead class="table-light">
+                                <tr><th scope="col">Point</th><th scope="col">AMC</th><th scope="col">Pay per visit</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th scope="row">Servicing</th><td>Planned visits through the year</td><td>Only when you call</td></tr>
+                                <tr><th scope="row">Cost planning</th><td>One yearly fee, agreed in advance</td><td>Pay each time; harder to budget</td></tr>
+                                <tr><th scope="row">Breakdowns</th><td>Small faults are often caught early during routine visits</td><td>Problems are usually found after a breakdown</td></tr>
+                                <tr><th scope="row">Best for</th><td>Homes with several appliances, offices, shops and rental flats</td><td>A single appliance with light use</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3 class="mt-4">Comprehensive vs non-comprehensive AMC</h3>
+                    <ul>
+                        <li><strong>Comprehensive AMC:</strong> usually covers service visits, labour and the cost of the spare parts listed in the contract.</li>
+                        <li><strong>Non-comprehensive AMC:</strong> usually covers service visits and labour, while spare parts are charged separately when needed.</li>
+                    </ul>
+                    <p>Ask us which plan suits your appliances, and check exactly which parts and visits are included before you sign.</p>
+
+                    <h3 class="mt-4">Who should take an AMC?</h3>
+                    <ul>
+                        <li>Homes with two or more ACs, or ACs that run most of the day</li>
+                        <li>Offices, clinics, shops and restaurants where a breakdown stops work</li>
+                        <li>Landlords and property managers looking after rental flats</li>
+                        <li>Homes near the coast or backwaters, where salt air wears AC outdoor units faster</li>
+                    </ul>
+
+
                     <!-- FAQs -->
                     <h3 class="mt-5">Frequently Asked Questions About AMC</h3>
                     <div class="accordion" id="amcFaq">

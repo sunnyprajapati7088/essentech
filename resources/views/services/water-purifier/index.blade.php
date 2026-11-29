@@ -151,6 +151,36 @@
     </div>
     <!-- Brands We Service End -->
 
+@include('common.symptom-table', [
+    'tableId' => 'ro-symptom-table',
+    'tableTitle' => 'RO Purifier Problems: Likely Cause and What to Do',
+    'tableIntro' => 'Common RO and UV water purifier problems in Kochi homes, what usually causes them, and what to do next.',
+    'caption' => 'Until the purifier is checked, boil drinking water if you suspect it is not being purified.',
+    'rows' => [
+        ['Water tastes or smells bad', 'Filters past their life, or a dirty storage tank', 'Book a filter change and tank cleaning'],
+        ['Very slow or no purified water', 'Choked pre-filter or membrane, or a weak booster pump', 'Check the inlet tap is fully open, then book a service'],
+        ['Purifier runs non-stop or the tank never fills', 'Faulty float valve or SMPS, or low inlet pressure', 'Switch it off and book a technician'],
+        ['Water leaking from the unit', 'Loose pipe joint, cracked filter housing or a faulty valve', 'Close the inlet valve and book a repair'],
+        ['UV indicator off or blinking', 'UV lamp at the end of its life, or a ballast fault', 'Book a UV lamp check'],
+        ['TDS too high or too low', 'Worn RO membrane, or the TDS controller needs adjusting', 'Book a TDS test and membrane check'],
+    ],
+])
+@include('common.symptom-table', [
+    'tableId' => 'ro-filter-schedule',
+    'tableTitle' => 'How Often to Change RO Purifier Filters',
+    'tableIntro' => 'Typical replacement intervals for a home RO purifier. Hard water and heavy daily use shorten them.',
+    'headers' => ['Part', 'Typical change interval', 'Signs it is due'],
+    'caption' => 'Intervals are typical, not fixed. Always follow your purifier maker\'s manual.',
+    'bg' => 'bg-light',
+    'rows' => [
+        ['Sediment (pre) filter', 'Every 3 to 6 months', 'Brown or muddy filter, slower water flow'],
+        ['Carbon filter', 'Every 6 to 12 months', 'Taste or smell in the purified water'],
+        ['RO membrane', 'Every 1 to 2 years', 'High TDS reading, slow purified water'],
+        ['UV lamp', 'About once a year', 'UV warning light, or the lamp no longer glows'],
+        ['Post-carbon or mineral cartridge', 'Every 6 to 12 months', 'Flat or odd taste after RO'],
+    ],
+])
+
     <!-- FAQs Start -->
     <div class="container-xxl py-5 bg-light">
         <div class="container">

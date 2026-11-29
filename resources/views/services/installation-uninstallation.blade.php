@@ -184,4 +184,35 @@
         </div>
     </div>
     <!-- Service End -->
+@include('common.symptom-table', [
+    'tableId' => 'installation-table',
+    'tableTitle' => 'What Appliance Installation Usually Involves',
+    'tableIntro' => 'What a technician typically does for each appliance, and what to keep ready before the visit.',
+    'headers' => ['Appliance', 'What the technician does', 'What to keep ready'],
+    'caption' => '',
+    'bg' => 'bg-light',
+    'rows' => [
+        ['Split AC', 'Fixes the indoor and outdoor units, connects the copper pipes, wiring and drain pipe, checks for gas leaks and tests the cooling', 'The final spot for both units, a power point near the indoor unit and access to the outside wall'],
+        ['Window AC', 'Fits the unit in the window or wall opening, seals the gaps and tests cooling and drainage', 'An opening of the right size and a power point nearby'],
+        ['Washing machine', 'Connects the inlet and drain hoses, removes the transit bolts on a new machine, levels it and runs a test wash', 'A water tap with a suitable connector and a drain point'],
+        ['Refrigerator', 'Places and levels the fridge with space around it for ventilation, then checks power and cooling', 'A dedicated power point and a stabiliser if your area has voltage drops'],
+        ['Water purifier', 'Fixes the unit to the wall, connects the water inlet and drain line, and checks flow and TDS', 'A water inlet and a power point near the chosen spot'],
+    ],
+])
+
+    <!-- Moving House Tips Start -->
+    <section class="py-5 bg-white" aria-labelledby="moving-tips-heading">
+        <div class="container py-3">
+            <h2 id="moving-tips-heading" class="display-6 fw-bold mb-3">Moving house? Uninstallation tips</h2>
+            <ul class="mb-0" style="max-width: 860px;">
+                <li class="mb-2"><strong>AC:</strong> the gas should be pumped down into the outdoor unit before the pipes are disconnected, so it is not lost. Ask for the copper pipe ends to be sealed for the move.</li>
+                <li class="mb-2"><strong>Washing machine:</strong> refit the transit bolts (or keep the drum steady) before moving, and drain the leftover water from the drain filter.</li>
+                <li class="mb-2"><strong>Refrigerator:</strong> empty and defrost it a day before. After the move, keep it standing upright for a few hours before switching it on.</li>
+                <li class="mb-2"><strong>Water purifier:</strong> close the inlet valve, drain the storage tank and keep the filters upright.</li>
+                <li><strong>Book both visits together:</strong> uninstallation at the old home and installation at the new one, so the appliances are not left unused for long.</li>
+            </ul>
+        </div>
+    </section>
+    <!-- Moving House Tips End -->
+
 @endsection
