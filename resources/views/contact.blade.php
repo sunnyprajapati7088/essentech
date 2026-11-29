@@ -1,4 +1,11 @@
 @extends('layouts.app')
+@php
+    $contactFaqs = [
+        ['q' => 'What should I tell you when I book a repair?', 'a' => 'Tell us the appliance, its brand and model if you know it, the problem or error code you see, when it started, and your area with a nearby landmark. This helps the technician bring the right tools and parts.'],
+        ['q' => 'Can I send a photo or video of the problem?', 'a' => 'Yes. Send it on WhatsApp to +91 97467 00889. A short video of the noise, error code or leak often helps us understand the fault before the visit.'],
+        ['q' => 'Do you repair appliances in offices and shops?', 'a' => 'Yes. Along with homes and flats, we service ACs, refrigerators, water purifiers and other appliances in offices, shops and small businesses across Kochi and Ernakulam.'],
+    ];
+@endphp
 @section('title', 'Contact Us | EssenTechs Home Appliance Repair in Kochi')
 @section('meta_description', 'Contact EssenTechs for fast, reliable doorstep repair of ACs, washing machines, refrigerators, and microwave ovens in Kochi and Ernakulam. Call +91 97467 00889.')
 @section('meta_keywords', 'contact EssenTechs, appliance repair contact, AC mechanic Kochi, Ernakulam appliance service')
@@ -8,6 +15,7 @@
 {!! \App\Support\Schema::script([
     \App\Support\Schema::business(),
     \App\Support\Schema::breadcrumb(['Home' => '/', 'Contact' => '/contact']),
+    \App\Support\Schema::faq('/contact', $contactFaqs),
 ]) !!}
 @endsection
 
@@ -126,4 +134,35 @@
     });
     </script>
     <!-- Contact End -->
+
+    <!-- Booking Help Start -->
+    <section class="py-5 bg-light" aria-labelledby="contact-booking-heading">
+        <div class="container py-3">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <h2 id="contact-booking-heading" class="h3 fw-bold mb-3">What to tell us when you book</h2>
+                    <ul class="mb-0">
+                        <li class="mb-2">The appliance: AC, washing machine, refrigerator, microwave oven or water purifier</li>
+                        <li class="mb-2">The brand and model, if you know it (it is on a sticker on the side or back)</li>
+                        <li class="mb-2">The problem you see and any error code on the display</li>
+                        <li class="mb-2">When it started and whether anything changed, such as a power cut</li>
+                        <li>Your area, a nearby landmark and a convenient time for the visit</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="h3 fw-bold mb-3">Areas we cover from Kakkanad</h2>
+                    <p>We visit homes and offices within about 30 km of our Kakkanad office: Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, Vyttila, Tripunithura, Aluva, Fort Kochi, Angamaly, Perumbavoor and nearby areas.</p>
+                    <p class="mb-0">See what we repair on our <a href="{{ url('/services') }}" class="text-decoration-underline">services page</a>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Booking Help End -->
+
+    @include('common.faq-section', [
+        'faqId' => 'contact-faq',
+        'faqTitle' => 'Questions about booking',
+        'faqIntro' => 'Quick answers before you call or send a message.',
+        'faqs' => $contactFaqs,
+    ])
 @endsection
