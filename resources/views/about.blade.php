@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'About Us | EssenTechs Appliance Repair in Kochi, Kerala')
-@section('meta_description', 'Learn about EssenTechs — Kochi’s trusted home appliance repair specialist. Fast, reliable doorstep repair for ACs, washing machines, refrigerators, and microwave ovens.')
+@section('meta_description', 'Meet EssenTechs, the home appliance repair team based in Kakkanad, Kochi. Doorstep repair for ACs, washing machines, refrigerators and microwave ovens.')
 @section('meta_keywords', 'about EssenTechs, appliance repair Kochi, trusted appliance mechanic Kerala, Ernakulam home service')
 @section('canonical', url('/about'))
 

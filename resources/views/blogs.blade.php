@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'Appliance Repair Blog & DIY Troubleshooting Tips | EssenTechs Kochi')
-@section('meta_description', 'Expert appliance repair tips and troubleshooting guides for AC, refrigerator, washing machine, and microwave ovens in Kochi and Kerala by EssenTechs technicians.')
+@section('title', 'Appliance Repair Tips & Guides | EssenTechs Kochi')
+@section('meta_description', 'Appliance repair tips and troubleshooting guides for ACs, fridges, washing machines and microwaves, written by EssenTechs technicians in Kochi.')
 @section('meta_keywords', 'appliance repair blog, AC troubleshooting Kochi, fridge not cooling, washing machine repair guide, microwave repair tips Kerala')
 @section('canonical', url('/blog'))
 

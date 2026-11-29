@@ -1,8 +1,8 @@
 @extends('layouts.app')
 @section('service_name', 'AC Service & Repair')
 
-@section('title', 'AC Service & Repair in Kochi | Essentechs')
-@section('meta_description', 'Looking for AC service in Kochi? EssenTechs provides professional AC repair and service in Kochi, Kakkanad and Ernakulam for cooling, leakage and other common AC problems.')
+@section('title', 'AC Service & Repair in Kochi | EssenTechs')
+@section('meta_description', 'AC service and repair in Kochi, Kakkanad and Ernakulam by EssenTechs. Doorstep fixes for poor cooling, water leakage, gas refill and other AC faults.')
 @section('meta_keywords', 'AC repair Kochi, AC service Ernakulam, air conditioner maintenance, AC gas charging R32, split AC repair, inverter AC technician, Kakkanad, Kerala')
 @section('canonical', url('/ac-service-repair-kochi'))
 

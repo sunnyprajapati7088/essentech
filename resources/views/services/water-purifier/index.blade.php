@@ -1,8 +1,8 @@
 @extends('layouts.app')
 @section('service_name', 'RO & Water Purifier Service')
 
-@section('title', 'RO & Water Purifier Service in Kochi | Water Filter Repair Kakkanad | Essentechs')
-@section('meta_description', 'Trusted RO service and water purifier repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Membrane replacement, booster pump repair, UV lamp fix, and TDS balancing.')
+@section('title', 'RO & Water Purifier Service in Kochi | EssenTechs')
+@section('meta_description', 'RO service and water purifier repair in Kochi, Kakkanad and Ernakulam by EssenTechs: membrane replacement, booster pump, UV lamp and TDS checks.')
 @section('meta_keywords', 'RO service in Kochi, water purifier repair Kochi, RO repair near me, Kent RO service Kochi, Aquaguard repair Kakkanad, water filter service Ernakulam')
 @section('canonical', url('/water-purifier'))
 

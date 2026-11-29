@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Appliance Service Offers & Discounts in Kochi | EssenTechs')
-@section('meta_description', 'Save on home appliance repairs with verified seasonal offers and discounts in Kochi, Kakkanad, and Ernakulam from EssenTechs. AC, fridge, washer, and microwave deals.')
+@section('meta_description', 'Seasonal offers and discounts on AC, fridge, washing machine and microwave repair in Kochi, Kakkanad and Ernakulam from EssenTechs.')
 @section('meta_keywords', 'AC service offer Kochi, appliance repair discounts Kochi, fridge repair offers Kakkanad, washing machine service discount Ernakulam')
 @section('canonical', url('/offers'))
 

@@ -1,8 +1,8 @@
 @extends('layouts.app')
 @section('service_name', 'Refrigerator Repair & Service')
 
-@section('title', 'Refrigerator Repair & Service in Kochi | Essentechs')
-@section('meta_description', 'Professional refrigerator and fridge repair service in Kochi, Kakkanad and Ernakulam for cooling problems, water leakage, freezer issues, unusual noise and other common refrigerator faults.')
+@section('title', 'Refrigerator Repair & Service in Kochi | EssenTechs')
+@section('meta_description', 'Refrigerator repair in Kochi, Kakkanad and Ernakulam by EssenTechs: cooling problems, water leakage, freezer issues, noise and other fridge faults.')
 @section('meta_keywords', 'refrigerator repair in Kochi, fridge service Kochi, refrigerator repair Kakkanad, fridge service Ernakulam, double door fridge repair, inverter refrigerator repair, Kochi, Kerala')
 @section('canonical', url('/refrigerator-repair-service-kochi'))
 

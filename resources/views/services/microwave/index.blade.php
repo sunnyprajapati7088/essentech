@@ -1,8 +1,8 @@
 @extends('layouts.app')
 @section('service_name', 'Microwave Oven Repair & Service')
 
-@section('title', 'Microwave Oven Service & Repair | Essentechs')
-@section('meta_description', 'Reliable microwave oven service and repair solutions from EssenTechs in Kochi. Fast troubleshooting for heating failures, magnetron sparking, and touch panel errors.')
+@section('title', 'Microwave Oven Repair & Service in Kochi | EssenTechs')
+@section('meta_description', 'Microwave oven service and repair in Kochi by EssenTechs. Fast fixes for heating failures, magnetron sparking and touch panel errors.')
 @section('meta_keywords', 'microwave oven service, microwave repair Kochi, microwave oven maintenance, magnetron repair, convection microwave service, Kochi, Ernakulam')
 @section('canonical', url('/microwave-oven-repair-kochi'))
 
@@ -44,7 +44,7 @@
                 <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block">
                     <i class="fas fa-check-circle me-1" aria-hidden="true"></i> Doorstep Appliance Care Across Kochi
                 </span>
-                <h1 id="hero-title" class="display-4 fw-bold text-dark mb-4">Microwave Oven Service & Repair</h1>
+                <h1 id="hero-title" class="display-4 fw-bold text-dark mb-4">Microwave Oven Service & Repair in Kochi</h1>
                 <p class="lead text-muted mb-4">
                     Reliable microwave oven service and repair solutions from EssenTechs.
                 </p>

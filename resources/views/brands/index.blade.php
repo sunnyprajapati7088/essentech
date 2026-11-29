@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Supported Home Appliance Brands in Kochi | EssenTechs')
-@section('meta_description', 'Explore supported AC, refrigerator, washing machine, and microwave oven brands serviced across Kochi, Kakkanad, and Ernakulam by EssenTechs. Certified component-level repair.')
+@section('meta_description', 'The AC, refrigerator, washing machine and microwave oven brands we repair across Kochi, Kakkanad and Ernakulam, with doorstep service by EssenTechs.')
 @section('meta_keywords', 'appliance brands Kochi, AC brands, refrigerator brands, washing machine brands, microwave brands, EssenTechs')
 @section('canonical', url('/brands'))
 

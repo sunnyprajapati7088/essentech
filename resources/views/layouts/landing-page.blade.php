@@ -9,6 +9,9 @@
     {{-- Dynamic SEO Meta --}}
     <meta name="description" content="@yield('meta_description', 'Best AC repair and home appliance services in Kerala by EssenTechs.')">
     <meta name="keywords" content="@yield('meta_keywords', 'AC repair, appliance service, refrigerator repair, washing machine repair')">
+    {{-- This old layout is only used by /home-appliances-repair-service, which repeats the homepage
+         (7 H1s, Kerala-wide title). Kept reachable for any ad links, but hidden from search. --}}
+    <meta name="robots" content="@yield('robots', 'noindex, follow')">
     <link rel="canonical" href="{{ \App\Support\Seo::url(html_entity_decode(trim($__env->yieldContent('canonical')), ENT_QUOTES) ?: null) }}">
 
     {{-- Schema / Structured Data --}}

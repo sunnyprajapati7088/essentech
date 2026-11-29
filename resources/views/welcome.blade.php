@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'EssenTechs - Top Home Appliance & AC Repair Services in Kerala')
+@section('title', 'Home Appliance Repair in Kochi & Kakkanad | EssenTechs')
 @section('meta_description', 'EssenTechs provides trusted, fast on-site repair services in Kochi, Kerala for ACs, washing machines, refrigerators, and microwave ovens. Call +91 97467 00889.')
 @section('meta_keywords', 'AC repair Kochi, appliance service Kerala, refrigerator repair, washing machine repair, microwave oven service')
 @section('canonical', url('/'))
@@ -30,7 +30,7 @@
                         <div class="container">
                             <div class="row justify-content-center">
                                 <div class="col-lg-7 pt-5">
-                                    <h1 class="display-4 text-white mb-4 animated slideInDown">We Provide Best Repair Services in Kerala</h1>
+                                    <h1 class="display-4 text-white mb-4 animated slideInDown">Home Appliance Repair Services in Kochi</h1>
                                     <p class="fs-5 text-light mb-4 pb-2 mx-sm-5 animated slideInDown">Experience fast,
                                         reliable, and affordable repairs for all your home appliances. Whether it’s an AC,
                                         refrigerator, washing machine, or microwave, our skilled technicians use genuine

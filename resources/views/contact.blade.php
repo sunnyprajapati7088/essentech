@@ -18,7 +18,7 @@
         <div class="container">
             <div class="row g-5">
                 <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
-                    <h1 class="display-6 mb-3">If You Have Any Query, Please Contact Us</h1>
+                    <h1 class="display-6 mb-3">Contact EssenTechs for Appliance Repair in Kochi</h1>
                     <p class="mb-4 text-muted">At EssenTechs, we’re dedicated to keeping your home and business running smoothly.
                         Whether you're a homeowner, office, school, or any organization — we’ve got you covered with
                         fast, reliable, and affordable appliance repair services. </p>

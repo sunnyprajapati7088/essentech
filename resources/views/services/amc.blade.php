@@ -1,8 +1,8 @@
 @extends('layouts.app')
 @section('service_name', 'Annual Maintenance Contract (AMC)')
 
-@section('title', 'Annual Maintenance Contracts (AMC) in Kochi | Appliance AMC Services in Ernakulam & Kerala - Essentechs')
-@section('meta_description', 'EssenTechs offers Annual Maintenance Contracts (AMC) in Kochi, Ernakulam & Kerala for appliances like AC, washing machines, refrigerators & more. Affordable AMC plans with expert support.')
+@section('title', 'Annual Maintenance Contract (AMC) in Kochi | EssenTechs')
+@section('meta_description', 'Annual Maintenance Contracts (AMC) for ACs, washing machines, refrigerators and more in Kochi and Ernakulam. Planned servicing by EssenTechs.')
 @section('schema')
 {{-- Service + provider + breadcrumb (built in App\Support\Schema) --}}
 {!! \App\Support\Schema::script([

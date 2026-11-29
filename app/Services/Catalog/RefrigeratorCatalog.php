@@ -206,8 +206,8 @@ class RefrigeratorCatalog
             'samsung' => [
                 'name' => 'Samsung',
                 'slug' => 'samsung',
-                'meta_title' => 'Samsung Refrigerator Repair in Kochi | Fridge Service | Essentechs',
-                'meta_description' => 'Professional Samsung refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Digital Inverter compressors, Twin Cooling Plus, and frost-free PCB circuits.',
+                'meta_title' => 'Samsung Refrigerator Repair in Kochi | EssenTechs',
+                'meta_description' => 'Professional Samsung refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Digital Inverter compressors, Twin Cooling Plus.',
                 'h1' => 'Samsung Refrigerator Repair & Service in Kochi',
                 'badge' => 'Samsung Inverter Specialist',
                 'hero_subtitle' => 'Doorstep repair and preventive servicing for Samsung single door, frost-free double door, French door, and side-by-side refrigerators across Kochi and Ernakulam.',
@@ -282,8 +282,8 @@ class RefrigeratorCatalog
             'lg' => [
                 'name' => 'LG',
                 'slug' => 'lg',
-                'meta_title' => 'LG Refrigerator Repair in Kochi | Fridge Service | Essentechs',
-                'meta_description' => 'Reliable LG refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Smart Inverter & Linear compressors, DoorCooling+, and PCB repair.',
+                'meta_title' => 'LG Refrigerator Repair in Kochi | EssenTechs',
+                'meta_description' => 'Reliable LG refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Smart Inverter & Linear compressors, DoorCooling+.',
                 'h1' => 'LG Refrigerator Repair & Service in Kochi',
                 'badge' => 'LG Smart Inverter Specialist',
                 'hero_subtitle' => 'Fast, certified doorstep service for LG single door, double door frost-free, InstaView, and side-by-side refrigerators in Kochi and Ernakulam.',
@@ -348,7 +348,7 @@ class RefrigeratorCatalog
             'whirlpool' => [
                 'name' => 'Whirlpool',
                 'slug' => 'whirlpool',
-                'meta_title' => 'Whirlpool Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Whirlpool Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Doorstep Whirlpool refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in IntelliFresh, 6th Sense, and Protton triple-door models.',
                 'h1' => 'Whirlpool Refrigerator Repair & Service in Kochi',
                 'badge' => 'Whirlpool 6th Sense Specialist',
@@ -402,7 +402,7 @@ class RefrigeratorCatalog
             'godrej' => [
                 'name' => 'Godrej',
                 'slug' => 'godrej',
-                'meta_title' => 'Godrej Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Godrej Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Certified Godrej refrigerator repair and fridge service in Kochi, Kakkanad, and Ernakulam by EssenTechs. Fast fix for Edge Pro, Eon, and inverter models.',
                 'h1' => 'Godrej Refrigerator Repair & Service in Kochi',
                 'badge' => 'Godrej Appliance Specialist',
@@ -447,8 +447,8 @@ class RefrigeratorCatalog
             'haier' => [
                 'name' => 'Haier',
                 'slug' => 'haier',
-                'meta_title' => 'Haier Refrigerator Repair in Kochi | Fridge Service | Essentechs',
-                'meta_description' => 'Expert Haier refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Bottom Mount refrigerators, Triple Inverter, and Side-by-Side models.',
+                'meta_title' => 'Haier Refrigerator Repair in Kochi | EssenTechs',
+                'meta_description' => 'Expert Haier refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Bottom Mount refrigerators, Triple Inverter.',
                 'h1' => 'Haier Refrigerator Repair & Service in Kochi',
                 'badge' => 'Haier Bottom Mount Specialist',
                 'hero_subtitle' => 'Doorstep repair for Haier bottom mounted, French door, and Triple Inverter refrigerators in Kochi and Ernakulam.',
@@ -492,7 +492,7 @@ class RefrigeratorCatalog
             'panasonic' => [
                 'name' => 'Panasonic',
                 'slug' => 'panasonic',
-                'meta_title' => 'Panasonic Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Panasonic Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Certified Panasonic refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Econavi sensors, Prime Fresh, and Inverter models.',
                 'h1' => 'Panasonic Refrigerator Repair & Service in Kochi',
                 'badge' => 'Panasonic Econavi Specialist',
@@ -536,7 +536,7 @@ class RefrigeratorCatalog
             'ifb' => [
                 'name' => 'IFB',
                 'slug' => 'ifb',
-                'meta_title' => 'IFB Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'IFB Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast, certified IFB refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Component-level repair for IFB frost-free and inverter models.',
                 'h1' => 'IFB Refrigerator Repair & Service in Kochi',
                 'badge' => 'IFB Appliance Specialist',
@@ -579,7 +579,7 @@ class RefrigeratorCatalog
             'bosch' => [
                 'name' => 'Bosch',
                 'slug' => 'bosch',
-                'meta_title' => 'Bosch Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Bosch Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Specialized Bosch refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Expert care for VitaFresh, VarioInverter, and Side-by-Side models.',
                 'h1' => 'Bosch Refrigerator Repair & Service in Kochi',
                 'badge' => 'Bosch German Engineering Specialist',
@@ -624,7 +624,7 @@ class RefrigeratorCatalog
             'electrolux' => [
                 'name' => 'Electrolux',
                 'slug' => 'electrolux',
-                'meta_title' => 'Electrolux Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Electrolux Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Dependable Electrolux refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in NutriFresh Inverter and TasteSeal models.',
                 'h1' => 'Electrolux Refrigerator Repair & Service in Kochi',
                 'badge' => 'Electrolux Inverter Specialist',
@@ -668,7 +668,7 @@ class RefrigeratorCatalog
             'hitachi' => [
                 'name' => 'Hitachi',
                 'slug' => 'hitachi',
-                'meta_title' => 'Hitachi Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Hitachi Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Premium Hitachi refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Dual Fan Cooling and French Door models.',
                 'h1' => 'Hitachi Refrigerator Repair & Service in Kochi',
                 'badge' => 'Hitachi Dual Fan Cooling Specialist',
@@ -712,7 +712,7 @@ class RefrigeratorCatalog
             'voltas' => [
                 'name' => 'Voltas',
                 'slug' => 'voltas',
-                'meta_title' => 'Voltas Beko Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Voltas Beko Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast Voltas Beko refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in HarvestFresh, ProSmart Inverter, and NeoFrost models.',
                 'h1' => 'Voltas Beko Refrigerator Repair & Service in Kochi',
                 'badge' => 'Voltas Beko Specialist',
@@ -755,7 +755,7 @@ class RefrigeratorCatalog
             'videocon' => [
                 'name' => 'Videocon',
                 'slug' => 'videocon',
-                'meta_title' => 'Videocon Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Videocon Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Affordable Videocon refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Component replacement for single and double door models.',
                 'h1' => 'Videocon Refrigerator Repair & Service in Kochi',
                 'badge' => 'Videocon Service Support',
@@ -798,7 +798,7 @@ class RefrigeratorCatalog
             'kelvinator' => [
                 'name' => 'Kelvinator',
                 'slug' => 'kelvinator',
-                'meta_title' => 'Kelvinator Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Kelvinator Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Dependable Kelvinator refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Fast service for Direct Cool and Frost Free models.',
                 'h1' => 'Kelvinator Refrigerator Repair & Service in Kochi',
                 'badge' => 'Kelvinator Refrigerator Specialist',
@@ -841,7 +841,7 @@ class RefrigeratorCatalog
             'siemens' => [
                 'name' => 'Siemens',
                 'slug' => 'siemens',
-                'meta_title' => 'Siemens Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Siemens Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'High-end Siemens refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in hyperFresh, iSensoric, and built-in models.',
                 'h1' => 'Siemens Refrigerator Repair & Service in Kochi',
                 'badge' => 'Siemens Premium Care',
@@ -886,7 +886,7 @@ class RefrigeratorCatalog
             'onida' => [
                 'name' => 'Onida',
                 'slug' => 'onida',
-                'meta_title' => 'Onida Refrigerator Repair in Kochi | Fridge Service | Essentechs',
+                'meta_title' => 'Onida Refrigerator Repair in Kochi | EssenTechs',
                 'meta_description' => 'Affordable Onida refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Reliable doorstep service for direct cool and frost free models.',
                 'h1' => 'Onida Refrigerator Repair & Service in Kochi',
                 'badge' => 'Onida Service Support',

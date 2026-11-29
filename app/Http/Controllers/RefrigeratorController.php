@@ -16,7 +16,7 @@ class RefrigeratorController extends Controller
         $problems = ApplianceCatalogService::getRefrigeratorProblems();
         $brands = ApplianceCatalogService::getRefrigeratorBrands();
 
-        $metaTitle = 'Refrigerator Repair & Service in Kochi | Essentechs';
+        $metaTitle = 'Refrigerator Repair & Service in Kochi | EssenTechs';
         $metaDescription = 'Professional refrigerator and fridge repair service in Kochi, Kakkanad and Ernakulam for cooling problems, water leakage, freezer issues, unusual noise and other common refrigerator faults.';
         $canonical = url('/refrigerator-repair-service-kochi');
 

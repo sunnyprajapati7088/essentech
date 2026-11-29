@@ -1,8 +1,8 @@
 @extends('layouts.app')
 @section('service_name', 'Washing Machine Repair & Service')
 
-@section('title', 'Washing Machine Repair & Service in Kochi | Essentechs')
-@section('meta_description', 'Professional washing machine repair and service in Kochi, Kakkanad and Ernakulam for drainage, spinning, water leakage, vibration, door and other common washing machine problems.')
+@section('title', 'Washing Machine Repair & Service in Kochi | EssenTechs')
+@section('meta_description', 'Washing machine repair in Kochi, Kakkanad and Ernakulam by EssenTechs: drainage, spinning, leakage, vibration, door and other common problems.')
 @section('meta_keywords', 'washing machine repair in Kochi, washing machine service Kochi, washing machine repair Kakkanad, front load repair, top load service Ernakulam, spin problem, drain problem, Kochi, Kerala')
 @section('canonical', url('/washing-machine-repair-service-kochi'))
 

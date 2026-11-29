@@ -12,7 +12,7 @@ class WaterPurifierController extends Controller
         $services = ApplianceCatalogService::getWaterPurifierServices();
         $brands = ApplianceCatalogService::getWaterPurifierBrands();
 
-        $metaTitle = 'RO & Water Purifier Service in Kochi | Water Filter Repair Kakkanad | Essentechs';
+        $metaTitle = 'RO & Water Purifier Service in Kochi | EssenTechs';
         $metaDescription = 'Trusted RO service and water purifier repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Membrane replacement, booster pump repair, UV lamp fix, and TDS balancing.';
         $canonical = url('/water-purifier');
 

@@ -13,8 +13,8 @@ class ApplianceCatalogService
             'samsung' => [
                 'name' => 'Samsung',
                 'slug' => 'samsung',
-                'meta_title' => 'Samsung Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Expert Samsung microwave oven repair in Kochi by EssenTechs. Fast resolution for heating failures, TDS magnetron issues, touch panel errors, and HotBlast convection faults.',
+                'meta_title' => 'Samsung Microwave Oven Repair in Kochi | EssenTechs',
+                'meta_description' => 'Expert Samsung microwave oven repair in Kochi by EssenTechs. Fast resolution for heating failures, TDS magnetron issues, touch panel errors.',
                 'h1' => 'Samsung Microwave Oven Service & Repair',
                 'badge' => 'Specialized Samsung Microwave Support',
                 'hero_subtitle' => 'Professional diagnostic, component-level repair, and maintenance for Samsung solo, grill, and HotBlast™ convection microwaves.',
@@ -100,8 +100,8 @@ class ApplianceCatalogService
             'lg' => [
                 'name' => 'LG',
                 'slug' => 'lg',
-                'meta_title' => 'LG Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Reliable LG microwave oven service and repair in Kochi by EssenTechs. Repairing Smart Inverter magnetrons, NeoChef touch controls, charcoal heaters, and turntable faults.',
+                'meta_title' => 'LG Microwave Oven Repair in Kochi | EssenTechs',
+                'meta_description' => 'Reliable LG microwave oven service and repair in Kochi by EssenTechs. Repairing Smart Inverter magnetrons, NeoChef touch controls, charcoal heaters.',
                 'h1' => 'LG Microwave Oven Service & Repair',
                 'badge' => 'Specialized LG Microwave Care',
                 'hero_subtitle' => 'Expert maintenance, diagnostics, and repairs for LG NeoChef, Smart Inverter, Charcoal Lighting, and conventional microwave ovens.',
@@ -187,8 +187,8 @@ class ApplianceCatalogService
             'ifb' => [
                 'name' => 'IFB',
                 'slug' => 'ifb',
-                'meta_title' => 'IFB Microwave Oven Service & Repair | Essentechs',
-                'meta_description' => 'Professional IFB microwave oven service in Kochi. Prompt repair for convection heating elements, multi-stage cooking PCB faults, turntable motors, and door latches.',
+                'meta_title' => 'IFB Microwave Oven Repair in Kochi | EssenTechs',
+                'meta_description' => 'Professional IFB microwave oven service in Kochi. Prompt repair for convection heating elements, multi-stage cooking PCB faults, turntable motors.',
                 'h1' => 'IFB Microwave Oven Service & Repair',
                 'badge' => 'Expert IFB Microwave Solutions',
                 'hero_subtitle' => 'Complete repair and maintenance for IFB convection, grill, and solo microwave ovens across Kochi and Ernakulam.',
@@ -263,7 +263,7 @@ class ApplianceCatalogService
             'electrolux' => [
                 'name' => 'Electrolux',
                 'slug' => 'electrolux',
-                'meta_title' => 'Electrolux Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Electrolux Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast, expert Electrolux microwave oven service in Kochi by EssenTechs. Repairing European-engineered built-in and countertop microwave ovens with precision.',
                 'h1' => 'Electrolux Microwave Oven Service & Repair',
                 'badge' => 'Premium Electrolux Microwave Service',
@@ -327,7 +327,7 @@ class ApplianceCatalogService
             'bosch' => [
                 'name' => 'Bosch',
                 'slug' => 'bosch',
-                'meta_title' => 'Bosch Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Bosch Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'German-engineered Bosch microwave oven repair in Kochi by EssenTechs. Specialized service for Series 2, 4, 6, and 8 built-in & freestanding microwaves.',
                 'h1' => 'Bosch Microwave Oven Service & Repair',
                 'badge' => 'Precision Bosch Appliance Service',
@@ -391,7 +391,7 @@ class ApplianceCatalogService
             'godrej' => [
                 'name' => 'Godrej',
                 'slug' => 'godrej',
-                'meta_title' => 'Godrej Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Godrej Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast and affordable Godrej microwave oven service in Kochi by EssenTechs. Repairing InstaCook convection ovens, magnetrons, heating elements, and turntables.',
                 'h1' => 'Godrej Microwave Oven Service & Repair',
                 'badge' => 'Affordable Godrej Microwave Care',
@@ -455,7 +455,7 @@ class ApplianceCatalogService
             'onida' => [
                 'name' => 'Onida',
                 'slug' => 'onida',
-                'meta_title' => 'Onida Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Onida Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Prompt Onida microwave oven service in Kochi by EssenTechs. Repairing Power Grill, Black Beauty, and convection microwave ovens at affordable prices.',
                 'h1' => 'Onida Microwave Oven Service & Repair',
                 'badge' => 'Dependable Onida Microwave Repair',
@@ -507,7 +507,7 @@ class ApplianceCatalogService
             'whirlpool' => [
                 'name' => 'Whirlpool',
                 'slug' => 'whirlpool',
-                'meta_title' => 'Whirlpool Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Whirlpool Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Expert Whirlpool microwave oven repair in Kochi by EssenTechs. Servicing Magicook, 6th Sense, convection, and grill microwave ovens with original parts.',
                 'h1' => 'Whirlpool Microwave Oven Service & Repair',
                 'badge' => 'Whirlpool Microwave Care Specialists',
@@ -572,7 +572,7 @@ class ApplianceCatalogService
             'panasonic' => [
                 'name' => 'Panasonic',
                 'slug' => 'panasonic',
-                'meta_title' => 'Panasonic Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Panasonic Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Precision Panasonic microwave oven repair in Kochi by EssenTechs. Experts in Inverter technology, Cyclonic Inverter, and convection microwave servicing.',
                 'h1' => 'Panasonic Microwave Oven Service & Repair',
                 'badge' => 'Panasonic Inverter Microwave Experts',
@@ -637,7 +637,7 @@ class ApplianceCatalogService
             'videocon' => [
                 'name' => 'Videocon',
                 'slug' => 'videocon',
-                'meta_title' => 'Videocon Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Videocon Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast, affordable Videocon microwave oven repair in Kochi by EssenTechs. Servicing classic grill and convection models with dependable parts.',
                 'h1' => 'Videocon Microwave Oven Service & Repair',
                 'badge' => 'Reliable Videocon Microwave Support',
@@ -688,7 +688,7 @@ class ApplianceCatalogService
             'sanyo' => [
                 'name' => 'Sanyo',
                 'slug' => 'sanyo',
-                'meta_title' => 'Sanyo Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Sanyo Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Dedicated Sanyo microwave oven repair in Kochi by EssenTechs. Fast resolution for heating failures, timer issues, and electrical faults.',
                 'h1' => 'Sanyo Microwave Oven Service & Repair',
                 'badge' => 'Sanyo Microwave Service Specialists',
@@ -739,7 +739,7 @@ class ApplianceCatalogService
             'siemens' => [
                 'name' => 'Siemens',
                 'slug' => 'siemens',
-                'meta_title' => 'Siemens Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Siemens Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Expert Siemens built-in & freestanding microwave oven repair in Kochi by EssenTechs. Servicing iQ300, iQ500, and iQ700 models with premium care.',
                 'h1' => 'Siemens Microwave Oven Service & Repair',
                 'badge' => 'Siemens Built-In Microwave Care',
@@ -803,7 +803,7 @@ class ApplianceCatalogService
             'prestige' => [
                 'name' => 'Prestige',
                 'slug' => 'prestige',
-                'meta_title' => 'Prestige Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Prestige Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast Prestige microwave oven repair in Kochi by EssenTechs. Quality service for solo, grill, and convection microwaves with doorstep support.',
                 'h1' => 'Prestige Microwave Oven Service & Repair',
                 'badge' => 'Affordable Prestige Microwave Repair',
@@ -854,7 +854,7 @@ class ApplianceCatalogService
             'haier' => [
                 'name' => 'Haier',
                 'slug' => 'haier',
-                'meta_title' => 'Haier Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Haier Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Reliable Haier microwave oven service in Kochi by EssenTechs. Repairing convection, grill, and solo models with quick turnaround.',
                 'h1' => 'Haier Microwave Oven Service & Repair',
                 'badge' => 'Certified Haier Microwave Care',
@@ -905,7 +905,7 @@ class ApplianceCatalogService
             'morphy-richards' => [
                 'name' => 'Morphy Richards',
                 'slug' => 'morphy-richards',
-                'meta_title' => 'Morphy Richards Microwave Oven Service & Repair | Essentechs',
+                'meta_title' => 'Morphy Richards Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Expert Morphy Richards microwave oven service in Kochi by EssenTechs. Servicing Europa, Salute, and convection models with precision.',
                 'h1' => 'Morphy Richards Microwave Oven Service & Repair',
                 'badge' => 'Morphy Richards Specialists',
@@ -965,7 +965,7 @@ class ApplianceCatalogService
             'daikin' => [
                 'name' => 'Daikin',
                 'slug' => 'daikin',
-                'meta_title' => 'Daikin AC Service & Repair | Essentechs',
+                'meta_title' => 'Daikin AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Expert Daikin AC repair and service in Kochi by EssenTechs. Fast resolution for Neo Swing Inverter compressor faults, E4/U4 error codes, and gas charging.',
                 'h1' => 'Daikin AC Service & Repair',
                 'badge' => 'Specialized Daikin AC Support',
@@ -1037,8 +1037,8 @@ class ApplianceCatalogService
             'voltas' => [
                 'name' => 'Voltas',
                 'slug' => 'voltas',
-                'meta_title' => 'Voltas AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Voltas AC repair and service in Kochi by EssenTechs. Prompt doorstep assistance for All-Weather split & window ACs, cooling issues, E6 errors, and gas filling.',
+                'meta_title' => 'Voltas AC Service & Repair in Kochi | EssenTechs',
+                'meta_description' => 'Expert Voltas AC repair and service in Kochi by EssenTechs. Prompt doorstep assistance for All-Weather split & window ACs, cooling issues, E6 errors.',
                 'h1' => 'Voltas AC Service & Repair',
                 'badge' => 'Specialized Voltas AC Support',
                 'hero_subtitle' => 'Doorstep diagnostic, repair, gas charging, and routine maintenance solutions for Voltas split, window, and adjustable inverter air conditioners across Kochi.',
@@ -1109,8 +1109,8 @@ class ApplianceCatalogService
             'blue-star' => [
                 'name' => 'Blue Star',
                 'slug' => 'blue-star',
-                'meta_title' => 'Blue Star AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Blue Star AC repair and service in Kochi by EssenTechs. Fast resolution for Precision Inverter split ACs, EC errors, gas refilling, and PCB board servicing.',
+                'meta_title' => 'Blue Star AC Service & Repair in Kochi | EssenTechs',
+                'meta_description' => 'Expert Blue Star AC repair and service in Kochi by EssenTechs. Fast resolution for Precision Inverter split ACs, EC errors, gas refilling.',
                 'h1' => 'Blue Star AC Service & Repair',
                 'badge' => 'Specialized Blue Star AC Support',
                 'hero_subtitle' => 'Reliable diagnostic, repair, gas charging, and routine maintenance solutions for Blue Star split, window, and commercial cassette ACs across Kochi.',
@@ -1170,7 +1170,7 @@ class ApplianceCatalogService
             'lg' => [
                 'name' => 'LG',
                 'slug' => 'lg',
-                'meta_title' => 'LG AC Service & Repair | Essentechs',
+                'meta_title' => 'LG AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Expert LG AC repair and service in Kochi by EssenTechs. Fast resolution for LG DUAL Inverter ACs, CH error codes, gas charging, and Ocean Black Fin maintenance.',
                 'h1' => 'LG AC Service & Repair',
                 'badge' => 'Specialized LG AC Support',
@@ -1231,8 +1231,8 @@ class ApplianceCatalogService
             'samsung' => [
                 'name' => 'Samsung',
                 'slug' => 'samsung',
-                'meta_title' => 'Samsung AC Service & Repair | Essentechs',
-                'meta_description' => 'Expert Samsung AC repair and service in Kochi by EssenTechs. Fast resolution for WindFree™ cooling, Digital Inverter faults, E1/C1 error codes, and gas refilling.',
+                'meta_title' => 'Samsung AC Service & Repair in Kochi | EssenTechs',
+                'meta_description' => 'Expert Samsung AC repair and service in Kochi by EssenTechs. Fast resolution for WindFree™ cooling, Digital Inverter faults, E1/C1 error codes.',
                 'h1' => 'Samsung AC Service & Repair',
                 'badge' => 'Specialized Samsung AC Support',
                 'hero_subtitle' => 'Professional diagnostic, repair, gas charging, and routine maintenance solutions for Samsung WindFree™ and Digital Inverter air conditioners across Kochi.',
@@ -1292,7 +1292,7 @@ class ApplianceCatalogService
             'hitachi' => [
                 'name' => 'Hitachi',
                 'slug' => 'hitachi',
-                'meta_title' => 'Hitachi AC Service & Repair | Essentechs',
+                'meta_title' => 'Hitachi AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Expert Hitachi AC repair and service in Kochi by EssenTechs. Fast resolution for Expandable Inverter faults, cooling loss, gas leaks, and sensor error codes.',
                 'h1' => 'Hitachi AC Service & Repair',
                 'badge' => 'Specialized Hitachi AC Support',
@@ -1373,7 +1373,7 @@ class ApplianceCatalogService
             'carrier' => [
                 'name' => 'Carrier',
                 'slug' => 'carrier',
-                'meta_title' => 'Carrier AC Service & Repair | Essentechs',
+                'meta_title' => 'Carrier AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Dependable Carrier AC service and repair in Kochi by EssenTechs. Specialists in Flexicool Inverter split ACs, gas charging, blower cleaning, and PCB repair.',
                 'h1' => 'Carrier AC Service & Repair',
                 'badge' => 'Carrier Cooling Specialists',
@@ -1449,7 +1449,7 @@ class ApplianceCatalogService
             'panasonic' => [
                 'name' => 'Panasonic',
                 'slug' => 'panasonic',
-                'meta_title' => 'Panasonic AC Service & Repair | Essentechs',
+                'meta_title' => 'Panasonic AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Expert Panasonic AC service in Kochi by EssenTechs. Repairing Miraie smart IoT ACs, nanoe-X air purification, inverter PCBs, and refrigerant leaks.',
                 'h1' => 'Panasonic AC Service & Repair',
                 'badge' => 'Panasonic AC Smart Care',
@@ -1514,7 +1514,7 @@ class ApplianceCatalogService
             'godrej' => [
                 'name' => 'Godrej',
                 'slug' => 'godrej',
-                'meta_title' => 'Godrej AC Service & Repair | Essentechs',
+                'meta_title' => 'Godrej AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Affordable and reliable Godrej AC repair in Kochi by EssenTechs. Servicing 5-in-1 Convertible Inverter ACs, gas leakage, coil cleaning, and compressor faults.',
                 'h1' => 'Godrej AC Service & Repair',
                 'badge' => 'Reliable Godrej AC Care',
@@ -1568,7 +1568,7 @@ class ApplianceCatalogService
             'haier' => [
                 'name' => 'Haier',
                 'slug' => 'haier',
-                'meta_title' => 'Haier AC Service & Repair | Essentechs',
+                'meta_title' => 'Haier AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast Haier AC service and repair in Kochi by EssenTechs. Experts in Triple Inverter Plus, Self-Clean technology, PCB diagnostics, and gas charging.',
                 'h1' => 'Haier AC Service & Repair',
                 'badge' => 'Haier Certified AC Care',
@@ -1622,7 +1622,7 @@ class ApplianceCatalogService
             'whirlpool' => [
                 'name' => 'Whirlpool',
                 'slug' => 'whirlpool',
-                'meta_title' => 'Whirlpool AC Service & Repair | Essentechs',
+                'meta_title' => 'Whirlpool AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Reliable Whirlpool AC service in Kochi by EssenTechs. Servicing 6th Sense IntelliComfort, 4-in-1 convertible, and Magicool ACs with fast doorstep support.',
                 'h1' => 'Whirlpool AC Service & Repair',
                 'badge' => 'Whirlpool AC Service Care',
@@ -1676,7 +1676,7 @@ class ApplianceCatalogService
             'lloyd' => [
                 'name' => 'Lloyd',
                 'slug' => 'lloyd',
-                'meta_title' => 'Lloyd AC Service & Repair | Essentechs',
+                'meta_title' => 'Lloyd AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Expert Lloyd AC service and repair in Kochi by EssenTechs. Servicing Havells Lloyd Inverter ACs, Golden Fin coils, gas leaks, and PCB faults.',
                 'h1' => 'Lloyd AC Service & Repair',
                 'badge' => 'Lloyd AC Care Specialists',
@@ -1730,7 +1730,7 @@ class ApplianceCatalogService
             'ifb' => [
                 'name' => 'IFB',
                 'slug' => 'ifb',
-                'meta_title' => 'IFB AC Service & Repair | Essentechs',
+                'meta_title' => 'IFB AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast IFB AC service and repair in Kochi by EssenTechs. Experts in FastCool Inverter ACs, Titanium Gold fins, gas leak detection, and PCB repairs.',
                 'h1' => 'IFB AC Service & Repair',
                 'badge' => 'IFB FastCool AC Support',
@@ -1784,7 +1784,7 @@ class ApplianceCatalogService
             'mitsubishi-electric' => [
                 'name' => 'Mitsubishi Electric',
                 'slug' => 'mitsubishi-electric',
-                'meta_title' => 'Mitsubishi Electric AC Service & Repair | Essentechs',
+                'meta_title' => 'Mitsubishi Electric AC Repair in Kochi | EssenTechs',
                 'meta_description' => 'Precision Mitsubishi Electric AC repair in Kochi by EssenTechs. Servicing MSZ/MUZ Inverter split ACs, Dual Barrier Coating, and silent cooling systems.',
                 'h1' => 'Mitsubishi Electric AC Service & Repair',
                 'badge' => 'Mitsubishi Electric Specialists',
@@ -1838,7 +1838,7 @@ class ApplianceCatalogService
             'mitsubishi-heavy-industries' => [
                 'name' => 'Mitsubishi Heavy Industries',
                 'slug' => 'mitsubishi-heavy-industries',
-                'meta_title' => 'Mitsubishi Heavy Industries AC Service & Repair | Essentechs',
+                'meta_title' => 'Mitsubishi Heavy Industries AC Repair in Kochi | EssenTechs',
                 'meta_description' => 'Expert Mitsubishi Heavy Industries AC service in Kochi by EssenTechs. Servicing SRK/SRC Heavy Duty Inverter split ACs and jet air distribution systems.',
                 'h1' => 'Mitsubishi Heavy Industries AC Service & Repair',
                 'badge' => 'MHI Heavy Duty AC Support',
@@ -1892,7 +1892,7 @@ class ApplianceCatalogService
             'toshiba' => [
                 'name' => 'Toshiba',
                 'slug' => 'toshiba',
-                'meta_title' => 'Toshiba AC Service & Repair | Essentechs',
+                'meta_title' => 'Toshiba AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Precision Toshiba AC service and repair in Kochi by EssenTechs. Servicing DC Twin-Rotary Inverter split ACs, Magic Coil, and PCB diagnostics.',
                 'h1' => 'Toshiba AC Service & Repair',
                 'badge' => 'Toshiba Inverter AC Care',
@@ -1946,8 +1946,8 @@ class ApplianceCatalogService
             'o-general' => [
                 'name' => 'O General',
                 'slug' => 'o-general',
-                'meta_title' => 'O General AC Service & Repair | Essentechs',
-                'meta_description' => 'Master technician service for O General AC in Kochi by EssenTechs. Servicing heavy-duty tropical inverter split ACs, hyper tropical compressors, and PCB repairs.',
+                'meta_title' => 'O General AC Service & Repair in Kochi | EssenTechs',
+                'meta_description' => 'Master technician service for O General AC in Kochi by EssenTechs. Servicing heavy-duty tropical inverter split ACs, hyper tropical compressors.',
                 'h1' => 'O General AC Service & Repair',
                 'badge' => 'O General Heavy Duty Specialists',
                 'hero_subtitle' => 'Uncompromising diagnostic, jet maintenance, and component repair for O General tropical split and window air conditioners in Kochi.',
@@ -2011,7 +2011,7 @@ class ApplianceCatalogService
             'hisense' => [
                 'name' => 'Hisense',
                 'slug' => 'hisense',
-                'meta_title' => 'Hisense AC Service & Repair | Essentechs',
+                'meta_title' => 'Hisense AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast Hisense AC service and repair in Kochi by EssenTechs. Experts in Smart Inverter ACs, gas charging, blower cleaning, and PCB repair.',
                 'h1' => 'Hisense AC Service & Repair',
                 'badge' => 'Hisense AC Service Care',
@@ -2063,7 +2063,7 @@ class ApplianceCatalogService
             'cruise' => [
                 'name' => 'Cruise',
                 'slug' => 'cruise',
-                'meta_title' => 'Cruise AC Service & Repair | Essentechs',
+                'meta_title' => 'Cruise AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Dependable Cruise AC repair in Kochi by EssenTechs. Servicing VarioQool Inverter ACs, Rust-O-Shield coils, gas charging, and PCB faults.',
                 'h1' => 'Cruise AC Service & Repair',
                 'badge' => 'Cruise AC Support Care',
@@ -2108,7 +2108,7 @@ class ApplianceCatalogService
             'onida' => [
                 'name' => 'Onida',
                 'slug' => 'onida',
-                'meta_title' => 'Onida AC Service & Repair | Essentechs',
+                'meta_title' => 'Onida AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast Onida AC repair and service in Kochi by EssenTechs. Servicing Onida Inverter ACs, cooling issues, gas leakage, and electrical faults.',
                 'h1' => 'Onida AC Service & Repair',
                 'badge' => 'Onida AC Care Support',
@@ -2153,7 +2153,7 @@ class ApplianceCatalogService
             'croma' => [
                 'name' => 'Croma',
                 'slug' => 'croma',
-                'meta_title' => 'Croma AC Service & Repair | Essentechs',
+                'meta_title' => 'Croma AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Prompt Croma AC service and repair in Kochi by EssenTechs. Servicing Croma Inverter split ACs, copper condensers, gas refilling, and PCB fixes.',
                 'h1' => 'Croma AC Service & Repair',
                 'badge' => 'Croma AC Care Support',
@@ -2199,7 +2199,7 @@ class ApplianceCatalogService
             'midea' => [
                 'name' => 'Midea',
                 'slug' => 'midea',
-                'meta_title' => 'Midea AC Service & Repair | Essentechs',
+                'meta_title' => 'Midea AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Expert Midea AC repair and service in Kochi by EssenTechs. Servicing Midea Inverter split ACs, Golden Fin technology, PCB errors, and gas leaks.',
                 'h1' => 'Midea AC Service & Repair',
                 'badge' => 'Midea AC Service Experts',
@@ -2246,7 +2246,7 @@ class ApplianceCatalogService
             'haikawa' => [
                 'name' => 'Haikawa',
                 'slug' => 'haikawa',
-                'meta_title' => 'Haikawa AC Service & Repair | Essentechs',
+                'meta_title' => 'Haikawa AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Reliable Haikawa AC service and repair in Kochi by EssenTechs. Servicing split ACs, cooling issues, gas leakage, and electrical maintenance.',
                 'h1' => 'Haikawa AC Service & Repair',
                 'badge' => 'Haikawa AC Support Care',
@@ -2291,7 +2291,7 @@ class ApplianceCatalogService
             'sansui' => [
                 'name' => 'Sansui',
                 'slug' => 'sansui',
-                'meta_title' => 'Sansui AC Service & Repair | Essentechs',
+                'meta_title' => 'Sansui AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast Sansui AC service in Kochi by EssenTechs. Quality repairs for split and window ACs, gas leakage, compressor issues, and blower faults.',
                 'h1' => 'Sansui AC Service & Repair',
                 'badge' => 'Sansui AC Service Support',
@@ -2336,7 +2336,7 @@ class ApplianceCatalogService
             'akai' => [
                 'name' => 'Akai',
                 'slug' => 'akai',
-                'meta_title' => 'Akai AC Service & Repair | Essentechs',
+                'meta_title' => 'Akai AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Prompt Akai AC repair in Kochi by EssenTechs. Servicing split and window ACs with dependable parts, gas charging, and jet cleaning.',
                 'h1' => 'Akai AC Service & Repair',
                 'badge' => 'Akai AC Repair Support',
@@ -2381,7 +2381,7 @@ class ApplianceCatalogService
             'sharp' => [
                 'name' => 'Sharp',
                 'slug' => 'sharp',
-                'meta_title' => 'Sharp AC Service & Repair | Essentechs',
+                'meta_title' => 'Sharp AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Precision Sharp AC repair in Kochi by EssenTechs. Specialists in Plasmacluster ion technology, J-Tech Inverter compressors, and PCB diagnostics.',
                 'h1' => 'Sharp AC Service & Repair',
                 'badge' => 'Sharp Plasmacluster Care',

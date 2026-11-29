@@ -16,7 +16,7 @@ class WashingMachineController extends Controller
         $problems = ApplianceCatalogService::getWashingMachineProblems();
         $brands = ApplianceCatalogService::getWashingMachineBrands();
 
-        $metaTitle = 'Washing Machine Repair & Service in Kochi | Essentechs';
+        $metaTitle = 'Washing Machine Repair & Service in Kochi | EssenTechs';
         $metaDescription = 'Professional washing machine repair and service in Kochi, Kakkanad and Ernakulam for drainage, spinning, water leakage, vibration, door and other common washing machine problems.';
         $canonical = url('/washing-machine-repair-service-kochi');
 
