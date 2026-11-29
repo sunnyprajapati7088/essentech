@@ -283,19 +283,19 @@
                     <div class="row g-3">
                         <div class="col-6 text-end">
                             <img class="img-fluid w-85 wow zoomIn" data-wow-delay="0.1s"
-                                src="{{ asset('img/Gall-15.jpeg') }}" alt="Technician repairing equipment" width="300" height="225" loading="lazy" decoding="async">
+                                src="{{ asset('img/Gall-15.webp') }}" alt="Technician repairing equipment" width="300" height="225" loading="lazy" decoding="async">
                         </div>
                         <div class="col-6 text-start">
                             <img class="img-fluid w-85 wow zoomIn" data-wow-delay="0.3s"
-                                src="{{ asset('img/Gall-03.jpeg') }}" alt="Air conditioning maintenance" width="300" height="225" loading="lazy" decoding="async">
+                                src="{{ asset('img/Gall-03.webp') }}" alt="Air conditioning maintenance" width="300" height="225" loading="lazy" decoding="async">
                         </div>
                         <div class="col-6 text-end">
                             <img class="img-fluid w-70 wow zoomIn" data-wow-delay="0.5s"
-                                src="{{ asset('img/Gall-01.jpeg') }}" alt="Appliance diagnostics" width="300" height="225" loading="lazy" decoding="async">
+                                src="{{ asset('img/Gall-01.webp') }}" alt="Appliance diagnostics" width="300" height="225" loading="lazy" decoding="async">
                         </div>
                         <div class="col-6 text-start">
                             <img class="img-fluid w-52 wow zoomIn" data-wow-delay="0.7s"
-                                src="{{ asset('img/Gall-02.jpeg') }}" alt="Compressor testing" width="300" height="225" loading="lazy" decoding="async">
+                                src="{{ asset('img/Gall-02.webp') }}" alt="Compressor testing" width="300" height="225" loading="lazy" decoding="async">
                         </div>
                     </div>
                 </div>
@@ -306,7 +306,7 @@
 
     <!-- Facts Start -->
     <div class="container-fluid facts my-5 py-5" data-parallax="scroll"
-        data-image-src="{{ asset('img/carousel-1.jpg') }}">
+        data-image-src="{{ asset('img/carousel-1-bg.webp') }}">
         <div class="container py-5">
             <div class="row g-5">
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
@@ -463,7 +463,7 @@
         <div class="container quote px-lg-0">
             <div class="row g-0 mx-lg-0">
                 <div class="col-lg-6 quote-text" data-parallax="scroll"
-                    data-image-src="{{ asset('img/carousel-1.jpg') }}">
+                    data-image-src="{{ asset('img/carousel-1-bg.webp') }}">
                     <div class="h-100 px-4 px-sm-5 ps-lg-0 wow fadeIn" data-wow-delay="0.1s">
                         <h2 class="text-white mb-4">For Individuals And Organisations</h2>
                         <p class="text-light mb-5">At EssenTechs, we’re committed to keeping your home and business running
@@ -473,7 +473,7 @@
                     </div>
                 </div>
                 <div class="col-lg-6 quote-form" data-parallax="scroll"
-                    data-image-src="{{ asset('img/carousel-2.jpg') }}">
+                    data-image-src="{{ asset('img/carousel-2-bg.webp') }}">
                     <div class="h-100 px-4 px-sm-5 pe-lg-0 wow fadeIn" data-wow-delay="0.5s">
                         <form action="{{ route('contact.store') }}" method="POST" toolname="book_appliance_repair" tooldescription="Submit service request for home appliance repair in Kochi">
                             @csrf
