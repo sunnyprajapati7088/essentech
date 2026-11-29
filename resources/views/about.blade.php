@@ -23,13 +23,13 @@
                         <div class="row g-4 mb-4">
                             <div class="col-sm-6">
                                 <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 me-3" src="{{ asset('img/icon/icon-07-primary.png') }}" alt="Expert Technician Icon" width="50" height="50">
+                                    <img class="flex-shrink-0 me-3" src="{{ asset('img/icon/icon-07-primary@2x.png') }}" alt="Expert Technician Icon" width="50" height="50">
                                     <h2 class="h5 mb-0 fw-bold">Expert Technician</h2>
                                 </div>
                             </div>
                             <div class="col-sm-6">
                                 <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 me-3" src="{{ asset('img/icon/icon-09-primary.png') }}" alt="Best Quality Services Icon" width="50" height="50">
+                                    <img class="flex-shrink-0 me-3" src="{{ asset('img/icon/icon-09-primary@2x.png') }}" alt="Best Quality Services Icon" width="50" height="50">
                                     <h2 class="h5 mb-0 fw-bold">Best Quality Services</h2>
                                 </div>
                             </div>

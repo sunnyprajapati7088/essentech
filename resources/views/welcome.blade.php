@@ -241,14 +241,14 @@
                         <div class="row g-4 mb-4">
                             <div class="col-sm-6">
                                 <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 me-3" src="{{ asset('img/icon/icon-07-primary.png') }}"
+                                    <img class="flex-shrink-0 me-3" src="{{ asset('img/icon/icon-07-primary@2x.png') }}"
                                         alt="Expert Certified Technician" width="50" height="50" loading="lazy" decoding="async">
                                     <h3 class="h5 mb-0 fw-bold">Expert Technician</h3>
                                 </div>
                             </div>
                             <div class="col-sm-6">
                                 <div class="d-flex align-items-center">
-                                    <img class="flex-shrink-0 me-3" src="{{ asset('img/icon/icon-09-primary.png') }}"
+                                    <img class="flex-shrink-0 me-3" src="{{ asset('img/icon/icon-09-primary@2x.png') }}"
                                         alt="Best Quality Services" width="50" height="50" loading="lazy" decoding="async">
                                     <h3 class="h5 mb-0 fw-bold">Best Quality Services</h3>
                                 </div>
