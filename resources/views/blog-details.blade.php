@@ -4,6 +4,7 @@
 @section('meta_description', $blog->effective_meta_description)
 @section('meta_keywords', $blog->focus_keyword ?? 'appliance repair, AC repair, Kochi, Kerala')
 @section('canonical', $blog->effective_canonical_url)
+@section('og_image', \App\Support\Schema::blogShareImage($blog))
 
 @section('schema')
 {{-- Uses the post's schema_type (Article, BlogPosting, TechArticle or HowTo), built in App\Support\Schema --}}

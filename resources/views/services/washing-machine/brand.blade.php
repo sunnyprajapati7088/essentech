@@ -3,6 +3,7 @@
 
 @section('title', $brandData['meta_title'])
 @section('meta_description', $brandData['meta_description'])
+@section('og_image', asset('img/og-washing-machine.jpg'))
 @section('meta_keywords', strtolower($brandData['name']) . ' washing machine repair, ' . strtolower($brandData['name']) . ' washer service Kochi, front load repair, spin problem, drain error, Kakkanad, Ernakulam')
 @section('canonical', url('/washing-machine/' . $brandData['slug']))
 

@@ -26,13 +26,13 @@
     <meta property="og:description" content="@yield('meta_description', 'Reliable home appliance repair services in Kochi, Kerala by EssenTechs.')">
     <meta property="og:url" content="{{ $seoCanonical }}">
     <meta property="og:site_name" content="essentechs.com">
-    <meta property="og:image" content="{{ asset('img/EssenTechs-logo.jpeg') }}">
+    <meta property="og:image" content="@yield('og_image', asset('img/og-default.jpg'))">
 
     {{-- Twitter Card --}}
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="@yield('title', 'EssenTechs - Home Appliance Repair Service in Kerala')">
     <meta name="twitter:description" content="@yield('meta_description', 'Reliable home appliance repair services in Kochi, Kerala by EssenTechs.')">
-    <meta name="twitter:image" content="{{ asset('img/EssenTechs-logo.jpeg') }}">
+    <meta name="twitter:image" content="@yield('og_image', asset('img/og-default.jpg'))">
 
     {{-- Structured data (JSON-LD). Each page adds its own via @section('schema'), built in App\Support\Schema:
          home + /contact = LocalBusiness, service pages = Service + BreadcrumbList, blog posts = Article/HowTo/...

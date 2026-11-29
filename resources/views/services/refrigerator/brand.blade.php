@@ -3,6 +3,7 @@
 
 @section('title', $brandData['meta_title'])
 @section('meta_description', $brandData['meta_description'])
+@section('og_image', asset('img/og-refrigerator.jpg'))
 @section('meta_keywords', strtolower($brandData['name']) . ' refrigerator repair, ' . strtolower($brandData['name']) . ' fridge service Kochi, inverter compressor repair, R600a gas refilling, Kakkanad, Ernakulam')
 @section('canonical', url('/refrigerator/' . $brandData['slug']))
 

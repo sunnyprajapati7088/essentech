@@ -3,6 +3,7 @@
 
 @section('title', $brandData['meta_title'])
 @section('meta_description', $brandData['meta_description'])
+@section('og_image', asset('img/og-ac.jpg'))
 @section('meta_keywords', strtolower($brandData['name']) . ' AC repair, ' . strtolower($brandData['name']) . ' AC service Kochi, inverter AC PCB repair, ' . strtolower($brandData['name']) . ' gas charging, Ernakulam')
 @section('canonical', url('/ac/' . $brandData['slug']))
 

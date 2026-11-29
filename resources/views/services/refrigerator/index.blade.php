@@ -3,6 +3,7 @@
 
 @section('title', 'Refrigerator Repair & Service in Kochi | EssenTechs')
 @section('meta_description', 'Refrigerator repair in Kochi, Kakkanad and Ernakulam by EssenTechs: cooling problems, water leakage, freezer issues, noise and other fridge faults.')
+@section('og_image', asset('img/og-refrigerator.jpg'))
 @section('meta_keywords', 'refrigerator repair in Kochi, fridge service Kochi, refrigerator repair Kakkanad, fridge service Ernakulam, double door fridge repair, inverter refrigerator repair, Kochi, Kerala')
 @section('canonical', url('/refrigerator-repair-service-kochi'))
 
@@ -256,6 +257,21 @@
     </div>
 </section>
 <!-- Process Section End -->
+
+@include('common.symptom-table', [
+    'tableId' => 'fridge-symptom-table',
+    'tableTitle' => 'Fridge Problems: Likely Cause and What to Do',
+    'tableIntro' => 'Common single door, double door and side-by-side refrigerator problems, what usually causes them, and what you can safely check first.',
+    'rows' => [
+        ['Fridge not cooling but the freezer is cold', 'Fan or damper fault, or an iced-up evaporator in frost-free models', 'Book a technician; do not chip ice off with sharp tools'],
+        ['Neither section is cooling', 'Compressor, relay or thermostat fault, or a gas leak', 'Check the power supply and stabiliser, then call a technician'],
+        ['Water on the floor', 'Blocked defrost drain or a damaged door gasket', 'Clean the drain hole; if water keeps coming, book a check'],
+        ['Loud noise or repeated clicking', 'Fan blade touching ice, or the compressor relay failing to start', 'Unplug for 5 minutes; if it repeats, call a technician'],
+        ['Too much frost in the freezer', 'Door seal leak, or a defrost heater or timer fault', 'Make sure the door closes fully; book a technician for defrost faults'],
+        ['Fridge runs all the time', 'Dirty condenser coils, no space for ventilation, or low gas', 'Leave space behind the fridge; book a service if it continues'],
+    ],
+])
+@include('common.related-guides', ['guideKeywords' => ['refrigerator', 'fridge'], 'guideTitle' => 'Helpful Fridge Repair Guides'])
 
 <!-- FAQ Section Start -->
 <section class="py-5 bg-light" aria-labelledby="faq-heading">

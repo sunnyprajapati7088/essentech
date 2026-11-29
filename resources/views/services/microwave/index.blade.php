@@ -3,6 +3,7 @@
 
 @section('title', 'Microwave Oven Repair & Service in Kochi | EssenTechs')
 @section('meta_description', 'Microwave oven service and repair in Kochi by EssenTechs. Fast fixes for heating failures, magnetron sparking and touch panel errors.')
+@section('og_image', asset('img/og-microwave.jpg'))
 @section('meta_keywords', 'microwave oven service, microwave repair Kochi, microwave oven maintenance, magnetron repair, convection microwave service, Kochi, Ernakulam')
 @section('canonical', url('/microwave-oven-repair-kochi'))
 
@@ -205,6 +206,21 @@
     </div>
 </section>
 <!-- Process Section End -->
+
+@include('common.symptom-table', [
+    'tableId' => 'microwave-symptom-table',
+    'tableTitle' => 'Microwave Problems: Likely Cause and What to Do',
+    'tableIntro' => 'Common solo, grill and convection microwave problems and what usually causes them. Microwaves hold high voltage inside even when unplugged, so never open the cover.',
+    'rows' => [
+        ['Runs but the food stays cold', 'Failed magnetron, high-voltage diode or capacitor', 'Stop using it and call a technician (high voltage inside)'],
+        ['Sparks inside the cavity', 'Metal in the food, or a burnt waveguide cover', 'Remove any metal; if sparks continue, book a check'],
+        ['Turntable not turning', 'Plate not seated properly, or a turntable motor fault', 'Re-seat the plate and roller ring, then call a technician'],
+        ['Touch panel not responding', 'Moisture, or a faulty membrane keypad or PCB', 'Unplug for 10 minutes; if nothing changes, book a repair'],
+        ['Trips the MCB when started', 'Door switch, capacitor or wiring fault', 'Do not restart it; call a technician'],
+        ['Grill or convection not heating', 'Heater element or convection fan fault', 'Book a technician to test the element'],
+    ],
+])
+@include('common.related-guides', ['guideKeywords' => ['microwave'], 'guideTitle' => 'Helpful Microwave Oven Guides'])
 
 <!-- FAQ Section Start -->
 <section class="py-5 bg-white" aria-labelledby="faq-heading">

@@ -3,6 +3,7 @@
 
 @section('title', 'AC Service & Repair in Kochi | EssenTechs')
 @section('meta_description', 'AC service and repair in Kochi, Kakkanad and Ernakulam by EssenTechs. Doorstep fixes for poor cooling, water leakage, gas refill and other AC faults.')
+@section('og_image', asset('img/og-ac.jpg'))
 @section('meta_keywords', 'AC repair Kochi, AC service Ernakulam, air conditioner maintenance, AC gas charging R32, split AC repair, inverter AC technician, Kakkanad, Kerala')
 @section('canonical', url('/ac-service-repair-kochi'))
 
@@ -256,6 +257,22 @@
     </div>
 </section>
 <!-- Process Section End -->
+
+@include('common.symptom-table', [
+    'tableId' => 'ac-symptom-table',
+    'tableTitle' => 'AC Problems: Likely Cause and What to Do',
+    'tableIntro' => 'Common split and inverter AC problems we see in Kochi homes, what usually causes them, and which ones are safe to check yourself.',
+    'rows' => [
+        ['AC runs but the room does not cool', 'Clogged filter, dirty coil, or low gas from a leak', 'Clean the filters; if it is still weak, book a technician to check the gas pressure'],
+        ['Water dripping from the indoor unit', 'Blocked drain pipe or indoor unit not level', 'Switch off and book a technician to flush the drain line'],
+        ['Bad smell when the AC starts', 'Mould on the coil, drain tray or blower wheel', 'Book a deep jet cleaning of the indoor unit'],
+        ['Outdoor unit fan not spinning', 'Weak capacitor or faulty fan motor', 'Switch off and call a technician (electrical work)'],
+        ['Ice on the copper pipes', 'Low gas or a very dirty filter', 'Switch off, clean the filters, then call a technician'],
+        ['AC trips the MCB or stabiliser', 'Compressor, capacitor or wiring fault', 'Do not keep restarting it; call a technician'],
+        ['Error code on the display', 'Sensor, PCB or communication fault (codes differ by brand)', 'Note the code and share it when you book'],
+    ],
+])
+@include('common.related-guides', ['guideKeywords' => ['ac', 'air conditioner'], 'guideTitle' => 'Helpful AC Repair Guides'])
 
 <!-- FAQ Section Start -->
 <section class="py-5 bg-light" aria-labelledby="ac-faq-heading">

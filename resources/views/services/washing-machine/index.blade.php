@@ -3,6 +3,7 @@
 
 @section('title', 'Washing Machine Repair & Service in Kochi | EssenTechs')
 @section('meta_description', 'Washing machine repair in Kochi, Kakkanad and Ernakulam by EssenTechs: drainage, spinning, leakage, vibration, door and other common problems.')
+@section('og_image', asset('img/og-washing-machine.jpg'))
 @section('meta_keywords', 'washing machine repair in Kochi, washing machine service Kochi, washing machine repair Kakkanad, front load repair, top load service Ernakulam, spin problem, drain problem, Kochi, Kerala')
 @section('canonical', url('/washing-machine-repair-service-kochi'))
 
@@ -256,6 +257,21 @@
     </div>
 </section>
 <!-- Process Section End -->
+
+@include('common.symptom-table', [
+    'tableId' => 'washer-symptom-table',
+    'tableTitle' => 'Washing Machine Problems: Likely Cause and What to Do',
+    'tableIntro' => 'Common front load, top load and semi-automatic washing machine problems, what usually causes them, and what you can safely check first.',
+    'rows' => [
+        ['Drum does not spin', 'Unbalanced load, worn belt, motor or door-lock fault', 'Spread the clothes evenly; if it still will not spin, book a technician'],
+        ['Water does not drain', 'Blocked drain filter or hose, or a failed drain pump', 'Clean the drain filter and check the hose for kinks'],
+        ['Water leaking under the machine', 'Loose hose, worn door gasket or tub seal', 'Tighten the hose connections; call a technician for seal leaks'],
+        ['Heavy shaking or the machine moves', 'Machine not level, transit bolts left in, or worn shock absorbers', 'Level the feet and remove the transit bolts on a new machine'],
+        ['Door will not open after the wash', 'Door lock still engaged, or water left in the drum', 'Wait 2 to 3 minutes after the cycle; drain it if water remains'],
+        ['Error code on the display', 'Water inlet, drain, door or sensor fault (codes differ by brand)', 'Note the code and share it when you book'],
+    ],
+])
+@include('common.related-guides', ['guideKeywords' => ['washing machine'], 'guideTitle' => 'Helpful Washing Machine Guides'])
 
 <!-- FAQ Section Start -->
 <section class="py-5 bg-light" aria-labelledby="faq-heading">

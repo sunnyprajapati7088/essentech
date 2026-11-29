@@ -3,6 +3,7 @@
 
 @section('title', $brandData['meta_title'])
 @section('meta_description', $brandData['meta_description'])
+@section('og_image', asset('img/og-microwave.jpg'))
 @section('meta_keywords', strtolower($brandData['name']) . ' microwave repair, ' . strtolower($brandData['name']) . ' microwave service Kochi, magnetron replacement, ' . strtolower($brandData['name']) . ' oven technician')
 @section('canonical', url('/microwave-oven/' . $brandData['slug']))
 

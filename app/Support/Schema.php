@@ -255,8 +255,26 @@ class Schema
         return self::asset(match (true) {
             str_contains($category, 'fridge'), str_contains($category, 'refrigerator') => 'img/technician-refrigerator.jpg',
             str_contains($category, 'microwave') => 'img/technician-microwave.jpg',
+            str_contains($category, 'washing') => 'img/technician-washing-machine.jpg',
             (bool) preg_match('/\b(ac|air\s*condition\w*)\b/', $category) => 'img/technician-ac.jpg',
             default => 'img/carousel-1.jpg',
+        });
+    }
+
+    /** WhatsApp/Facebook share image: the post's own image, else a 1200x630 photo for its appliance. */
+    public static function blogShareImage(Blog $blog): string
+    {
+        if ($blog->featured_image) {
+            return self::blogImage($blog);
+        }
+        $category = strtolower((string) $blog->category);
+
+        return self::asset(match (true) {
+            str_contains($category, 'fridge'), str_contains($category, 'refrigerator') => 'img/og-refrigerator.jpg',
+            str_contains($category, 'microwave') => 'img/og-microwave.jpg',
+            str_contains($category, 'washing') => 'img/og-washing-machine.jpg',
+            (bool) preg_match('/\b(ac|air\s*condition\w*)\b/', $category) => 'img/og-ac.jpg',
+            default => 'img/og-default.jpg',
         });
     }
 
