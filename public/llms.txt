@@ -1,28 +1,39 @@
-# EssenTechs - Home Appliance Repair Services
+# EssenTechs - Home Appliance Repair in Kochi
 
-> Trusted appliance repair service provider in Kochi, Ernakulam, Kerala (Pincode: 682021).
-> Rated 4.8/5 with over 427+ verified customer reviews.
+> EssenTechs is a doorstep home appliance repair and service company based in Kakkanad, Kochi, Kerala (PIN 682021). Technicians visit homes and offices within about 30 km of Kakkanad to repair ACs, washing machines, refrigerators, microwave ovens and RO water purifiers.
+> Rated 4.8/5 with over 427 customer reviews on Google.
 
-## About EssenTechs
-EssenTechs provides doorstep repair, maintenance, and installation services for major home appliances across Kochi and the greater Ernakulam district.
+## Contact and booking
+- Address: Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52, Kochi, Kerala 682021, India
+- Phone and WhatsApp: +91 97467 00889
+- Email: info@essentechs.com
+- Book: call or WhatsApp with the appliance, brand, problem (or error code) and your area, or use https://essentechs.com/contact
 
-- **Address**: Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52, Kochi, Kerala 682021
-- **Phone**: +91 97467 00889
-- **Email**: info@essentechs.com
-- **Website**: https://essentechs.com
+## Services (one page each)
+- [AC service and repair in Kochi](https://essentechs.com/ac-service-repair-kochi): split, inverter and window ACs; poor cooling, water leakage, gas checks and refilling, jet cleaning, PCB faults.
+- [Washing machine repair in Kochi](https://essentechs.com/washing-machine-repair-service-kochi): front load, top load and semi-automatic; not spinning, not draining, leaks, vibration, error codes.
+- [Refrigerator repair in Kochi](https://essentechs.com/refrigerator-repair-service-kochi): single door, double door and side-by-side; not cooling, frost, water leaks, compressor and gas faults.
+- [Microwave oven repair in Kochi](https://essentechs.com/microwave-oven-repair-kochi): solo, grill and convection; no heating, sparking, turntable and touch panel faults.
+- [RO and water purifier service](https://essentechs.com/water-purifier): filter and membrane changes, booster pump, UV lamp, TDS checks.
+- [Appliance installation and uninstallation](https://essentechs.com/service/installation-uninstallation)
+- [Annual Maintenance Contracts (AMC)](https://essentechs.com/service/amc)
+- [Brands we repair](https://essentechs.com/brands): Samsung, LG, Whirlpool, IFB, Bosch, Haier, Godrej, Panasonic, Voltas, Daikin, Hitachi, Blue Star, Carrier, Lloyd and more, with a page per brand.
 
-## Services Offered
-- **Washing Machine Repair**: Front load, top load, semi-automatic & fully-automatic repairs for Samsung, LG, IFB, Whirlpool, Bosch.
-- **Refrigerator Repair**: Single door, double door, side-by-side, inverter compressor issues, gas charging, cooling faults.
-- **Air Conditioner (AC) Repair & Service**: Split AC, inverter AC, gas refilling, cooling coil repair, jet cleaning, PCB repair.
-- **Microwave Oven Repair**: Solo, grill, and convection microwave magnetron replacement, heating issue fixes.
-- **Television (TV) Repair**: LED, LCD, OLED, 4K Smart TVs display panel replacement, sound repair, motherboard service.
+## Service area (within about 30 km of Kakkanad)
+Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, Elamakkara, Vyttila, Kadavanthra, MG Road, Panampilly Nagar, Thevara, Maradu, Tripunithura, Thiruvankulam, Chottanikkara, Aluva, Eloor, Varapuzha, Fort Kochi, Mattancherry, Vypin, Nedumbassery, Angamaly, Kalady, Perumbavoor, Kolenchery, North Paravur and nearby areas of Ernakulam district.
 
-## Service Coverage Areas in Kerala
-Kakkanad, Edapally, Aluva, Palarivattom, Vyttila, Kalamassery, Thrikkakara, Kaloor, Fort Kochi, Tripunithura, and all of Ernakulam.
+## Repair guides
+- [All repair guides](https://essentechs.com/blog)
+- [AC not cooling: common causes and solutions](https://essentechs.com/blog/ac-not-cooling-common-causes-and-solutions)
+- [Why is my AC leaking water inside the room?](https://essentechs.com/blog/why-is-my-ac-leaking-water-inside-room)
+- [Refrigerator not cooling: common causes and solutions](https://essentechs.com/blog/refrigerator-not-cooling-common-causes-and-solutions)
+- [Why is your fridge leaking water on the floor?](https://essentechs.com/blog/why-is-your-fridge-leaking-water-on-the-floor)
+- [Washing machine not spinning: common causes and solutions](https://essentechs.com/blog/washing-machine-not-spinning-common-causes-and-solutions)
+- [Why is my washing machine not draining water?](https://essentechs.com/blog/why-is-my-washing-machine-not-draining-water)
+- [Microwave oven not heating: common causes and safety tips](https://essentechs.com/blog/microwave-oven-not-heating-common-causes-and-safety-tips)
 
-## Key URLs
-- Homepage: https://essentechs.com/
-- About Us: https://essentechs.com/about
-- Services: https://essentechs.com/services
-- Contact & Booking: https://essentechs.com/contact
+## Other pages
+- [About EssenTechs](https://essentechs.com/about)
+- [All services](https://essentechs.com/services)
+- [Current offers](https://essentechs.com/offers)
+- [Contact and booking](https://essentechs.com/contact)
