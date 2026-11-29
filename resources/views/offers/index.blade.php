@@ -1,4 +1,11 @@
 @extends('layouts.app')
+@php
+    $offerFaqs = [
+        ['q' => 'How do I use an offer?', 'a' => 'Tell us the offer name when you call or WhatsApp +91 97467 00889, or mention it in the contact form. We will confirm whether it applies to your appliance and area before the visit.'],
+        ['q' => 'Where can I use these offers?', 'a' => 'Offers are for homes and offices in our service area, within about 30 km of our Kakkanad office, including Kochi, Edappally, Vyttila, Tripunithura, Aluva, Angamaly and Perumbavoor.'],
+        ['q' => 'How often do the offers change?', 'a' => 'We update offers through the year, for example before summer for AC servicing and after the monsoon. Open any offer card to see exactly what it includes, and check this page again before you book.'],
+    ];
+@endphp
 
 @section('title', 'Appliance Service Offers & Discounts in Kochi | EssenTechs')
 @section('meta_description', 'Seasonal offers and discounts on AC, fridge, washing machine and microwave repair in Kochi, Kakkanad and Ernakulam from EssenTechs.')
@@ -43,6 +50,7 @@
   ]
 }
 </script>
+{!! \App\Support\Schema::script([\App\Support\Schema::faq('/offers', $offerFaqs)]) !!}
 @endsection
 
 @section('content')
@@ -140,4 +148,26 @@
         </div>
     </div>
     <!-- Offers Section End -->
+
+    <!-- How Offers Work Start -->
+    <section class="py-5 bg-white" aria-labelledby="offers-how-heading">
+        <div class="container py-3">
+            <h2 id="offers-how-heading" class="display-6 fw-bold mb-3">How our appliance service offers work</h2>
+            <p style="max-width: 860px;">Our offers cover common services such as AC servicing and jet cleaning, refrigerator and washing machine checks, and annual maintenance. Each offer card above shows the discount and what it includes; open it to read the full details.</p>
+            <ol class="mb-0" style="max-width: 860px;">
+                <li class="mb-2">Pick the offer that matches your appliance and the service you need.</li>
+                <li class="mb-2">Call or WhatsApp us on +91 97467 00889, or use the <a href="{{ url('/contact') }}" class="text-decoration-underline">contact form</a>, and mention the offer.</li>
+                <li class="mb-2">We confirm the details and book a visit at a time that suits you.</li>
+                <li>Our technician checks the appliance and explains the work before starting.</li>
+            </ol>
+        </div>
+    </section>
+    <!-- How Offers Work End -->
+
+    @include('common.faq-section', [
+        'faqId' => 'offers-faq',
+        'faqTitle' => 'Questions about our offers',
+        'faqIntro' => 'Quick answers about using our appliance repair offers in Kochi.',
+        'faqs' => $offerFaqs,
+    ])
 @endsection

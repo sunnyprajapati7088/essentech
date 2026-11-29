@@ -44,7 +44,11 @@
                         <div class="d-flex flex-wrap justify-content-between align-items-center text-muted small mb-4 pb-3 border-bottom">
                             <div class="d-flex align-items-center gap-3">
                                 <span><i class="far fa-user text-primary me-1"></i>{{ $blog->author_name ?? 'EssenTechs Technical Team' }}</span>
-                                <span><i class="far fa-calendar-alt text-primary me-1"></i>{{ $blog->published_at ? $blog->published_at->format('F d, Y') : $blog->created_at->format('F d, Y') }}</span>
+                                @php $publishedOn = $blog->published_at ?? $blog->created_at; @endphp
+                                <span><i class="far fa-calendar-alt text-primary me-1"></i>Published <time datetime="{{ $publishedOn->toDateString() }}">{{ $publishedOn->format('F d, Y') }}</time></span>
+                                @if ($blog->updated_at && $blog->updated_at->gt($publishedOn->copy()->addDay()))
+                                    <span>Updated <time datetime="{{ $blog->updated_at->toDateString() }}">{{ $blog->updated_at->format('F d, Y') }}</time></span>
+                                @endif
                             </div>
                             @if($blog->focus_keyword)
                             <span class="badge bg-light text-secondary border"><i class="fas fa-tag me-1 text-primary"></i>{{ $blog->focus_keyword }}</span>
