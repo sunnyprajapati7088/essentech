@@ -114,7 +114,7 @@
                                 @if($offer->applicable_brand)
                                 <li><i class="fas fa-check text-success me-2"></i><strong>Applicable Brands:</strong> {{ $offer->applicable_brand }}</li>
                                 @endif
-                                <li><i class="fas fa-check text-success me-2"></i><strong>Authentic Spares:</strong> 100% genuine replacement components with warranty</li>
+                                <li><i class="fas fa-check text-success me-2"></i><strong>Spare Parts:</strong> cost explained before any part is replaced</li>
                                 <li><i class="fas fa-check text-success me-2"></i><strong>Doorstep Service:</strong> On-site technician inspection and service execution</li>
                             </ul>
                         </div>

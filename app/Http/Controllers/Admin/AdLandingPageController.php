@@ -81,7 +81,7 @@ class AdLandingPageController extends Controller
             'modal_subtitle' => 'Fill in your details and contact us on WhatsApp.',
             'service_options' => "Washing Machine Repair\nWashing Machine Service\nWashing Machine Installation\nWashing Machine Inspection",
             'problem_options' => "Machine Not Starting\nWater Not Filling\nWater Not Draining\nNot Spinning\nExcessive Vibration\nWater Leakage\nDoor / Lid Problem\nOther Problem",
-            'whatsapp_custom_message' => 'Hello Essen Techs, I want to book Washing Machine Repair Service.',
+            'whatsapp_custom_message' => 'Hello EssenTechs, I want to book Washing Machine Repair Service.',
             'show_floating_button' => true,
             'floating_button_type' => 'both',
             'robots' => AdLandingPage::DEFAULT_ROBOTS,

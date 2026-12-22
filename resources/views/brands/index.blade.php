@@ -70,7 +70,7 @@
         </span>
         <h1 id="brands-hub-title" class="display-4 fw-bold text-dark mb-4">Supported Appliance Brands in Kochi</h1>
         <p class="lead text-muted mx-auto mb-4" style="max-width: 800px;">
-            At EssenTechs, we service all leading Indian and international appliance manufacturers with component-level diagnostics, pure refrigerants, and genuine-grade replacement parts.
+            At EssenTechs, we service all leading Indian and international appliance manufacturers with component-level diagnostics, the correct refrigerants, and replacement parts.
         </p>
         <div class="d-flex justify-content-center gap-3 flex-wrap">
             <a href="#ac-brands" class="btn btn-outline-primary rounded-pill px-4 py-2"><i class="fas fa-snowflake me-1"></i> AC Brands ({{ count($applianceBrands['ac']['brands']) }})</a>

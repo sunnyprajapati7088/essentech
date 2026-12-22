@@ -13,6 +13,7 @@
 @section('schema')
 {{-- LocalBusiness (HomeAndConstructionBusiness) + breadcrumb, built in App\Support\Schema --}}
 {!! \App\Support\Schema::script([
+    \App\Support\Schema::page('ContactPage', '/contact', 'Contact EssenTechs'),
     \App\Support\Schema::business(),
     \App\Support\Schema::breadcrumb(['Home' => '/', 'Contact' => '/contact']),
     \App\Support\Schema::faq('/contact', $contactFaqs),
@@ -24,7 +25,7 @@
     <!-- Contact Start -->
     <div class="container-xxl py-5">
         <div class="container">
-            <div class="row g-5">
+            <div class="row gy-5 gx-lg-5">
                 <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
                     <h1 class="display-6 mb-3">Contact EssenTechs for Appliance Repair in Kochi</h1>
                     <p class="mb-4 text-muted">At EssenTechs, we’re dedicated to keeping your home and business running smoothly.
@@ -73,6 +74,8 @@
                                     <div class="text-danger small">{{ $errors->first('message') }}</div>
                                 @endif
                             </div>
+
+                            @include('common.preferred-time', ['idPrefix' => 'contact', 'col' => 'col-md-6'])
 
                             <input type="hidden" name="page" value="Contact Page">
 
@@ -143,7 +146,7 @@
     <!-- Booking Help Start -->
     <section class="py-5 bg-light" aria-labelledby="contact-booking-heading">
         <div class="container py-3">
-            <div class="row g-5">
+            <div class="row gy-5 gx-lg-5">
                 <div class="col-lg-6">
                     <h2 id="contact-booking-heading" class="h3 fw-bold mb-3">What to tell us when you book</h2>
                     <ul class="mb-0">

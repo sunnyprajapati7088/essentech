@@ -40,9 +40,9 @@
 <!-- Hero Section Start -->
 <section class="py-5 bg-white border-bottom" aria-labelledby="ac-hero-title">
     <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-center gy-5 gx-lg-5">
             <div class="col-lg-7">
-                <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block">
+                <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block text-wrap">
                     <i class="fas fa-snowflake me-1" aria-hidden="true"></i> Doorstep AC Care Across Kochi & Ernakulam
                 </span>
                 <h1 id="ac-hero-title" class="display-4 fw-bold text-dark mb-4">AC Service & Repair in Kochi</h1>

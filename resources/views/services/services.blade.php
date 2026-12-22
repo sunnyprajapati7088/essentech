@@ -6,31 +6,20 @@
 @section('canonical', url('/services'))
 
 @section('schema')
-<script type="application/ld+json">
-{
-  "@@context": "https://schema.org",
-  "@@graph": [
-    {
-      "@@type": "BreadcrumbList",
-      "@@id": "{{ url('/services') }}#breadcrumb",
-      "itemListElement": [
-        {
-          "@@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "{{ url('/') }}"
-        },
-        {
-          "@@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "{{ url('/services') }}"
-        }
-      ]
-    }
-  ]
-}
-</script>
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::page('CollectionPage', '/services', 'Appliance repair services in Kochi', [
+        'AC repair and service' => '/ac-service-repair-kochi',
+        'Washing machine repair' => '/washing-machine-repair-service-kochi',
+        'Refrigerator repair' => '/refrigerator-repair-service-kochi',
+        'Microwave oven repair' => '/microwave-oven-repair-kochi',
+        'RO and water purifier service' => '/water-purifier',
+        'Geyser repair' => '/geyser-repair-kochi',
+        'Appliance installation and uninstallation' => '/service/installation-uninstallation',
+        'Annual maintenance contract (AMC)' => '/service/amc',
+    ]),
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services']),
+]) !!}
 @endsection
 
 @section('content')
@@ -190,7 +179,7 @@
             <div class="row g-5">
                 <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.1s">
                     <h2 class="text-center mb-4">Why Choose EssenTechs?</h2>
-                    <p class="text-center">At EssenTechs, we’re dedicated to providing top-notch appliance repair services in Kochi. With state-of-the-art tools, genuine parts, and a customer-first approach, we ensure your appliances perform at their best. Our seven-day service and transparent pricing make us the trusted choice for all your repair needs.</p>
+                    <p class="text-center">At EssenTechs, we’re dedicated to providing top-notch appliance repair services in Kochi. With state-of-the-art tools, quality parts, and a customer-first approach, we ensure your appliances perform at their best. Our seven-day service and transparent pricing make us the trusted choice for all your repair needs.</p>
                     <div class="text-center">
                         <a href="{{ url('/contact') }}" class="btn btn-primary btn-lg mt-3">Contact Us Today</a>
                     </div>

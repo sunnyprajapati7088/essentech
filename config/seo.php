@@ -59,6 +59,24 @@ return [
             'Vyttila', 'Tripunithura', 'Aluva', 'Fort Kochi', 'Angamaly', 'Perumbavoor', 'Kochi', 'Ernakulam',
         ],
 
+        // Rows of the /service-areas page. 'pin' = main PIN code of the locality.
+        // Links to /appliance-repair-{area}, or to the blog guide while it is published.
+        'area_hub' => [
+            ['name' => 'Kakkanad', 'pin' => '682030', 'area' => 'kakkanad'],
+            ['name' => 'Infopark', 'pin' => '682042', 'area' => 'kakkanad'],
+            ['name' => 'Thrikkakara', 'pin' => '682021', 'area' => 'kakkanad'],
+            ['name' => 'Edappally', 'pin' => '682024', 'area' => 'edappally'],
+            ['name' => 'Palarivattom', 'pin' => '682025', 'guide' => 'appliance-repair-palarivattom'],
+            ['name' => 'Kalamassery', 'pin' => '683104', 'area' => 'kalamassery'],
+            ['name' => 'Kaloor', 'pin' => '682017', 'guide' => 'appliance-repair-kaloor'],
+            ['name' => 'Vyttila', 'pin' => '682019', 'area' => 'vyttila'],
+            ['name' => 'Tripunithura', 'pin' => '682301', 'area' => 'tripunithura'],
+            ['name' => 'Aluva', 'pin' => '683101', 'area' => 'aluva'],
+            ['name' => 'Fort Kochi', 'pin' => '682001', 'guide' => 'appliance-repair-fort-kochi'],
+            ['name' => 'Angamaly', 'pin' => '683572'],
+            ['name' => 'Perumbavoor', 'pin' => '683542'],
+        ],
+
         // Same hours as the Google Business Profile (confirmed by the owner, Dec 2026).
         // Shown in the footer and on /contact, and used in the JSON-LD. Change both places together.
         'opening_hours' => [
@@ -85,6 +103,16 @@ return [
         '/microwave-oven' => '/microwave-oven-repair-kochi',
         '/service/microwave-oven-repair' => '/microwave-oven-repair-kochi',
         '/blogs' => '/blog',
+
+        // Pages of the old site that Search Console reports as "Not found (404)" (Dec 2026)
+        '/index.html' => '/',
+        '/emergency-appliance-repair' => '/services',
+        '/brands/lg' => '/brands',
+        '/blog/ac-maintenance-ac-healthy' => '/blog/ac-service-before-summer-kochi',
+        '/blog/washing-machine-repair-vs-replacement-in-kochi' => '/washing-machine-repair-service-kochi',
+        '/blog/washing-machine-maintenance-tips' => '/washing-machine-repair-service-kochi',
+        '/blog/microwave-problems-repair-kochi' => '/blog/microwave-oven-not-heating-common-causes-and-safety-tips',
+        '/blog/9-warning-signs-your-refrigerator-is-about-to-stop-working' => '/blog/refrigerator-not-cooling-common-causes-and-solutions',
     ],
 
     /*
@@ -118,6 +146,7 @@ return [
             '/geyser-repair-kochi' => ['resources/views/services/geyser.blade.php'],
 
             // Area pages (content in config/areas.php)
+            '/service-areas' => ['resources/views/service-areas.blade.php'],
             '/appliance-repair-kakkanad' => ['config/areas.php', 'resources/views/area.blade.php'],
             '/appliance-repair-edappally' => ['config/areas.php', 'resources/views/area.blade.php'],
             '/appliance-repair-aluva' => ['config/areas.php', 'resources/views/area.blade.php'],

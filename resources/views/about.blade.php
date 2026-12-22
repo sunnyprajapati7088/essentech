@@ -7,6 +7,7 @@
 
 @section('schema')
 {!! \App\Support\Schema::script([
+    \App\Support\Schema::page('AboutPage', '/about', 'About EssenTechs'),
     \App\Support\Schema::businessRef(),
     \App\Support\Schema::breadcrumb(['Home' => '/', 'About' => '/about']),
 ]) !!}
@@ -16,7 +17,7 @@
 <!-- About Start -->
     <div class="container-xxl py-5">
         <div class="container">
-            <div class="row g-5 align-items-center">
+            <div class="row gy-5 gx-lg-5 align-items-center">
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
                     <div class="h-100">
                         <h1 class="display-6 mb-5">About EssenTechs: Home Appliance Repair in Kochi</h1>
@@ -38,14 +39,14 @@
   At EssenTechs, honesty is at the heart of everything we do. We provide reliable and transparent appliance repair services across Kerala, covering Washing Machines, Refrigerators, Microwave Ovens, and Air Conditioners.
 </p>
 <p class="mb-4">
-  Our expert technicians are committed to delivering fast, affordable, and high-quality repairs using 100% genuine parts — ensuring you get honest service you can trust. Whether you're a homeowner or running a business, we’re here to bring comfort back to your life with same-day service and dependable support.
+  Our expert technicians are committed to delivering fast, affordable, and high-quality repairs — ensuring you get honest service you can trust. Whether you're a homeowner or running a business, we’re here to bring comfort back to your life with doorstep service and dependable support.
 </p>
 <ul class="mb-4" style="list-style-type: none; padding-left: 0;">
   <li>✅ Honest & Transparent Service</li>
   <li>✅ Expert Technicians</li>
-  <li>✅ Same-Day Response</li>
+  <li>✅ Doorstep Service, Seven Days a Week</li>
   <li>✅ Budget-Friendly Rates</li>
-  <li>✅ Genuine Parts Guaranteed</li>
+  <li>✅ Cost Explained Before Work Starts</li>
 </ul>
 <p class="mb-4">📞 <strong>Book Now — Help is Just a Call Away!</strong></p>
 
@@ -148,7 +149,7 @@
     <!-- Where We Work Start -->
     <section class="py-5 bg-light" aria-labelledby="about-area-heading">
         <div class="container py-3">
-            <div class="row g-5">
+            <div class="row gy-5 gx-lg-5">
                 <div class="col-lg-6">
                     <h2 id="about-area-heading" class="display-6 fw-bold mb-3">Where we work</h2>
                     <p>Our office is at Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Ernakulam, Kerala 682030. From here we cover homes and offices within about 30 km, including:</p>

@@ -11,7 +11,7 @@ class ContactController extends Controller
 {
     public function store(StoreContactRequest $request)
     {
-        $data = $request->validated();
+        $data = $request->contactData();
 
         // Store in DB
         $contact = Contact::create($data);

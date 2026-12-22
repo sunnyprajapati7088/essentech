@@ -132,6 +132,29 @@ class Schema
     }
 
     /**
+     * Page node (CollectionPage, AboutPage, ContactPage) that points at the business by @id.
+     *
+     * @param  array<string, string>  $items  name => path, listed as the page's ItemList
+     */
+    public static function page(string $type, string $path, string $name, array $items = []): array
+    {
+        $list = [];
+        foreach ($items as $itemName => $itemPath) {
+            $list[] = ['@type' => 'ListItem', 'position' => count($list) + 1, 'name' => $itemName, 'url' => Seo::url($itemPath)];
+        }
+
+        return [
+            '@type' => $type,
+            '@id' => Seo::url($path) . '#webpage',
+            'url' => Seo::url($path),
+            'name' => $name,
+            'isPartOf' => ['@id' => Seo::base() . '/#website'],
+            'about' => ['@id' => self::businessId()],
+            'mainEntity' => $list ? ['@type' => 'ItemList', 'itemListElement' => $list] : ['@id' => self::businessId()],
+        ];
+    }
+
+    /**
      * Service node for a service page.
      *
      * @param  array{name: string, serviceType: string, path: string, description?: string}  $s

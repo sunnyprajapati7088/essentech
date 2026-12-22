@@ -113,6 +113,7 @@
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/about') }}">About Us</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/contact') }}">Contact Us</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/terms') }}">Terms & Conditions</a>
+                <a class="btn btn-link text-white-50 text-start" href="{{ url('/privacy-policy') }}">Privacy Policy</a>
                 @php
                     // Ad landing pages are hidden from the footer unless SHOW_AD_PAGES_IN_MENUS=true
                     $footerAds = config('seo.show_ad_pages_in_menus')
@@ -130,6 +131,7 @@
                 @foreach (config('areas') as $areaSlug => $footerArea)
                     <a class="btn btn-link text-white-50 text-start" href="{{ url('/appliance-repair-' . $areaSlug) }}">Repairs in {{ $footerArea['name'] }}</a>
                 @endforeach
+                <a class="btn btn-link text-white-50 text-start" href="{{ url('/service-areas') }}">All service areas</a>
             </div>
 
             <!-- Dynamic Menus -->
@@ -147,6 +149,8 @@
 
         </div>
     </div>
+
+    <p class="container text-white-50 small">EssenTechs is an independent service provider, not an authorised service centre for any appliance brand. Brand names belong to their owners.</p>
 
     <!-- Copyright -->
     <div class="container-fluid copyright">

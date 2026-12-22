@@ -86,7 +86,7 @@ class AdLandingPageSeeder extends Seeder
                 'modal_subtitle' => 'Fill in your details and contact us on WhatsApp.',
                 'service_options' => $services,
                 'problem_options' => $problems,
-                'whatsapp_custom_message' => 'Hello Essen Techs, I want to book Washing Machine Repair Service.',
+                'whatsapp_custom_message' => 'Hello EssenTechs, I want to book Washing Machine Repair Service.',
 
                 // Floating Action
                 'show_floating_button' => true,

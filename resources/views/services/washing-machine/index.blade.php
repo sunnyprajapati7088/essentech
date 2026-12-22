@@ -40,9 +40,9 @@
 <!-- Hero Section Start -->
 <section class="py-5 bg-white border-bottom" aria-labelledby="washing-hero-title">
     <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-center gy-5 gx-lg-5">
             <div class="col-lg-7">
-                <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block">
+                <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block text-wrap">
                     <i class="fas fa-sync-alt me-1" aria-hidden="true"></i> Doorstep Washer Care Across Kochi & Ernakulam
                 </span>
                 <h1 id="washing-hero-title" class="display-4 fw-bold text-dark mb-4">Washing Machine Repair & Service in Kochi</h1>
@@ -50,7 +50,7 @@
                     EssenTechs repairs front-load, top-load and semi-automatic washing machines at your home in Kochi, Kakkanad and Ernakulam. We fix machines that won't spin or drain, leak, vibrate or make noise, have door faults or show error codes. You get an estimate before the repair starts. To book, call or WhatsApp +91 97467 00889 or use our contact page.
                 </p>
                 <p class="text-secondary mb-4">
-                    From front-load AI Direct Drive washers and high-efficiency top loaders to semi-automatic twin tubs, our trained laundry technicians troubleshoot drum spinning failures, OE/5E drain errors, loud bearing noises, and motherboards on-site with genuine spare parts.
+                    From front-load AI Direct Drive washers and high-efficiency top loaders to semi-automatic twin tubs, our trained laundry technicians troubleshoot drum spinning failures, OE/5E drain errors, loud bearing noises, and motherboards on-site with spare parts.
                 </p>
                 <div class="d-flex flex-wrap gap-3 mb-4">
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book Washing Machine Service by calling +91 97467 00889">
@@ -64,7 +64,7 @@
                     <div class="col-sm-4">
                         <div class="d-flex align-items-center">
                             <i class="fas fa-bolt text-primary fs-4 me-2" aria-hidden="true"></i>
-                            <span class="small fw-semibold">Same-Day Doorstep Visit</span>
+                            <span class="small fw-semibold">Doorstep Visit</span>
                         </div>
                     </div>
                     <div class="col-sm-4">
@@ -76,7 +76,7 @@
                     <div class="col-sm-4">
                         <div class="d-flex align-items-center">
                             <i class="fas fa-shield-alt text-primary fs-4 me-2" aria-hidden="true"></i>
-                            <span class="small fw-semibold">100% Genuine Spare Parts</span>
+                            <span class="small fw-semibold">Spare Parts for Major Brands</span>
                         </div>
                     </div>
                 </div>

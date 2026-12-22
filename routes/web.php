@@ -29,6 +29,7 @@ Route::get('/services', [ServiceController::class, 'services'])->name('services'
 Route::get('/gallery', [PageController::class, 'gallery'])->name('gallery');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
 Route::get('/terms', [PageController::class, 'terms'])->name('terms');
+Route::view('/privacy-policy', 'privacy-policy')->name('privacy');
 
 // Main appliance service pages (the one URL per service that should rank).
 // The short duplicate URLs (/ac, /microwave-oven, ...) 301 to these; see "Old URLs" below.
@@ -62,6 +63,8 @@ foreach (config('seo.redirects', []) as $from => $to) {
 Route::get('/blogs/{slug}', PermanentRedirectController::class)->defaults('to', '/blog/{slug}')->name('blogs.details');
 
 Route::get('/geyser-repair-kochi', [PageController::class, 'geyser'])->name('geyser');
+
+Route::get('/service-areas', [PageController::class, 'serviceAreas'])->name('service-areas');
 
 // Area pages (/appliance-repair-kakkanad, ...); content in config/areas.php
 Route::get('/appliance-repair-{area}', [PageController::class, 'area'])

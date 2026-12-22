@@ -41,7 +41,7 @@
 <!-- Hero Section Start -->
 <section class="py-5 bg-white border-bottom" aria-labelledby="brand-hero-title">
     <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-center gy-5 gx-lg-5">
             <div class="col-lg-8">
                 @php $brandLogo = \App\Services\ApplianceCatalogService::getBrandLogo($brandData['slug']); @endphp
                 <div class="d-flex align-items-center gap-3 mb-3 flex-wrap">
@@ -93,7 +93,7 @@
 <!-- Overview Section Start -->
 <section class="py-5 bg-light" aria-labelledby="overview-heading">
     <div class="container py-3">
-        <div class="row g-5 align-items-center">
+        <div class="row gy-5 gx-lg-5 align-items-center">
             <div class="col-lg-7">
                 <h2 id="overview-heading" class="display-6 fw-bold mb-4">{{ $brandData['intro_heading'] }}</h2>
                 @foreach($brandData['intro_paragraphs'] as $para)
@@ -152,7 +152,7 @@
 <!-- Services Offered & Supported Models Start -->
 <section class="py-5 bg-light" aria-labelledby="solutions-heading">
     <div class="container py-3">
-        <div class="row g-5">
+        <div class="row gy-5 gx-lg-5">
             <div class="col-lg-6">
                 <h2 id="solutions-heading" class="h3 fw-bold mb-4">Our {{ $brandData['name'] }} Repair Services</h2>
                 <div class="row g-3">

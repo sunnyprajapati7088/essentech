@@ -57,7 +57,7 @@ class WashingMachineCatalog
                 'description' => 'Repairing stuck door locks, broken plastic door handles, electronic PTC door interlock switches, and misaligned door hinges on front-load washers.',
                 'icon' => 'fas fa-door-closed',
                 'cta_text' => 'Fix Door Latch',
-                'badge' => 'Genuine Spares'
+                'badge' => 'Spare Parts'
             ],
             [
                 'title' => 'Drum Problem',
@@ -242,7 +242,7 @@ class WashingMachineCatalog
                 'intro_heading' => 'Samsung Washing Machine Repair in Kochi',
                 'intro_paragraphs' => [
                     'Samsung washing machines incorporate groundbreaking laundry innovations including EcoBubble™ low-temperature foam generation, QuickDrive™ dual-rotating drums, and Digital Inverter brushless motors. When electronic errors or mechanical faults occur, specialized servicing is essential.',
-                    'EssenTechs provides on-site diagnostic and component-level repair for Samsung washing machines across Kochi, Kakkanad, and Ernakulam. Our technicians carry genuine-grade spares to resolve spinning, drainage, and PCB faults quickly.'
+                    'EssenTechs provides on-site diagnostic and component-level repair for Samsung washing machines across Kochi, Kakkanad, and Ernakulam. Our technicians carry spares to resolve spinning, drainage, and PCB faults quickly.'
                 ],
                 'technologies' => [
                     'EcoBubble™ Gentle Bubble Wash Generation',
@@ -306,7 +306,7 @@ class WashingMachineCatalog
                 'intro_heading' => 'Comprehensive Service for LG Washing Machines in Kochi',
                 'intro_paragraphs' => [
                     'LG washing machines are industry leaders with AI Direct Drive™ motors connected directly to the drum without belts, 6 Motion™ fabric-specific tumbling, and TurboWash™ 360 multi-nozzle sprays.',
-                    'EssenTechs provides factory-grade repair for LG washing machines across Kochi and Ernakulam. We carry hall sensors, electronic control boards, shock absorbers, and genuine door seals.'
+                    'EssenTechs provides on-site repair for LG washing machines across Kochi and Ernakulam. We carry hall sensors, electronic control boards, shock absorbers, and door seals.'
                 ],
                 'technologies' => [
                     'AI Direct Drive™ Motor with Beltless Architecture',
@@ -552,7 +552,7 @@ class WashingMachineCatalog
                 'faqs' => [
                     [
                         'q' => 'How soon can an EssenTechs technician visit for Godrej washing machine service?',
-                        'a' => 'We offer convenient same-day service visits across Kochi and Kakkanad.'
+                        'a' => 'Visit times depend on the day\'s bookings and your area. Call or WhatsApp +91 97467 00889 and we will confirm the earliest slot.'
                     ]
                 ]
             ],
@@ -567,7 +567,7 @@ class WashingMachineCatalog
                 'intro_heading' => 'Modern Repair for Haier Washing Machines in Kochi',
                 'intro_paragraphs' => [
                     'Haier washing machines feature Direct Motion motors operating below 53dB, massive 525mm Super Drums, and Anti-Bacterial Treatment (ABT) door gaskets.',
-                    'EssenTechs provides factory-grade repair for Haier washing machines in Kochi and Ernakulam.'
+                    'EssenTechs provides on-site repair for Haier washing machines in Kochi and Ernakulam.'
                 ],
                 'technologies' => [
                     'Direct Motion Direct-Drive Inverter Motor',
@@ -682,7 +682,7 @@ class WashingMachineCatalog
                 'faqs' => [
                     [
                         'q' => 'Do you carry spare parts for Electrolux washing machines in Kochi?',
-                        'a' => 'Yes. We stock genuine-compatible Electrolux door seals, drain pumps, shock absorbers, and heating elements.'
+                        'a' => 'Yes. We stock compatible Electrolux door seals, drain pumps, shock absorbers, and heating elements.'
                     ]
                 ]
             ],
@@ -984,7 +984,7 @@ class WashingMachineCatalog
                 'faqs' => [
                     [
                         'q' => 'How quickly can an EssenTechs technician service my Midea washing machine in Kochi?',
-                        'a' => 'We offer same-day doorstep service across Kochi, Kakkanad, and Ernakulam.'
+                        'a' => 'Visit times depend on the day\'s bookings and your area. Call or WhatsApp +91 97467 00889 and we will confirm the earliest slot.'
                     ]
                 ]
             ]
