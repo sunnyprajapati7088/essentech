@@ -40,7 +40,7 @@
                 <p class="text-white-50 mb-2">
                     <i class="fa fa-map-marker-alt me-3 text-primary" aria-hidden="true"></i>
                     {{ config('seo.business.street') }},<br>
-                    <span class="ps-4">{{ config('seo.business.locality') }}, {{ config('seo.business.region') }} {{ config('seo.business.postal_code') }}, {{ config('seo.business.country') }}</span>
+                    <span class="ps-4">{{ config('seo.business.locality') }}, {{ config('seo.business.district') }}, {{ config('seo.business.region') }} {{ config('seo.business.postal_code') }}, {{ config('seo.business.country') }}</span>
                 </p>
                 <p class="text-white-50 mb-2">
                     <i class="fa fa-phone-alt me-3 text-primary" aria-hidden="true"></i>

@@ -27,6 +27,7 @@
         <div class="container text-center py-5">
             <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold mb-3">Pure & Safe Drinking Water</span>
             <h1 class="display-4 text-white animated slideInDown mb-3">RO & Water Purifier Service in Kochi</h1>
+            <p class="fs-5 text-white mx-auto mb-4" style="max-width: 760px;">EssenTechs services RO, UV and UF water purifiers at your home in Kochi and Kakkanad, including Kent, Aquaguard, Pureit and Livpure. We change filters and membranes, fix low flow, leaks, pumps and UV lamps, and test the TDS of your raw and purified water. Call or WhatsApp +91 97467 00889, or use the Schedule RO Visit button.</p>
             <nav aria-label="breadcrumb animated slideInDown">
                 <ol class="breadcrumb justify-content-center mb-0">
                     <li class="breadcrumb-item"><a class="text-white" href="{{ url('/') }}">Home</a></li>
@@ -47,8 +48,8 @@
                         <img class="position-absolute w-100 h-100 rounded" src="{{ asset('img/service-2.jpg') }}" alt="Technician checking water purifier TDS in Kochi" style="object-fit: cover;" width="600" height="400">
                         <div class="position-absolute top-0 start-0 bg-white pe-3 pb-3" style="width: 200px; height: 200px;">
                             <div class="d-flex flex-column justify-content-center text-center bg-primary h-100 p-3 rounded text-white">
-                                <h2 class="text-white mb-0 display-6">Pure</h2>
-                                <h3 class="text-white mb-0 fs-5">TDS Tested</h3>
+                                <span class="d-block text-white mb-0 display-6">Pure</span>
+                                <span class="d-block text-white mb-0 fs-5">TDS Tested</span>
                                 <small>Kochi & Kakkanad</small>
                             </div>
                         </div>
@@ -75,7 +76,7 @@
                         <div class="col-sm-6">
                             <div class="d-flex align-items-center">
                                 <i class="fas fa-check-circle text-primary fs-4 me-2"></i>
-                                <span class="fw-semibold">Kent & Aquaguard Experts</span>
+                                <span class="fw-semibold">Kent & Aquaguard Service</span>
                             </div>
                         </div>
                         <div class="col-sm-6">
@@ -217,7 +218,7 @@
     <div class="container-fluid bg-primary text-white py-5 wow fadeIn" data-wow-delay="0.1s">
         <div class="container text-center py-4">
             <h2 class="display-6 text-white mb-3">Book Professional RO Service in Kochi Today</h2>
-            <p class="fs-5 text-white-50 mb-4 mx-auto" style="max-width: 600px;">Prompt doorstep filter replacement and membrane servicing across Kakkanad, Palarivattom, Edappally, and Ernakulam.</p>
+            <p class="fs-5 text-white-50 mb-4 mx-auto" style="max-width: 600px;">Doorstep filter replacement and membrane servicing across Kakkanad, Palarivattom, Edappally, and Ernakulam.</p>
             <div class="d-flex justify-content-center flex-wrap gap-3">
                 <a href="tel:+919746700889" class="btn btn-light py-3 px-5 rounded-pill fw-bold text-primary">
                     <i class="fas fa-phone-alt me-2"></i>Call +91 97467 00889

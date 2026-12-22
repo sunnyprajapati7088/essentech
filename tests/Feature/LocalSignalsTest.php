@@ -9,7 +9,7 @@ class LocalSignalsTest extends TestCase
 {
     use RefreshDatabase;
 
-    private const ADDRESS = 'Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Kerala 682030, India';
+    private const ADDRESS = 'Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Ernakulam, Kerala 682030, India';
 
     public function test_footer_links_to_google_business_profile(): void
     {

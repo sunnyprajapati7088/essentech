@@ -26,6 +26,7 @@ return [
         'email' => 'info@essentechs.com',
         'street' => 'Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52',
         'locality' => 'Kochi',
+        'district' => 'Ernakulam',          // shown in the address line (matches Google); schema.org has no district field
         'region' => 'Kerala',
         'postal_code' => '682030',
         'country' => 'India',

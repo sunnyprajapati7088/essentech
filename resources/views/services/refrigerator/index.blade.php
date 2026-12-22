@@ -43,14 +43,14 @@
         <div class="row align-items-center g-5">
             <div class="col-lg-7">
                 <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block">
-                    <i class="fas fa-snowflake me-1" aria-hidden="true"></i> Top-Rated Doorstep Fridge Care Across Kochi & Ernakulam
+                    <i class="fas fa-snowflake me-1" aria-hidden="true"></i> Doorstep Fridge Care Across Kochi & Ernakulam
                 </span>
                 <h1 id="refrigerator-hero-title" class="display-4 fw-bold text-dark mb-4">Refrigerator Repair & Service in Kochi</h1>
                 <p class="lead text-muted mb-4">
-                    Professional refrigerator and fridge repair service in Kochi, Kakkanad and Ernakulam. Get reliable assistance for cooling problems, water leakage, freezer issues, unusual noise and other common refrigerator faults.
+                    EssenTechs repairs single door, double door, side-by-side and inverter refrigerators at your home in Kochi, Kakkanad and Ernakulam. We fix fridges that don't cool, freeze up, leak water, make noise or have compressor and gas problems, including R600a and R134a refilling. Call or WhatsApp +91 97467 00889 or use our contact page.
                 </p>
                 <p class="text-secondary mb-4">
-                    Whether you have a single door direct cool fridge, a frost-free double door, or a premium side-by-side smart inverter refrigerator, EssenTechs provides prompt doorstep diagnostics, original-specification spare replacements, and eco-friendly gas refilling across Kochi, Kakkanad, and Ernakulam.
+                    Whether you have a single door direct cool fridge, a frost-free double door, or a premium side-by-side smart inverter refrigerator, EssenTechs provides doorstep diagnostics, original-specification spare replacements, and eco-friendly gas refilling across Kochi, Kakkanad, and Ernakulam.
                 </p>
                 <div class="d-flex flex-wrap gap-3 mb-4">
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book Refrigerator Service by calling +91 97467 00889">
@@ -243,7 +243,7 @@
                 <div class="p-3">
                     <div class="rounded-circle bg-primary-subtle text-primary fw-bold fs-4 d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">3</div>
                     <h3 class="h6 fw-bold">Expert Component Repair</h3>
-                    <p class="small text-muted">Precision installation of genuine-grade parts, high-vacuum system purging, and digital weight-controlled gas charging.</p>
+                    <p class="small text-muted">Precision installation of replacement parts, high-vacuum system purging, and digital weight-controlled gas charging.</p>
                 </div>
             </div>
             <div class="col-md-3">

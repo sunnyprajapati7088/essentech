@@ -86,13 +86,13 @@ class Seo
 
     /**
      * The business address written the same way everywhere:
-     * "Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Kerala 682030, India".
+     * "Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Ernakulam, Kerala 682030, India".
      */
     public static function addressLine(): string
     {
         $b = (array) config('seo.business');
 
-        return "{$b['street']}, {$b['locality']}, {$b['region']} {$b['postal_code']}, {$b['country']}";
+        return "{$b['street']}, {$b['locality']}, {$b['district']}, {$b['region']} {$b['postal_code']}, {$b['country']}";
     }
 
     /** Opening hours for display, e.g. ["Mon-Sat" => "7:00 AM - 6:00 PM", ...]. */

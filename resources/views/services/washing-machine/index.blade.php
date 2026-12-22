@@ -43,11 +43,11 @@
         <div class="row align-items-center g-5">
             <div class="col-lg-7">
                 <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block">
-                    <i class="fas fa-sync-alt me-1" aria-hidden="true"></i> Top-Rated Doorstep Washer Care Across Kochi & Ernakulam
+                    <i class="fas fa-sync-alt me-1" aria-hidden="true"></i> Doorstep Washer Care Across Kochi & Ernakulam
                 </span>
                 <h1 id="washing-hero-title" class="display-4 fw-bold text-dark mb-4">Washing Machine Repair & Service in Kochi</h1>
                 <p class="lead text-muted mb-4">
-                    Professional washing machine repair and service in Kochi, Kakkanad and Ernakulam for drainage, spinning, water leakage, vibration, door and other common washing machine problems.
+                    EssenTechs repairs front-load, top-load and semi-automatic washing machines at your home in Kochi, Kakkanad and Ernakulam. We fix machines that won't spin or drain, leak, vibrate or make noise, have door faults or show error codes. You get an estimate before the repair starts. To book, call or WhatsApp +91 97467 00889 or use our contact page.
                 </p>
                 <p class="text-secondary mb-4">
                     From front-load AI Direct Drive washers and high-efficiency top loaders to semi-automatic twin tubs, our trained laundry technicians troubleshoot drum spinning failures, OE/5E drain errors, loud bearing noises, and motherboards on-site with genuine spare parts.
@@ -243,7 +243,7 @@
                 <div class="p-3">
                     <div class="rounded-circle bg-primary-subtle text-primary fw-bold fs-4 d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">3</div>
                     <h3 class="h6 fw-bold">Expert Component Repair</h3>
-                    <p class="small text-muted">Precision installation of genuine-grade parts, torque calibration of drive pulleys, and water leak proofing.</p>
+                    <p class="small text-muted">Precision installation of replacement parts, torque calibration of drive pulleys, and water leak proofing.</p>
                 </div>
             </div>
             <div class="col-md-3">

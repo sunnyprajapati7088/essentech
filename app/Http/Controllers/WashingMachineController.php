@@ -23,31 +23,39 @@ class WashingMachineController extends Controller
         $faqs = [
             [
                 'q' => 'Why is my washing machine not spinning or extracting water?',
-                'a' => 'Common causes include a worn drive belt, motor capacitor breakdown, worn direct-drive motor hall sensors, or an unlevel load triggering a safety unbalance (UE) switch error.'
+                'a' => 'Common causes include a worn drive belt, motor capacitor breakdown, worn direct-drive motor hall sensors, or an unlevel load triggering a safety unbalance (UE) switch error.',
             ],
             [
                 'q' => 'Why is my washing machine not draining water?',
-                'a' => 'Drainage failure (error codes OE, 5E, E20) is usually caused by coins, safety pins, or lint clogging the bottom drain pump filter, or a burnt magnetic drain pump motor.'
+                'a' => 'Drainage failure (error codes OE, 5E, E20) is usually caused by coins, safety pins, or lint clogging the bottom drain pump filter, or a burnt magnetic drain pump motor. Switch off and unplug the machine, then book a visit; don\'t open the pump housing while it holds water.',
             ],
             [
                 'q' => 'What causes my washing machine to vibrate and make banging noises during spin cycles?',
-                'a' => 'Excessive vibration is typically caused by worn hydraulic tub shock absorbers, detached stabilizer springs, or degraded stainless-steel drum bearings and spider arm assemblies.'
+                'a' => 'Excessive vibration is typically caused by worn hydraulic tub shock absorbers, detached stabilizer springs, or degraded stainless-steel drum bearings and spider arm assemblies.',
             ],
             [
                 'q' => 'Why is water leaking from my front-load washing machine?',
-                'a' => 'Water leakage from the front is commonly due to a torn or mouldy silicone door rubber gasket (boot bellow), an unseated dispenser drawer, or loose internal hose clamps.'
+                'a' => 'Water leakage from the front is commonly due to a torn or mouldy silicone door rubber gasket (boot bellow), an unseated dispenser drawer, or loose internal hose clamps.',
             ],
             [
                 'q' => 'Do you service both front-load and top-load washing machines?',
-                'a' => 'Yes. EssenTechs provides component-level repair for front-load, top-load, and semi-automatic washing machines across all leading brands including IFB, LG, Samsung, Bosch, and Whirlpool.'
+                'a' => 'Yes. EssenTechs provides component-level repair for front-load, top-load, and semi-automatic washing machines across all leading brands including IFB, LG, Samsung, Bosch, and Whirlpool.',
             ],
             [
                 'q' => 'Does EssenTechs service all major washing machine brands in Kochi?',
-                'a' => 'Yes. We service Samsung, LG, IFB, Whirlpool, Bosch, Godrej, Haier, Panasonic, Electrolux, Siemens, Onida, Videocon, Lloyd, Voltas Beko, Toshiba, and Midea washing machines.'
+                'a' => 'Yes, for the brands listed on this page, including Samsung, LG, IFB, Whirlpool and Bosch, in front-load, top-load and semi-automatic models. EssenTechs is independent and is not an authorised service centre for these brands.',
             ],
             [
                 'q' => 'How can I book washing machine repair in Kochi?',
-                'a' => 'Booking service with EssenTechs is simple. Call our helpline at +91 97467 00889, chat with us on WhatsApp at +91 97467 00889, or fill out the booking form on this page for prompt doorstep assistance across Kochi, Kakkanad, and Ernakulam.'
+                'a' => 'Call or WhatsApp +91 97467 00889 with your machine\'s brand, model, problem and area, or use our contact page. We call you back during opening hours.',
+            ],
+            [
+                'q' => 'How much does washing machine repair cost?',
+                'a' => 'It depends on the fault and the part. After inspecting the machine, the technician gives a clear estimate covering any parts needed, such as a pump, belt, seal or valve, before work begins.',
+            ],
+            [
+                'q' => 'What should I do before the technician arrives?',
+                'a' => 'Note the brand, model and any error code on the display. If the machine is leaking or smells burnt, switch it off, unplug it and close the water inlet tap. Clear space around the machine so the technician can move it and reach the back panel.',
             ],
         ];
 

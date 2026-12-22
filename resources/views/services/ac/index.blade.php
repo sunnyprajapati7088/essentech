@@ -43,11 +43,11 @@
         <div class="row align-items-center g-5">
             <div class="col-lg-7">
                 <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block">
-                    <i class="fas fa-snowflake me-1" aria-hidden="true"></i> Top-Rated AC Care Across Kochi & Ernakulam
+                    <i class="fas fa-snowflake me-1" aria-hidden="true"></i> Doorstep AC Care Across Kochi & Ernakulam
                 </span>
                 <h1 id="ac-hero-title" class="display-4 fw-bold text-dark mb-4">AC Service & Repair in Kochi</h1>
                 <p class="lead text-muted mb-4">
-                    Professional AC service and repair at your doorstep in Kochi, Kakkanad and Ernakulam. Get reliable assistance for cooling problems, water leakage, electrical issues and other AC faults.
+                    EssenTechs services and repairs split and window ACs, inverter and non-inverter, at your home in Kochi, Kakkanad and across Ernakulam. We handle poor cooling, water leaks, gas leak diagnosis and refilling, PCB faults, jet cleaning and installation. The technician gives a quote before any work starts. Call or WhatsApp +91 97467 00889, or use the Request a Visit form on this page.
                 </p>
                 <p class="text-secondary mb-4">
                     Beat the tropical heat with dependable air conditioning solutions from EssenTechs. From high-pressure jet washing and pure refrigerant charging to intricate inverter PCB diagnostics and outdoor compressor repairs, our trained cooling engineers ensure uninterrupted indoor comfort.
