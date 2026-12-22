@@ -3,7 +3,7 @@
 @php
     // Homepage FAQ: shown on the page and sent to Google as FAQPage, from this one list.
     $homeFaqs = [
-        ['q' => 'Which home appliances does EssenTechs repair?', 'a' => 'We repair and service split, inverter and window ACs, washing machines (front load, top load and semi-automatic), refrigerators, microwave ovens and RO water purifiers. We also install and uninstall appliances and offer Annual Maintenance Contracts (AMC).'],
+        ['q' => 'Which home appliances does EssenTechs repair?', 'a' => 'We repair and service split, inverter and window ACs, washing machines (front load, top load and semi-automatic), refrigerators, microwave ovens, RO water purifiers and geysers. We also install and uninstall appliances and offer Annual Maintenance Contracts (AMC).'],
         ['q' => 'Which areas in Kochi do you cover?', 'a' => 'From our office in Kakkanad we cover homes and offices within about 30 km, including Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, Vyttila, Tripunithura, Aluva, Fort Kochi, Angamaly and Perumbavoor.'],
         ['q' => 'Do your technicians come to my home?', 'a' => 'Yes. EssenTechs is a doorstep service: a technician visits your home or office, checks the appliance, explains the fault and repairs it on site where possible.'],
         ['q' => 'How do I book an appliance repair?', 'a' => 'Call or WhatsApp us on +91 97467 00889, or send the form on our contact page. Tell us the appliance, its brand, the problem you see and your area, and we will arrange a visit.'],
@@ -45,8 +45,8 @@
                                     <h1 class="display-4 text-white mb-4 animated slideInDown">Home Appliance Repair Services in Kochi</h1>
                                     <p class="fs-5 text-light mb-4 pb-2 mx-sm-5 animated slideInDown">Experience fast,
                                         reliable, and affordable repairs for all your home appliances. Whether it’s an AC,
-                                        refrigerator, washing machine, or microwave, our skilled technicians use genuine
-                                        parts to restore smooth performance—right at your doorstep.</p>
+                                        refrigerator, washing machine, or microwave, our skilled technicians
+                                        restore smooth performance—right at your doorstep.</p>
                                     <a href="{{ url('/about') }}" class="btn btn-primary py-3 px-5 animated slideInDown" aria-label="Explore more about EssenTechs">Explore
                                         More</a>
                                 </div>
@@ -66,8 +66,8 @@
                                 <div class="col-lg-7 pt-5">
                                     <p class="display-4 text-white mb-4 animated slideInDown fw-bold">Your Comfort, Our Priority and Honesty</p>
                                     <p class="fs-5 text-light mb-4 pb-2 mx-sm-5 animated slideInDown">Reliable Appliance
-                                        Repairs for Homes & Businesses. Same-Day Service | Budget-Friendly Rates | 100%
-                                        Genuine Parts. EssenTechs brings comfort back to your life with fast, expert repairs
+                                        Repairs for Homes & Businesses. Doorstep Service | Budget-Friendly Rates | Open
+                                        Seven Days. EssenTechs brings comfort back to your life with fast, expert repairs
                                         you can trust. 📞 Book Today — Help is Just a Call Away!</p>
                                     <a href="{{ url('/about') }}" class="btn btn-primary py-3 px-5 animated slideInDown" aria-label="Explore more about EssenTechs services">Explore
                                         More</a>
@@ -101,7 +101,7 @@
                 <i class="fas fa-star" aria-hidden="true"></i>
                 <i class="fas fa-star" aria-hidden="true"></i>
             </div>
-            <span class="text-secondary small fw-semibold">Rated on <strong>Google (427+ Verified Customer Reviews)</strong></span>
+            <span class="text-secondary small fw-semibold">Rated on <strong>Google</strong> (<a href="{{ config('seo.business.google_maps_url') }}" target="_blank" rel="noopener">read our reviews</a>)</span>
         </div>
     </div>
 
@@ -310,20 +310,20 @@
         <div class="container py-5">
             <div class="row g-5">
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
-                    <div class="display-4 text-white fw-bold" data-toggle="counter-up">5500</div>
-                    <span class="text-primary fw-semibold">Happy Customers</span>
+                    <div class="display-4 text-white fw-bold" data-toggle="fix">6</div>
+                    <span class="text-primary fw-semibold">Appliance Types Repaired</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
-                    <div class="display-4 text-white fw-bold" data-toggle="fix">10+</div>
-                    <span class="text-primary fw-semibold">Years of Experience</span>
+                    <div class="display-4 text-white fw-bold" data-toggle="fix">{{ \App\Services\ApplianceCatalogService::uniqueBrandCount() }}</div>
+                    <span class="text-primary fw-semibold">Brands Serviced</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
                     <div class="display-4 text-white fw-bold" data-toggle="fix">7 Days</div>
                     <span class="text-primary fw-semibold">A Week Service</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
-                    <div class="display-4 text-white fw-bold" data-toggle="fix">98%</div>
-                    <span class="text-primary fw-semibold">Customer Satisfaction</span>
+                    <div class="display-4 text-white fw-bold" data-toggle="fix">{{ config('seo.business.service_radius_km') }} km</div>
+                    <span class="text-primary fw-semibold">Service Area Around Kakkanad</span>
                 </div>
             </div>
         </div>
@@ -345,7 +345,7 @@
                         </div>
                         <div class="ms-4">
                             <h3 class="h5 mb-3 fw-bold">⚡ Fast & Reliable Service</h3>
-                            <span class="text-muted">We value your time. Our technicians arrive on schedule and complete most repairs on the same day.</span>
+                            <span class="text-muted">We value your time. Tell us the time that suits you, and our technician repairs the appliance at your home where possible.</span>
                         </div>
                     </div>
                     <div class="d-flex mb-5">

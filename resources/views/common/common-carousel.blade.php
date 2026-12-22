@@ -7,7 +7,7 @@
         </h1>
         <p class="fs-5 mb-4 pb-2">
             EssenTechs brings comfort back to your home with expert repair services for ACs, refrigerators, washing
-            machines, and microwave ovens. Enjoy same-day service, transparent pricing, and 100% genuine parts across
+            machines, and microwave ovens. Enjoy doorstep service and transparent pricing across
             Ernakulam, Kakkanad, Edappally, and nearby areas.
         </p>
     </div>
@@ -15,7 +15,7 @@
     <!-- Right Form (same structure reused) -->
     <div class="col-lg-5 wow fadeIn" data-wow-delay="0.6s">
         <div class="form-box bg-white bg-opacity-75 rounded-4 shadow p-4 p-sm-5 text-start">
-            <h3 class="mb-4 text-primary text-center">Book Service Near Me – Quick Response, Same-Day Repair for AC,
+            <h3 class="mb-4 text-primary text-center">Book Service Near Me – Doorstep Repair for AC,
                 Refrigerator,
                 Washing Machine & Microwave.
 

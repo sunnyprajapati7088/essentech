@@ -92,7 +92,7 @@ class ApplianceCatalogService
                     ],
                     [
                         'q' => 'How quickly can EssenTechs service my Samsung microwave in Kochi?',
-                        'a' => 'We offer convenient same-day service visits across Kochi, Kakkanad, Ernakulam, and surrounding neighborhoods. Contact our dispatch desk at +91 97467 00889 to schedule a convenient time slot.'
+                        'a' => 'Visit times depend on the day\'s bookings and your area. Call or WhatsApp +91 97467 00889 and we will confirm the earliest slot.'
                     ]
                 ]
             ],
@@ -151,7 +151,7 @@ class ApplianceCatalogService
                 ],
                 'services_offered' => [
                     'LG Smart Inverter Power Board Diagnostic & Repair',
-                    'Magnetron Replacement with Genuine Spec Matching',
+                    'Magnetron Replacement with Spec Matching',
                     'NeoChef Touch Slider & Display Controller Repair',
                     'Charcoal Lighting Heater & Grill Element Replacement',
                     'Hexagonal Roller Guide & Drive Motor Servicing',
@@ -171,7 +171,7 @@ class ApplianceCatalogService
                     ],
                     [
                         'q' => 'Can you replace the Charcoal Lighting Heater in my LG convection microwave?',
-                        'a' => 'Yes. If your convection oven is no longer browning or baking properly, we test the charcoal filament for open circuits and replace the genuine heating unit along with thermal safety fuses.'
+                        'a' => 'Yes. If your convection oven is no longer browning or baking properly, we test the charcoal filament for open circuits and replace the heating unit along with thermal safety fuses.'
                     ],
                     [
                         'q' => 'Why does my LG microwave turntable rattle with light bowls?',
@@ -463,7 +463,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Practical Solutions for Onida Microwave Ovens',
                 'intro_paragraphs' => [
                     'Onida microwave ovens, including the Black Beauty and Power Grill series, are known for their sturdy construction and customized Indian cooking presets. As appliances age, mechanical door latch wear, thermal fuse failure, and magnetron emission drops are common symptoms.',
-                    'EssenTechs provides experienced doorstep technicians across Kochi to diagnose and repair Onida microwaves quickly with genuine, compatible replacement components.'
+                    'EssenTechs provides experienced doorstep technicians across Kochi to diagnose and repair Onida microwaves quickly with compatible replacement components.'
                 ],
                 'technologies' => [
                     'Calorie Meter & Auto-Cook Menus',
@@ -973,7 +973,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Expert Solutions for Daikin Streamer & Inverter ACs',
                 'intro_paragraphs' => [
                     'Daikin air conditioners are celebrated for their patented Neo Swing inverter compressors, PM2.5 air purification filters, and Coanda airflow technology. Engineered to provide silent operation and superior humidity control in coastal climates, these advanced Japanese cooling systems require trained technicians for PCB and inverter circuit troubleshooting.',
-                    'EssenTechs provides specialized on-site diagnostic and repair services for Daikin AC owners across Kochi, Kakkanad, and Ernakulam. Our trained technicians use precision digital gauges, inverter drive analyzers, and genuine components to restore factory cooling performance.'
+                    'EssenTechs provides specialized on-site diagnostic and repair services for Daikin AC owners across Kochi, Kakkanad, and Ernakulam. Our trained technicians use precision digital gauges, inverter drive analyzers, and suitable components to restore factory cooling performance.'
                 ],
                 'technologies' => [
                     'Neo Swing Inverter Compressor Technology',
@@ -1360,7 +1360,7 @@ class ApplianceCatalogService
                         'a' => 'Due to Kochi’s coastal humidity and airborne salinity, we recommend a routine filter clean every 4–6 weeks and a professional high-pressure jet service every 4–6 months to prevent copper coil corrosion and ensure peak energy efficiency.'
                     ],
                     [
-                        'q' => 'Does EssenTechs provide genuine refrigerant refilling for Hitachi ACs?',
+                        'q' => 'Does EssenTechs provide refrigerant refilling for Hitachi ACs?',
                         'a' => 'Yes. We only use pure, virgin R32 and R410A refrigerants with calibrated digital scales and vacuum evacuation to ensure manufacturer-specified pressure levels and avoid compressor burnout.'
                     ],
                     [
@@ -1900,7 +1900,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Pioneers of Inverter Air Conditioning: Toshiba',
                 'intro_paragraphs' => [
                     'Toshiba created the world’s first residential inverter air conditioner and continues to lead in compressor efficiency with their DC Twin-Rotary systems and Magic Coil aqua-resin heat exchangers. Designed to prevent oil and dust from adhering to aluminum fins, Toshiba ACs provide silky-smooth cooling when properly maintained.',
-                    'EssenTechs provides specialized technician visits for Toshiba air conditioners in Kochi. We handle inverter power board diagnostics, gas charging, and coil washing with genuine expertise.'
+                    'EssenTechs provides specialized technician visits for Toshiba air conditioners in Kochi. We handle inverter power board diagnostics, gas charging, and coil washing.'
                 ],
                 'technologies' => [
                     'DC Twin-Rotary Inverter Compressor Design',
@@ -2055,7 +2055,7 @@ class ApplianceCatalogService
                 'faqs' => [
                     [
                         'q' => 'How quickly can EssenTechs service my Hisense AC in Kochi?',
-                        'a' => 'We offer same-day technician dispatch across Kochi, Kakkanad, and nearby areas. Call +91 97467 00889 to book your slot.'
+                        'a' => 'Visit times depend on the day\'s bookings and your area. Call or WhatsApp +91 97467 00889 and we will confirm the earliest slot.'
                     ]
                 ]
             ],

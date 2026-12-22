@@ -71,7 +71,7 @@ class RefrigeratorCatalog
                 'description' => 'Airtight magnetic door gasket replacement, hinge re-alignment, and self-closing cam repair to prevent warm air ingress and heavy frost.',
                 'icon' => 'fas fa-door-closed',
                 'cta_text' => 'Fix Door Gasket',
-                'badge' => 'Genuine Spares'
+                'badge' => 'Spare Parts'
             ],
             [
                 'title' => 'Temperature Problem',
@@ -185,7 +185,7 @@ class RefrigeratorCatalog
                 'keyword' => 'refrigerator light not working',
                 'symptom' => 'Interior LED light stays off when opening the door, or blinks erratically.',
                 'cause' => 'Burnt LED module, broken door reed switch or mechanical push switch, or low voltage supply from the main board.',
-                'solution' => 'Testing door switch continuity, installing genuine LED replacement boards, and checking low-voltage supply rails.'
+                'solution' => 'Testing door switch continuity, installing LED replacement boards, and checking low-voltage supply rails.'
             ],
             [
                 'title' => 'Refrigerator Cooling Issue',
@@ -214,7 +214,7 @@ class RefrigeratorCatalog
                 'intro_heading' => 'Expert Samsung Refrigerator Servicing Across Kochi',
                 'intro_paragraphs' => [
                     'Samsung refrigerators are renowned for their Digital Inverter Compressors, Twin Cooling Plus™ independent evaporators, and SpaceMax™ insulated thin walls. When cooling fails or error codes appear, component-level diagnosis is essential to preserve your food and appliance investment.',
-                    'EssenTechs provides on-site diagnostics and genuine-grade component repairs for Samsung refrigerators across Kochi, Kakkanad, Palarivattom, and Ernakulam. Our experienced refrigeration technicians resolve inverter board faults, R600a micro-leaks, and defrost sensor failures promptly.'
+                    'EssenTechs provides on-site diagnostics and component repairs for Samsung refrigerators across Kochi, Kakkanad, Palarivattom, and Ernakulam. Our experienced refrigeration technicians resolve inverter board faults, R600a micro-leaks, and defrost sensor failures promptly.'
                 ],
                 'technologies' => [
                     'Digital Inverter 8-Speed Compressor Technology',
@@ -270,12 +270,12 @@ class RefrigeratorCatalog
                         'a' => 'This is the most common symptom of a failed defrost cycle. When the defrost heater or thermal bimetal sensor fails, ice chokes the evaporator fins and blocks the cold air blower duct leading to the fresh food zone. Our technicians troubleshoot and replace the defective defrost sensor on-site.'
                     ],
                     [
-                        'q' => 'Do you use genuine refrigerant for Samsung inverter refrigerators?',
+                        'q' => 'Do you use the correct refrigerant for Samsung inverter refrigerators?',
                         'a' => 'Yes. Samsung inverter refrigerators require pure R600a (isobutane) refrigerant charged with precision digital scales to the exact gram rating indicated on the cabinet sticker. We vacuum the system to eliminate moisture and guarantee optimal cooling.'
                     ],
                     [
                         'q' => 'How quickly can an EssenTechs technician visit my home in Kochi?',
-                        'a' => 'We offer convenient same-day doorstep service across Kochi, Kakkanad, Palarivattom, Edappally, Aluva, and Ernakulam when booked before 3:00 PM.'
+                        'a' => 'Visit times depend on the day\'s bookings and your area. Call or WhatsApp +91 97467 00889 and we will confirm the earliest slot.'
                     ]
                 ]
             ],
@@ -455,7 +455,7 @@ class RefrigeratorCatalog
                 'intro_heading' => 'Modern Repair Solutions for Haier Refrigerators in Kochi',
                 'intro_paragraphs' => [
                     'Haier has revolutionized domestic kitchens with its Bottom Mounted Refrigerators (BMR) reducing bending by 90%, Triple Inverter smart compressors, and 1-Hour Icing Technology.',
-                    'EssenTechs provides specialized on-site repair for Haier refrigerators across Kochi. We resolve fan errors, PCB communication faults, and gas charging with factory-grade standards.'
+                    'EssenTechs provides specialized on-site repair for Haier refrigerators across Kochi. We resolve fan errors, PCB communication faults, and gas charging.'
                 ],
                 'technologies' => [
                     'Triple Inverter Technology with Dual Fan Motor',
@@ -544,7 +544,7 @@ class RefrigeratorCatalog
                 'intro_heading' => 'Reliable IFB Refrigerator Repair in Kochi',
                 'intro_paragraphs' => [
                     'IFB refrigerators combine European design aesthetics with heavy-duty cooling mechanisms, 360-degree surround airflow, and metal cooling accents.',
-                    'EssenTechs technicians deliver expert on-site repair for IFB refrigerators across Kochi, Kakkanad, and Ernakulam with genuine replacement parts.'
+                    'EssenTechs technicians deliver expert on-site repair for IFB refrigerators across Kochi, Kakkanad, and Ernakulam with replacement parts.'
                 ],
                 'technologies' => [
                     'Surround 360° Airflow Cooling',
@@ -748,7 +748,7 @@ class RefrigeratorCatalog
                 'faqs' => [
                     [
                         'q' => 'How soon can you repair a Voltas Beko refrigerator in Kochi?',
-                        'a' => 'We provide same-day doorstep service across Kochi and Ernakulam when booked before 3:00 PM.'
+                        'a' => 'Visit times depend on the day\'s bookings and your area. Call or WhatsApp +91 97467 00889 and we will confirm the earliest slot.'
                     ]
                 ]
             ],

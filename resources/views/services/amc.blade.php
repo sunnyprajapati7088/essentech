@@ -43,7 +43,7 @@
     <!-- Blog Content Start -->
     <div class="container-xxl py-5">
         <div class="container">
-            <div class="row g-5">
+            <div class="row gy-5 gx-lg-5">
                 <div class="col-lg-8 col-md-12 wow fadeInUp" data-wow-delay="0.1s">
 
                     <!-- Introduction -->

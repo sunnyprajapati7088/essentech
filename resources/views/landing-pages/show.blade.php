@@ -975,7 +975,7 @@
             </form>
 
             <p class="essen-wm-note">
-                EssenTechs · Guaranteed Doorstep Appliance Repair
+                EssenTechs · Doorstep Appliance Repair
             </p>
         </div>
     </div>
@@ -984,7 +984,7 @@
     @if($page->show_floating_button)
         <div class="lp-floating-action">
             @if(in_array($page->floating_button_type, ['both', 'whatsapp']))
-                <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $page->whatsapp_number ?: '919746700889') }}?text={{ rawurlencode('Hello Essen Techs, I want to book ' . ($page->card_title ?: 'Appliance') . ' repair service.') }}" 
+                <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $page->whatsapp_number ?: '919746700889') }}?text={{ rawurlencode('Hello EssenTechs, I want to book ' . ($page->card_title ?: 'Appliance') . ' repair service.') }}" 
                    class="lp-floating-btn" 
                    target="_blank" 
                    rel="noopener"
@@ -1110,14 +1110,14 @@
                         openWhatsApp(data.whatsapp_url);
                     } else {
                         // Fallback WhatsApp redirect
-                        const text = `Hello Essen Techs,\nName: ${name}\nMobile: ${phone}\nService: ${service}\nProblem: ${problem}\nArea: ${area}`;
+                        const text = `Hello EssenTechs,\nName: ${name}\nMobile: ${phone}\nService: ${service}\nProblem: ${problem}\nArea: ${area}`;
                         openWhatsApp(`https://wa.me/${targetWhatsapp}?text=${encodeURIComponent(text)}`);
                     }
                 })
                 .catch(err => {
                     // Fallback directly to WhatsApp even if offline
                     closeModal();
-                    const text = `Hello Essen Techs,\nName: ${name}\nMobile: ${phone}\nService: ${service}\nProblem: ${problem}\nArea: ${area}`;
+                    const text = `Hello EssenTechs,\nName: ${name}\nMobile: ${phone}\nService: ${service}\nProblem: ${problem}\nArea: ${area}`;
                     openWhatsApp(`https://wa.me/${targetWhatsapp}?text=${encodeURIComponent(text)}`);
                 });
             });

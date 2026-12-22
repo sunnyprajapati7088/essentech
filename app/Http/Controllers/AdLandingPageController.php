@@ -79,7 +79,7 @@ class AdLandingPageController extends Controller
 
         // Build WhatsApp text
         $waLines = [
-            "Hello Essen Techs,",
+            "Hello EssenTechs,",
             "I would like to book a service request:",
             "• Name: " . $validated['name'],
             "• Mobile: " . $validated['mobile'],

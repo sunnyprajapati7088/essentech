@@ -17,7 +17,7 @@
     \App\Support\Schema::breadcrumb(['Home' => '/', 'Services' => '/services', 'Installation & Uninstallation' => '/service/installation-uninstallation']),
     \App\Support\Schema::faq('/service/installation-uninstallation', [
         ['q' => 'What appliances do you install and uninstall?', 'a' => 'We provide installation and uninstallation for ACs, washing machines, refrigerators, microwaves, TVs, chimneys, dishwashers, and water purifiers. We also handle commercial appliances for offices and shops.'],
-        ['q' => 'Do you provide same-day service in Kochi and Ernakulam?', 'a' => 'Yes, we offer same-day installation and uninstallation services in Kochi, Ernakulam, and nearby areas. Call us at +91 97467 00889 to schedule.'],
+        ['q' => 'How soon can you visit in Kochi and Ernakulam?', 'a' => 'It depends on the day\'s bookings and your area. Call us at +91 97467 00889 with the appliance and location, and we will confirm the earliest visit.'],
         ['q' => 'Do you provide warranty on installation?', 'a' => 'Yes, EssenTechs provides a service warranty on all installations and uninstallations. Our after-service support ensures long-lasting results.'],
     ]),
 ]) !!}
@@ -53,7 +53,7 @@
             </div>
 
             <!-- Service Details Section -->
-            <div class="row g-5 mb-5">
+            <div class="row gy-5 gx-lg-5 mb-5">
                 <div class="col-lg-6 col-md-12 wow fadeInUp" data-wow-delay="0.2s">
                     <img class="img-fluid rounded" src="{{ asset('img/technician-ac.webp') }}" width="800" height="597"
                          alt="Appliance installation service in Kochi by EssenTechs">
@@ -75,7 +75,7 @@
             </div>
 
             <!-- Why Choose Us Section -->
-            <div class="row g-5 mb-5">
+            <div class="row gy-5 gx-lg-5 mb-5">
                 <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.1s">
                     <h2 class="text-center mb-4">Why Choose EssenTechs for Installation & Uninstallation?</h2>
                     <div class="row g-4">
@@ -105,7 +105,7 @@
             </div>
 
             <!-- Process Section -->
-            <div class="row g-5 mb-5">
+            <div class="row gy-5 gx-lg-5 mb-5">
                 <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.1s">
                     <h2 class="text-center mb-4">Our Installation & Uninstallation Process</h2>
                     <ol class="list-group list-group-numbered">
@@ -120,7 +120,7 @@
             </div>
 
             <!-- FAQ Section -->
-            <div class="row g-5 mb-5">
+            <div class="row gy-5 gx-lg-5 mb-5">
                 <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.1s">
                     <h2 class="text-center mb-4">Frequently Asked Questions</h2>
                     <div class="accordion" id="installationFaq">
@@ -142,13 +142,13 @@
                             <h2 class="accordion-header" id="faq2">
                                 <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
                                     data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
-                                    Do you provide same-day service in Kochi and Ernakulam?
+                                    How soon can you visit in Kochi and Ernakulam?
                                 </button>
                             </h2>
                             <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2"
                                 data-bs-parent="#installationFaq">
                                 <div class="accordion-body">
-                                    Yes, we offer same-day installation and uninstallation services in Kochi, Ernakulam, and nearby areas. Call us at <a href="tel:+919746700889">+91 97467 00889</a> to schedule.
+                                    It depends on the day's bookings and your area. Call us at <a href="tel:+919746700889">+91 97467 00889</a> with the appliance and location, and we will confirm the earliest visit.
                                 </div>
                             </div>
                         </div>
@@ -171,7 +171,7 @@
             </div>
 
             <!-- Contact CTA -->
-            <div class="row g-5">
+            <div class="row gy-5 gx-lg-5">
                 <div class="col-lg-12 wow fadeInUp text-center" data-wow-delay="0.1s">
                     <h2 class="mb-4">Book Your Installation or Uninstallation Today</h2>
                     <p>EssenTechs is your trusted partner for hassle-free appliance installation and uninstallation in Kochi, Ernakulam, and across Kerala. Contact us now for professional, affordable, and reliable services.</p>

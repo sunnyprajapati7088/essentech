@@ -7,7 +7,7 @@
 @section('meta_keywords',
     'EssenTechs is a leading provider of AC repair services & installation in Kerala. Contact us
     for the best AC repair mechanic in the area.')
-@section('schema')
+
 @section('content')
     <!-- Carousel Start -->
     <div class="container-fluid p-0 mb-5">
@@ -116,20 +116,20 @@
         <div class="container py-5">
             <div class="row g-5">
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.1s">
-                    <h1 class="display-4 text-white" data-toggle="counter-up">5500</h1>
-                    <span class="text-primary">Happy Customers</span>
+                    <h1 class="display-4 text-white" data-toggle="fix">6</h1>
+                    <span class="text-primary">Appliance Types Repaired</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
-                    <h1 class="display-4 text-white" data-toggle="fix">10+</h1>
-                    <span class="text-primary">Years of Experience</span>
+                    <h1 class="display-4 text-white" data-toggle="fix">{{ \App\Services\ApplianceCatalogService::uniqueBrandCount() }}</h1>
+                    <span class="text-primary">Brands Serviced</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
                     <h1 class="display-4 text-white" data-toggle="fix">7 Days</h1>
                     <span class="text-primary">A Week Service</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
-                    <h1 class="display-4 text-white" data-toggle="fix">98%</h1>
-                    <span class="text-primary">Customer Satisfaction</span>
+                    <h1 class="display-4 text-white" data-toggle="fix">{{ config('seo.business.service_radius_km') }} km</h1>
+                    <span class="text-primary">Service Area Around Kakkanad</span>
                 </div>
             </div>
         </div>
@@ -148,7 +148,7 @@
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
                     <h2 class="display-6 mb-5">Why Choose EssenTechs?</h2>
                         <p class="mb-5">Our skilled and trained technicians provide expert AC, refrigerator, washing
-                            machine, and microwave repairs for all major brands — ensuring reliable service, genuine parts,
+                            machine, and microwave repairs for all major brands — ensuring reliable service
                             and lasting performance.</p>
                         <div class="d-flex mb-5">
                             <div class="flex-shrink-0 btn-square bg-primary rounded-circle"
@@ -157,8 +157,8 @@
                             </div>
                             <div class="ms-4">
                                 <h3 class="h5 mb-3">Fast & Reliable Service</h3>
-                                <span>Your time matters! Our skilled technicians arrive promptly and complete most repairs
-                                    the very same day, ensuring your comfort without delay.</span>
+                                <span>Your time matters! Tell us the time that suits you, and our technician repairs
+                                    the appliance at your home where possible.</span>
                             </div>
                         </div>
                         <div class="d-flex mb-5">
@@ -344,6 +344,8 @@
 
     <!-- Testimonial Start -->
 
+@endsection
+
 @section('style')
     <style>
         .carousel-caption {
@@ -438,4 +440,4 @@
             }
         }
 
-        @endsection @endsection
+        @endsection

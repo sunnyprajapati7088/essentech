@@ -27,15 +27,25 @@
 Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, Elamakkara, Vyttila, Kadavanthra, MG Road, Panampilly Nagar, Thevara, Maradu, Tripunithura, Thiruvankulam, Chottanikkara, Aluva, Eloor, Varapuzha, Fort Kochi, Mattancherry, Vypin, Nedumbassery, Angamaly, Kalady, Perumbavoor, Kolenchery, North Paravur and nearby areas of Ernakulam district.
 
 ## Area pages
+- [All service areas with PIN codes](https://essentechs.com/service-areas)
 - [Appliance repair in Kakkanad](https://essentechs.com/appliance-repair-kakkanad)
 - [Appliance repair in Edappally](https://essentechs.com/appliance-repair-edappally)
 - [Appliance repair in Aluva](https://essentechs.com/appliance-repair-aluva)
 - [Appliance repair in Kalamassery](https://essentechs.com/appliance-repair-kalamassery)
 - [Appliance repair in Vyttila](https://essentechs.com/appliance-repair-vyttila)
 - [Appliance repair in Tripunithura](https://essentechs.com/appliance-repair-tripunithura)
+- [Appliance repair in Palarivattom](https://essentechs.com/blog/appliance-repair-palarivattom)
+- [Appliance repair in Kaloor](https://essentechs.com/blog/appliance-repair-kaloor)
+- [Appliance repair in Fort Kochi](https://essentechs.com/blog/appliance-repair-fort-kochi)
 
 ## Repair guides
 - [All repair guides](https://essentechs.com/blog)
+- [AC service cost in Kochi: what decides the price](https://essentechs.com/blog/ac-service-cost-kochi-what-decides-price)
+- [AC gas refill guide](https://essentechs.com/blog/ac-gas-refill-kochi-guide)
+- [AC service before summer](https://essentechs.com/blog/ac-service-before-summer-kochi)
+- [Washing machine error codes: LG, Samsung and IFB](https://essentechs.com/blog/washing-machine-error-codes-lg-samsung-ifb)
+- [RO water purifier not working: causes](https://essentechs.com/blog/ro-water-purifier-not-working-causes)
+- [Geyser repair guide](https://essentechs.com/blog/geyser-repair-kochi)
 - [AC not cooling: common causes and solutions](https://essentechs.com/blog/ac-not-cooling-common-causes-and-solutions)
 - [Why is my AC leaking water inside the room?](https://essentechs.com/blog/why-is-my-ac-leaking-water-inside-room)
 - [Refrigerator not cooling: common causes and solutions](https://essentechs.com/blog/refrigerator-not-cooling-common-causes-and-solutions)
@@ -49,5 +59,6 @@ Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, E
 - [All services](https://essentechs.com/services)
 - [Current offers](https://essentechs.com/offers)
 - [Contact and booking](https://essentechs.com/contact)
+- [Privacy policy](https://essentechs.com/privacy-policy)
 
 Last updated: 2026-12-22

@@ -42,7 +42,7 @@
     <!-- Intro & Highlights Start -->
     <div class="container-xxl py-5">
         <div class="container">
-            <div class="row g-5 align-items-center">
+            <div class="row gy-5 gx-lg-5 align-items-center">
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
                     <div class="position-relative overflow-hidden rounded ps-5 pt-5 h-100" style="min-height: 400px;">
                         <img class="position-absolute w-100 h-100 rounded" src="{{ asset('img/service-2.jpg') }}" alt="Technician checking water purifier TDS in Kochi" style="object-fit: cover;" width="600" height="400">
@@ -82,7 +82,7 @@
                         <div class="col-sm-6">
                             <div class="d-flex align-items-center">
                                 <i class="fas fa-check-circle text-primary fs-4 me-2"></i>
-                                <span class="fw-semibold">Same-Day Doorstep Visit</span>
+                                <span class="fw-semibold">Doorstep Visit</span>
                             </div>
                         </div>
                     </div>

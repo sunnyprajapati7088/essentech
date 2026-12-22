@@ -18,6 +18,7 @@
                         @error($field)<div class="text-danger small">{{ $message }}</div>@enderror
                     </div>
                 @endforeach
+                @include('common.preferred-time', ['idPrefix' => 'booking', 'col' => 'col-md-6'])
                 <div class="col-12">
                     <label for="booking-message" class="form-label">Brand, problem and your area</label>
                     <textarea name="message" id="booking-message" class="form-control" rows="4" required>{{ old('message') }}</textarea>

@@ -40,9 +40,9 @@
 <!-- Hero Section Start -->
 <section class="py-5 bg-white border-bottom" aria-labelledby="hero-title">
     <div class="container">
-        <div class="row align-items-center g-5">
+        <div class="row align-items-center gy-5 gx-lg-5">
             <div class="col-lg-7">
-                <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block">
+                <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block text-wrap">
                     <i class="fas fa-check-circle me-1" aria-hidden="true"></i> Doorstep Appliance Care Across Kochi
                 </span>
                 <h1 id="hero-title" class="display-4 fw-bold text-dark mb-4">Microwave Oven Service & Repair in Kochi</h1>
@@ -64,7 +64,7 @@
                     <div class="col-sm-4">
                         <div class="d-flex align-items-center">
                             <i class="fas fa-bolt text-primary fs-4 me-2" aria-hidden="true"></i>
-                            <span class="small fw-semibold">Same-Day Doorstep Visit</span>
+                            <span class="small fw-semibold">Doorstep Visit</span>
                         </div>
                     </div>
                     <div class="col-sm-4">
