@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "google-ads-mcp": {
+      "command": "${USERPROFILE}\\.local\\bin\\google-ads-mcp.exe",
+      "args": [],
+      "env": {
+        "GOOGLE_APPLICATION_CREDENTIALS": "${GOOGLE_APPLICATION_CREDENTIALS}",
+        "GOOGLE_CLOUD_PROJECT": "${GOOGLE_CLOUD_PROJECT}",
+        "GOOGLE_ADS_LOGIN_CUSTOMER_ID": "${GOOGLE_ADS_LOGIN_CUSTOMER_ID:-}"
+      }
+    },
+    "essentechs-blog": {
+      "command": "node",
+      "args": [
+        "--env-file=mcp/essentechs-blog/.env.local",
+        "mcp/essentechs-blog/server.js"
+      ]
+    }
+  }
+}

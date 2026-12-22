@@ -1,0 +1,76 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "laravel-seo2",
+      "runtimeExecutable": "php",
+      "runtimeArgs": [
+        "C:/Users/Lenovo/Desktop/essentech/essentech-seo2/artisan",
+        "serve",
+        "--host=127.0.0.1",
+        "--port=8051"
+      ],
+      "port": 8051
+    },
+    {
+      "name": "laravel",
+      "runtimeExecutable": "php",
+      "runtimeArgs": [
+        "artisan",
+        "serve",
+        "--host=127.0.0.1",
+        "--port=8000"
+      ],
+      "port": 8000
+    },
+    {
+      "name": "laravel-lighthouse",
+      "runtimeExecutable": "php",
+      "runtimeArgs": [
+        "C:/Users/Lenovo/Desktop/essentech/essentech-lighthouse/artisan",
+        "serve",
+        "--host=127.0.0.1",
+        "--port=8011"
+      ],
+      "port": 8011
+    },
+    {
+      "name": "laravel-seo",
+      "runtimeExecutable": "php",
+      "runtimeArgs": [
+        "C:/Users/Lenovo/Desktop/essentech/essentech-seo/artisan",
+        "serve",
+        "--host=127.0.0.1",
+        "--port=8031"
+      ],
+      "port": 8031
+    },
+    {
+      "name": "laravel-seo-before",
+      "runtimeExecutable": "php",
+      "runtimeArgs": [
+        "C:/Users/Lenovo/Desktop/essentech/essentech-seo-before/artisan",
+        "serve",
+        "--host=127.0.0.1",
+        "--port=8033"
+      ],
+      "port": 8033
+    },
+    {
+      "name": "seo-proxy-after",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:/Users/Lenovo/AppData/Local/Temp/claude/f1b369638a258331/e0f45f5e-efa3-4414-90a9-13ee92a29409/scratchpad/lh/proxy-after.js"
+      ],
+      "port": 8032
+    },
+    {
+      "name": "seo-proxy-before",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:/Users/Lenovo/AppData/Local/Temp/claude/f1b369638a258331/e0f45f5e-efa3-4414-90a9-13ee92a29409/scratchpad/lh/proxy-before.js"
+      ],
+      "port": 8034
+    }
+  ]
+}
