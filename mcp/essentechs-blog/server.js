@@ -41,7 +41,7 @@ const SITE_CONTEXT = {
   website: "https://essentechs.com",
   phone: "+91 97467 00889",
   email: "info@essentechs.com",
-  address: "Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52, Kochi, Kerala 682021",
+  address: "Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Kerala 682030",
   region: "Kochi / Ernakulam district, Kerala, India",
   service_areas: [
     "Kakkanad", "Edapally", "Aluva", "Palarivattom", "Vyttila", "Kalamassery", "Thrikkakara",
@@ -53,6 +53,7 @@ const SITE_CONTEXT = {
     { name: "Refrigerator repair (single/double door, side-by-side, gas charging)", url: "/refrigerator-repair-service-kochi", category: "refrigerator" },
     { name: "Microwave oven repair (solo, grill, convection)", url: "/microwave-oven-repair-kochi", category: "microwave" },
     { name: "RO & water purifier service", url: "/water-purifier", category: "water-purifier" },
+    { name: "Geyser repair (storage, instant)", url: "/geyser-repair-kochi", category: "general" },
     { name: "Appliance installation & uninstallation", url: "/service/installation-uninstallation", category: "general" },
     { name: "AMC (Annual Maintenance Contract)", url: "/service/amc", category: "general" },
   ],

@@ -36,7 +36,7 @@
                     <picture>
                         <source media="(max-width: 768px)" srcset="{{ asset('img/carousel-1-mobile.webp') }}" type="image/webp">
                         <source srcset="{{ asset('img/carousel-1.webp') }}" type="image/webp">
-                        <img class="w-100" src="{{ asset('img/carousel-1.jpg') }}" alt="EssenTechs certified technicians repairing home appliances in Kochi" width="1920" height="700" fetchpriority="high" loading="eager" decoding="async">
+                        <img class="w-100" src="{{ asset('img/carousel-1.jpg') }}" alt="EssenTechs trained technicians repairing home appliances in Kochi" width="1920" height="700" fetchpriority="high" loading="eager" decoding="async">
                     </picture>
                     <div class="carousel-caption">
                         <div class="container">
@@ -163,8 +163,8 @@
                 </div>
             </div>
             <div class="text-center mt-4">
-                <a href="{{ url('/ads-washing-machine-repair') }}" class="btn btn-warning text-dark fw-bold px-4 py-2 rounded-pill shadow-sm">
-                    <i class="fas fa-tags me-1"></i> Looking for Special Promotional Offers? View Our Ad Campaign Page
+                <a href="{{ url('/offers') }}" class="btn btn-warning text-dark fw-bold px-4 py-2 rounded-pill shadow-sm">
+                    <i class="fas fa-tags me-1"></i> Looking for a deal? See our current offers
                 </a>
             </div>
         </div>
@@ -180,7 +180,7 @@
                     <p class="small text-muted mb-0">Independent doorstep care for all major appliance manufacturers</p>
                 </div>
                 <a href="{{ url('/brands') }}" class="btn btn-sm btn-outline-primary fw-semibold rounded-pill px-3">
-                    View All 34+ Brands <i class="fas fa-arrow-right ms-1"></i>
+                    View All {{ \App\Services\ApplianceCatalogService::uniqueBrandCount() }} Brands <i class="fas fa-arrow-right ms-1"></i>
                 </a>
             </div>
             <div class="owl-carousel partner-carousel py-2">
@@ -242,7 +242,7 @@
                             <div class="col-sm-6">
                                 <div class="d-flex align-items-center">
                                     <img class="flex-shrink-0 me-3" src="{{ asset('img/icon/icon-07-primary@2x.png') }}"
-                                        alt="Expert Certified Technician" width="50" height="50" loading="lazy" decoding="async">
+                                        alt="Trained technician" width="50" height="50" loading="lazy" decoding="async">
                                     <h3 class="h5 mb-0 fw-bold">Expert Technician</h3>
                                 </div>
                             </div>
@@ -255,7 +255,7 @@
                             </div>
                         </div>
                         <p class="mb-4 text-dark">We specialize in fast, reliable, and affordable repair services for
-                            refrigerators, washing machines, microwave ovens, and air conditioners. Our certified
+                            refrigerators, washing machines, microwave ovens, and air conditioners. Our trained
                             technicians are just a call away to bring your appliances back to life!</p>
                         <div class="border-top mt-4 pt-4">
                             <div class="row">
@@ -318,8 +318,8 @@
                     <span class="text-primary fw-semibold">Years of Experience</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
-                    <div class="display-4 text-white fw-bold" data-toggle="fix">24/7</div>
-                    <span class="text-primary fw-semibold">Emergency Support</span>
+                    <div class="display-4 text-white fw-bold" data-toggle="fix">7 Days</div>
+                    <span class="text-primary fw-semibold">A Week Service</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
                     <div class="display-4 text-white fw-bold" data-toggle="fix">98%</div>
@@ -336,7 +336,7 @@
             <div class="row g-5">
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
                     <h2 class="display-6 mb-5">Why People Choose EssenTechs</h2>
-                    <p class="mb-5 text-dark">Our team is highly trained and certified to repair all major brands of refrigerators,
+                    <p class="mb-5 text-dark">Our team is highly trained to repair all major brands of refrigerators,
                         washing machines, microwaves, and air conditioners.</p>
                     <div class="d-flex mb-5">
                         <div class="flex-shrink-0 btn-square bg-primary rounded-circle"
@@ -361,11 +361,11 @@
                     <div class="d-flex mb-0">
                         <div class="flex-shrink-0 btn-square bg-primary rounded-circle"
                             style="width: 90px; height: 90px;">
-                            <img class="img-fluid" src="{{ asset('img/icon/icon-06-light.png') }}" alt="24/7 Customer Support" width="45" height="45" loading="lazy" decoding="async">
+                            <img class="img-fluid" src="{{ asset('img/icon/icon-06-light.png') }}" alt="Customer Support" width="45" height="45" loading="lazy" decoding="async">
                         </div>
                         <div class="ms-4">
-                            <h3 class="h5 mb-3 fw-bold">Easy Booking & 24/7 Support</h3>
-                            <span class="text-muted">At EssenTechs, we understand how frustrating appliance breakdowns can be. That's why we offer easy service booking, quick response times, and 24/7 customer support to resolve your issues without delay.</span>
+                            <h3 class="h5 mb-3 fw-bold">Easy Booking & Support</h3>
+                            <span class="text-muted">At EssenTechs, we understand how frustrating appliance breakdowns can be. That's why we offer easy service booking, quick response times, and helpful customer support to resolve your issues without delay.</span>
                         </div>
                     </div>
                 </div>
@@ -574,7 +574,7 @@
                             <p class="fs-5">I received excellent service for all my home appliances at the most reliable
                                 and affordable prices. EssenTechs is truly a trusted service center with consistent 5-star
                                 reviews.</p>
-                            <h5>Shruti</h5>
+                            <div class="h5">Shruti</div>
                             <span>Kakkanad, Kochi</span>
                         </div>
                         <div class="testimonial-item text-center">
@@ -583,7 +583,7 @@
                             <p class="fs-5">Outstanding servicing by EssenTechs! I had both my air cooler and AC
                                 serviced. The process was smooth, and they addressed all concerns efficiently. Highly
                                 recommended!</p>
-                            <h5>Biju Antony</h5>
+                            <div class="h5">Biju Antony</div>
                             <span>Edapally, Kochi</span>
                         </div>
                         <div class="testimonial-item text-center">
@@ -591,7 +591,7 @@
                                 alt="Kirishna Pillay - Washing Machine Client" width="100" height="100" loading="lazy" decoding="async">
                             <p class="fs-5">I got my washing machine serviced by EssenTechs. Their team was highly
                                 professional and completed the job on time. Great experience overall!</p>
-                            <h5>Kirishna Pillay</h5>
+                            <div class="h5">Kirishna Pillay</div>
                             <span>Kaloor, Kochi</span>
                         </div>
                         <div class="testimonial-item text-center">
@@ -600,7 +600,7 @@
                             <p class="fs-5">Very professional and reliable service! I got my AC and washing machine
                                 repaired—everything was done quickly and smoothly. Easy to reach and easy to connect on
                                 call, which made the whole process hassle-free. Great experience with EssenTechs!</p>
-                            <h5>Thomas Paul</h5>
+                            <div class="h5">Thomas Paul</div>
                             <span>Aluva, Kochi</span>
                         </div>
                     </div>

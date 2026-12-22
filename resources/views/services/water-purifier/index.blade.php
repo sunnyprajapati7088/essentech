@@ -55,10 +55,10 @@
                     </div>
                 </div>
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <span class="text-primary text-uppercase fw-bold">Certified Water Technicians</span>
+                    <span class="text-primary text-uppercase fw-bold">Trained Water Purifier Technicians</span>
                     <h2 class="display-6 mb-4">Complete RO & UV Water Purifier Maintenance in Kakkanad & Kochi</h2>
                     <p class="mb-4">Clean drinking water is fundamental to your family's health. In Kerala's unique water environments—where municipal water, borewell minerals, and high TDS challenge filtration membranes—regular maintenance of your reverse osmosis (RO) system is vital.</p>
-                    <p class="mb-4">EssenTechs provides end-to-end water purifier services in Kochi. From NSF-grade high-rejection RO membrane replacements and spun polypropylene sediment candles to 24V booster pump servicing and UV ballast repair, we restore crisp, mineral-balanced water.</p>
+                    <p class="mb-4">EssenTechs provides end-to-end water purifier services in Kochi. From high-rejection RO membrane replacements and spun polypropylene sediment candles to 24V booster pump servicing and UV ballast repair, we restore crisp, mineral-balanced water.</p>
                     <div class="row g-3 mb-4">
                         <div class="col-sm-6">
                             <div class="d-flex align-items-center">
@@ -132,7 +132,7 @@
             <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 700px;">
                 <span class="text-primary text-uppercase fw-bold">Leading Brands</span>
                 <h2 class="display-6 mb-3">Water Purifier Brands We Service in Kerala</h2>
-                <p class="text-muted">Certified repair and OEM filter replacement for all top water purifier brands.</p>
+                <p class="text-muted">Repair and compatible filter replacement for all top water purifier brands.</p>
             </div>
             <div class="row g-3">
                 @foreach($brands as $b)
@@ -140,7 +140,7 @@
                     <div class="p-3 border rounded bg-white h-100 d-flex align-items-center">
                         <i class="fas fa-check text-success me-3 fs-5"></i>
                         <div>
-                            <h4 class="h6 mb-1">{{ $b['name'] }} RO Service</h4>
+                            <h3 class="h6 mb-1">{{ $b['name'] }} RO Service</h3>
                             <small class="text-muted">{{ $b['desc'] }}</small>
                         </div>
                     </div>
@@ -151,6 +151,7 @@
     </div>
     <!-- Brands We Service End -->
 
+@include('common.price-table', ['priceKey' => 'water-purifier'])
 @include('common.symptom-table', [
     'tableId' => 'ro-symptom-table',
     'tableTitle' => 'RO Purifier Problems: Likely Cause and What to Do',

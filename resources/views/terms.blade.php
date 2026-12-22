@@ -1,9 +1,16 @@
 @extends('layouts.app')
 
-@section('title', 'Terms & Conditions | EssenTechs – AC & Appliance Repair Services')
-@section('meta_description', 'Read the Terms & Conditions of EssenTechs. Learn about our AC repair, refrigerator repair, washing machine repair, and appliance service policies in Kochi, Kerala.')
+@section('title', 'Terms & Conditions | EssenTechs Appliance Repair, Kochi')
+@section('meta_description', 'Terms and conditions for AC, refrigerator, washing machine and other appliance repair visits by EssenTechs in Kochi and Ernakulam, Kerala.')
 @section('meta_keywords', 'EssenTechs terms, AC repair terms, appliance service conditions, Kochi appliance service')
 @section('canonical', url('/terms'))
+
+@section('schema')
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Terms & Conditions' => '/terms']),
+]) !!}
+@endsection
 
 @section('content')
     <!-- Terms & Conditions Start -->

@@ -56,7 +56,7 @@
                         <li><strong>Prevents Breakdowns:</strong> Regular check-ups help identify issues before they turn into major problems.</li>
                         <li><strong>Cost-Effective:</strong> Reduces expensive repair costs by maintaining appliances regularly.</li>
                         <li><strong>Extended Lifespan:</strong> Appliances last longer when serviced under AMC.</li>
-                        <li><strong>24/7 Support:</strong> Priority assistance from our expert technicians.</li>
+                        <li><strong>Priority Support:</strong> Priority assistance from our expert technicians.</li>
                         <li><strong>Convenience:</strong> Scheduled visits without the hassle of calling technicians each time.</li>
                     </ul>
 
@@ -86,7 +86,7 @@
                         <div class="col-md-6">
                             <div class="p-3 border rounded bg-light h-100">
                                 <h4 class="h5">Expert Technicians</h4>
-                                <p>Our AMC services are delivered by certified professionals with years of experience.</p>
+                                <p>Our AMC services are delivered by trained professionals with years of experience.</p>
                             </div>
                         </div>
                         <div class="col-md-6">

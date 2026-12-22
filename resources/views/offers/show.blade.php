@@ -152,9 +152,9 @@
                             @foreach($relatedOffers as $rOffer)
                             <div class="border-bottom pb-3">
                                 <span class="badge bg-warning text-dark px-2 py-1 rounded small mb-1">{{ $rOffer->discount ?? 'Special Offer' }}</span>
-                                <h5 class="h6 mb-1">
+                                <h3 class="h6 mb-1">
                                     <a href="{{ route('offers.show', $rOffer->slug) }}" class="text-dark text-decoration-none hover-primary">{{ $rOffer->title }}</a>
-                                </h5>
+                                </h3>
                                 <small class="text-muted"><i class="fas fa-map-marker-alt text-danger me-1"></i>{{ $rOffer->location }}</small>
                             </div>
                             @endforeach

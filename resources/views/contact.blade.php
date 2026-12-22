@@ -100,6 +100,11 @@
                             <span class="mx-2 text-muted">|</span>
                             <i class="fa fa-envelope text-primary me-2" aria-hidden="true"></i><a href="mailto:{{ config('seo.business.email') }}" class="text-decoration-none">{{ config('seo.business.email') }}</a>
                         </p>
+                        <p class="mb-2">
+                            <i class="fa fa-clock text-primary me-2" aria-hidden="true"></i><strong>Opening hours:</strong>
+                            @foreach (\App\Support\Seo::openingHours() as $days => $hours){{ $loop->first ? '' : ' | ' }}{{ $days }} {{ $hours }}@endforeach
+
+                        </p>
                         <p class="mb-0 mt-3">
                             <a href="{{ config('seo.business.google_maps_url') }}" class="btn btn-outline-primary btn-sm rounded-pill px-3 me-2 mb-2" target="_blank" rel="noopener">
                                 <i class="fas fa-map-marker-alt me-1" aria-hidden="true"></i> Find us on Google
@@ -152,6 +157,9 @@
                 <div class="col-lg-6">
                     <h2 class="h3 fw-bold mb-3">Areas we cover from Kakkanad</h2>
                     <p>We visit homes and offices within about 30 km of our Kakkanad office: Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, Vyttila, Tripunithura, Aluva, Fort Kochi, Angamaly, Perumbavoor and nearby areas.</p>
+                    <p>Local pages:
+                        @foreach (config('areas') as $areaSlug => $a)<a href="{{ url('/appliance-repair-' . $areaSlug) }}">{{ $a['name'] }}</a>{{ $loop->last ? '.' : ', ' }}@endforeach
+                    </p>
                     <p class="mb-0">See what we repair on our <a href="{{ url('/services') }}" class="text-decoration-underline">services page</a>.</p>
                 </div>
             </div>

@@ -50,7 +50,7 @@
                     Professional AC service and repair at your doorstep in Kochi, Kakkanad and Ernakulam. Get reliable assistance for cooling problems, water leakage, electrical issues and other AC faults.
                 </p>
                 <p class="text-secondary mb-4">
-                    Beat the tropical heat with dependable air conditioning solutions from EssenTechs. From high-pressure jet washing and pure refrigerant charging to intricate inverter PCB diagnostics and outdoor compressor repairs, our certified cooling engineers ensure uninterrupted indoor comfort.
+                    Beat the tropical heat with dependable air conditioning solutions from EssenTechs. From high-pressure jet washing and pure refrigerant charging to intricate inverter PCB diagnostics and outdoor compressor repairs, our trained cooling engineers ensure uninterrupted indoor comfort.
                 </p>
                 <div class="d-flex flex-wrap gap-3 mb-4">
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book AC Service by calling +91 97467 00889">
@@ -76,17 +76,17 @@
                     <div class="col-sm-4">
                         <div class="d-flex align-items-center">
                             <i class="fas fa-shield-alt text-primary fs-4 me-2" aria-hidden="true"></i>
-                            <span class="small fw-semibold">Leak-Tested Guarantee</span>
+                            <span class="small fw-semibold">Gas Leak Checks</span>
                         </div>
                     </div>
                 </div>
             </div>
             <div class="col-lg-5">
                 <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
-                    <img src="{{ asset('img/technician-ac.webp') }}" class="img-fluid w-100" alt="EssenTechs certified technician servicing air conditioner split system in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
+                    <img src="{{ asset('img/technician-ac.webp') }}" class="img-fluid w-100" alt="EssenTechs trained technician servicing air conditioner split system in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
                     <div class="card-body p-4 bg-light">
                         <h2 class="h5 fw-bold mb-2">Need Rapid AC Assistance?</h2>
-                        <p class="small text-muted mb-3">Get direct telephone guidance or dispatch a certified technician to your home today.</p>
+                        <p class="small text-muted mb-3">Get direct telephone guidance or dispatch a trained technician to your home today.</p>
                         <a href="https://wa.me/919746700889" target="_blank" rel="noopener noreferrer" class="btn btn-success w-100 py-2 fw-semibold">
                             <i class="fab fa-whatsapp me-2" aria-hidden="true"></i> WhatsApp Us: +91 97467 00889
                         </a>
@@ -164,6 +164,9 @@
                         <strong class="text-dark small"><i class="fas fa-check-circle text-success me-1"></i> Solution:</strong>
                         <span class="text-muted small">{{ $problem['solution'] }}</span>
                     </div>
+                    @if (isset($problem['guide'], $guides[$problem['guide']]))
+                    <p class="small mb-3"><a href="{{ url('/blog/' . $problem['guide']) }}">Read the guide: {{ $guides[$problem['guide']] }}</a></p>
+                    @endif
                     <div class="pt-2 border-top mt-auto d-flex justify-content-between align-items-center">
                         <span class="small text-muted"><i class="fas fa-map-marker-alt text-danger me-1"></i> Kochi Doorstep Fix</span>
                         <a href="tel:+919746700889" class="btn btn-sm btn-link text-primary text-decoration-none fw-semibold p-0">
@@ -195,7 +198,7 @@
                     <div class="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom">
                         <div class="d-flex align-items-center" style="height: 48px;">
                             @if($logo)
-                                <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 40px; max-width: 130px; object-fit: contain;">
+                                <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" width="130" height="40" style="max-height: 40px; max-width: 130px; object-fit: contain; object-position: left center;">
                             @else
                                 <span class="h5 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                             @endif
@@ -258,6 +261,7 @@
 </section>
 <!-- Process Section End -->
 
+@include('common.price-table', ['priceKey' => 'ac'])
 @include('common.symptom-table', [
     'tableId' => 'ac-symptom-table',
     'tableTitle' => 'AC Problems: Likely Cause and What to Do',
@@ -305,12 +309,14 @@
 </section>
 <!-- FAQ Section End -->
 
+@include('common.booking-form', ['service' => 'AC Service & Repair', 'formTitle' => 'Book AC Service in Kochi'])
+
 <!-- CTA Banner Start -->
 <section class="py-5 bg-primary text-white" aria-label="Book AC Service">
     <div class="container text-center py-3">
         <h2 class="display-6 fw-bold text-white mb-3">Stay Cool with EssenTechs</h2>
         <p class="lead mb-4 mx-auto" style="max-width: 650px;">
-            Prompt, certified doorstep AC service and repair across Kochi, Kakkanad, and Ernakulam.
+            Prompt, doorstep AC service and repair across Kochi, Kakkanad, and Ernakulam.
         </p>
         <div class="d-flex justify-content-center gap-3 flex-wrap">
             <a href="tel:+919746700889" class="btn btn-light btn-lg px-4 py-3 fw-bold text-primary" aria-label="Call +91 97467 00889">

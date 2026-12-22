@@ -4,7 +4,7 @@
         <div class="row g-5">
             <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
                 <h1 class="display-6 mb-5">Few Reasons Why People Choosing Us!</h1>
-                <p class="mb-5">Our team is highly trained and certified to repair all major brands of refrigerators,
+                <p class="mb-5">Our team is highly trained to repair all major brands of refrigerators,
                     washing machines, microwaves, and air conditioners.</p>
                 <div class="d-flex mb-5">
                     <div class="flex-shrink-0 btn-square bg-primary rounded-circle"
@@ -34,9 +34,9 @@
                         <img class="img-fluid" src="{{ asset('img/icon/icon-06-light.png') }}" alt="">
                     </div>
                     <div class="ms-4">
-                        <h5 class="mb-3">Easy Booking & Quick Response – 24/7 Customer Support</h5>
+                        <h5 class="mb-3">Easy Booking & Quick Response – Customer Support</h5>
                         <span>At EssenTechs, we understand how frustrating appliance breakdowns can be. That's why we
-                            offer easy service booking, quick response times, and 24/7 customer support to resolve your
+                            offer easy service booking, quick response times, and helpful customer support to resolve your
                             issues without delay. Whether it’s day or night, our expert technicians are just a call
                             away!</span>
                     </div>

@@ -48,7 +48,7 @@
             <!-- Hero Section -->
             <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 800px;">
                 <h2 class="display-5 mb-4">Professional Installation & Uninstallation Services in Kochi, Ernakulam & Kerala</h2>
-                <p>Looking for reliable appliance installation and uninstallation services in Kochi, Ernakulam, or anywhere in Kerala? <strong>EssenTechs</strong> provides certified technicians who ensure safe, hassle-free, and professional handling of all your appliances. Whether it’s an <strong>AC, washing machine, refrigerator, microwave, or kitchen chimney</strong>, we guarantee expert service from start to finish. </p>
+                <p>Looking for reliable appliance installation and uninstallation services in Kochi, Ernakulam, or anywhere in Kerala? <strong>EssenTechs</strong> provides trained technicians who ensure safe, hassle-free, and professional handling of all your appliances. Whether it’s an <strong>AC, washing machine, refrigerator, microwave, or kitchen chimney</strong>, we guarantee expert service from start to finish. </p>
                 <a href="{{ url('/contact') }}" class="btn btn-primary btn-lg mt-3">Get a Free Quote</a>
             </div>
 
@@ -82,21 +82,21 @@
                         <div class="col-md-4 col-sm-6">
                             <div class="service-item bg-light text-center h-100 p-4 rounded">
                                 <i class="fas fa-user-shield fa-3x text-primary mb-3"></i>
-                                <h5>Safe & Secure</h5>
+                                <h3 class="h5">Safe & Secure</h3>
                                 <p>We follow strict safety protocols and handle your appliances with professional care during installation or removal.</p>
                             </div>
                         </div>
                         <div class="col-md-4 col-sm-6">
                             <div class="service-item bg-light text-center h-100 p-4 rounded">
                                 <i class="fas fa-bolt fa-3x text-primary mb-3"></i>
-                                <h5>Expert Technicians</h5>
-                                <p>Our certified team has years of experience in installing and uninstalling a wide range of appliances across Kerala.</p>
+                                <h3 class="h5">Expert Technicians</h3>
+                                <p>Our trained team has years of experience in installing and uninstalling a wide range of appliances across Kerala.</p>
                             </div>
                         </div>
                         <div class="col-md-4 col-sm-6">
                             <div class="service-item bg-light text-center h-100 p-4 rounded">
                                 <i class="fas fa-hand-holding-usd fa-3x text-primary mb-3"></i>
-                                <h5>Affordable & Transparent Pricing</h5>
+                                <h3 class="h5">Affordable & Transparent Pricing</h3>
                                 <p>No hidden costs. We provide upfront pricing for installation and uninstallation services.</p>
                             </div>
                         </div>

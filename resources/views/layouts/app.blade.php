@@ -8,7 +8,6 @@
 
     {{-- Dynamic SEO Meta --}}
     <meta name="description" content="@yield('meta_description', 'Reliable home appliance repair services in Kochi, Kerala by EssenTechs. Fast on-site repair for AC, washing machine, refrigerator, and microwave oven.')">
-    <meta name="keywords" content="@yield('meta_keywords', 'AC repair, appliance service, refrigerator repair, washing machine repair, microwave oven service, Kochi, Kerala')">
     @php
         // One absolute canonical per page: https://essentechs.com/path, no trailing slash, no query string
         // (so ?utm_..., ?gclid=..., ?page=2 and www./IP hosts all point to the clean URL).

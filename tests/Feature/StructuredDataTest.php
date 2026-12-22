@@ -42,8 +42,8 @@ class StructuredDataTest extends TestCase
         $this->assertSame('EssenTechs', $b['name']);
         $this->assertSame('+91 97467 00889', $b['telephone']);
         $this->assertSame('info@essentechs.com', $b['email']);
-        $this->assertSame('682021', $b['address']['postalCode']);
-        $this->assertSame('Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52', $b['address']['streetAddress']);
+        $this->assertSame('682030', $b['address']['postalCode']);
+        $this->assertSame('Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52', $b['address']['streetAddress']);
         $this->assertArrayHasKey('geo', $b);
         $this->assertArrayHasKey('logo', $b);
         $this->assertArrayHasKey('image', $b);

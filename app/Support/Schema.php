@@ -241,11 +241,7 @@ class Schema
             'image' => [self::blogImage($blog)],
             'datePublished' => $published?->toIso8601String(),
             'dateModified' => ($blog->updated_at ?? $published)?->toIso8601String(),
-            'author' => [
-                '@type' => 'Organization',
-                'name' => $blog->author_name ?: self::b('name') . ' Technical Team',
-                'url' => Seo::base() . '/about',
-            ],
+            'author' => self::author($blog),
             'publisher' => [
                 '@type' => 'Organization',
                 'name' => self::b('name'),
@@ -271,6 +267,19 @@ class Schema
         return array_filter($node, fn ($v) => $v !== null && $v !== '');
     }
 
+    /** A named technician is a Person; "EssenTechs ... Team" (or no name) is the company. */
+    private static function author(Blog $blog): array
+    {
+        $name = $blog->author_name ?: self::b('name') . ' Technical Team';
+        $isTeam = (bool) preg_match('/essen\s?techs|\bteam\b/i', $name);
+
+        return [
+            '@type' => $isTeam ? 'Organization' : 'Person',
+            'name' => $name,
+            'url' => Seo::base() . '/about',
+        ] + ($isTeam ? [] : ['worksFor' => ['@id' => self::businessId()]]);
+    }
+
     /** Featured image, or a matching photo from the site for posts without one. */
     public static function blogImage(Blog $blog): string
     {
@@ -280,15 +289,21 @@ class Schema
                 : self::asset('storage/' . ltrim($blog->featured_image, '/'));
         }
 
+        return self::asset(self::blogPhoto($blog));
+    }
+
+    /** Photo in public/ that matches the post's appliance, for posts without a featured image. */
+    public static function blogPhoto(Blog $blog): string
+    {
         $category = strtolower((string) $blog->category);
 
-        return self::asset(match (true) {
+        return match (true) {
             str_contains($category, 'fridge'), str_contains($category, 'refrigerator') => 'img/technician-refrigerator.jpg',
             str_contains($category, 'microwave') => 'img/technician-microwave.jpg',
             str_contains($category, 'washing') => 'img/technician-washing-machine.jpg',
             (bool) preg_match('/\b(ac|air\s*condition\w*)\b/', $category) => 'img/technician-ac.jpg',
             default => 'img/carousel-1.jpg',
-        });
+        };
     }
 
     /** WhatsApp/Facebook share image: the post's own image, else a 1200x630 photo for its appliance. */

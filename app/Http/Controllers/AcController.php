@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Blog;
 use App\Services\ApplianceCatalogService;
 use Illuminate\Http\Request;
 
@@ -43,11 +44,15 @@ class AcController extends Controller
             ],
             [
                 'q' => 'How can I book AC service in Kochi?',
-                'a' => 'Booking your AC service with EssenTechs is simple. You can call our team directly at +91 97467 00889, message our WhatsApp support desk at +91 97467 00889, or fill out the service request form on this page. We provide prompt doorstep service across Kochi, Kakkanad, and Ernakulam.'
+                'a' => 'Booking your AC service with EssenTechs is simple. You can call our team directly at +91 97467 00889, message our WhatsApp support desk at +91 97467 00889, or fill in the booking form on this page. We provide prompt doorstep service across Kochi, Kakkanad, and Ernakulam.'
             ],
         ];
 
-        return view('services.ac.index', compact('brands', 'services', 'problems', 'faqs'));
+        $guides = Blog::where('status', 'published')
+            ->whereIn('slug', array_filter(array_column($problems, 'guide')))
+            ->pluck('title', 'slug');
+
+        return view('services.ac.index', compact('brands', 'services', 'problems', 'faqs', 'guides'));
     }
 
     /**

@@ -24,10 +24,10 @@ return [
         'phone_link' => '+919746700889',       // tel: links
         'whatsapp' => '919746700889',
         'email' => 'info@essentechs.com',
-        'street' => 'Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52',
+        'street' => 'Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52',
         'locality' => 'Kochi',
         'region' => 'Kerala',
-        'postal_code' => '682021',
+        'postal_code' => '682030',
         'country' => 'India',
         'country_code' => 'IN',
 
@@ -58,10 +58,11 @@ return [
             'Vyttila', 'Tripunithura', 'Aluva', 'Fort Kochi', 'Angamaly', 'Perumbavoor', 'Kochi', 'Ernakulam',
         ],
 
-        // TODO(owner): confirm. The site said Mon-Sun 08:00-21:00, but the Google Business
-        // Profile shows Mon-Sat 07:00-18:00 and Sun 08:00-18:00. Google wants both to match.
+        // Same hours as the Google Business Profile (confirmed by the owner, Dec 2026).
+        // Shown in the footer and on /contact, and used in the JSON-LD. Change both places together.
         'opening_hours' => [
-            ['days' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], 'opens' => '08:00', 'closes' => '21:00'],
+            ['label' => 'Mon-Sat', 'days' => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], 'opens' => '07:00', 'closes' => '18:00'],
+            ['label' => 'Sunday', 'days' => ['Sunday'], 'opens' => '08:00', 'closes' => '18:00'],
         ],
     ],
 
@@ -113,6 +114,15 @@ return [
             '/water-purifier' => ['resources/views/services/water-purifier/index.blade.php', 'app/Http/Controllers/WaterPurifierController.php'],
             '/service/installation-uninstallation' => ['resources/views/services/installation-uninstallation.blade.php'],
             '/service/amc' => ['resources/views/services/amc.blade.php'],
+            '/geyser-repair-kochi' => ['resources/views/services/geyser.blade.php'],
+
+            // Area pages (content in config/areas.php)
+            '/appliance-repair-kakkanad' => ['config/areas.php', 'resources/views/area.blade.php'],
+            '/appliance-repair-edappally' => ['config/areas.php', 'resources/views/area.blade.php'],
+            '/appliance-repair-aluva' => ['config/areas.php', 'resources/views/area.blade.php'],
+            '/appliance-repair-kalamassery' => ['config/areas.php', 'resources/views/area.blade.php'],
+            '/appliance-repair-vyttila' => ['config/areas.php', 'resources/views/area.blade.php'],
+            '/appliance-repair-tripunithura' => ['config/areas.php', 'resources/views/area.blade.php'],
         ],
 
         // Brand sub-pages (/ac/{brand}, /refrigerator/{brand}, ...) are listed
@@ -144,6 +154,25 @@ return [
     | Exact paths (no trailing slash). They get "noindex, follow" and are left
     | out of the sitemap. Use it for thin brand pages once they are approved.
     */
-    'noindex_paths' => [],
+    'noindex_paths' => [
+        // Templated brand pages for brands with little or no search demand (SEO check-up, Dec 2026)
+        '/ac/akai', '/ac/sansui', '/ac/croma',
+    ],
+
+    /*
+    |--------------------------------------------------------------------------
+    | Starting prices shown on the service pages
+    |--------------------------------------------------------------------------
+    | Add real "from" prices in rupees, e.g. 'ac' => ['AC general service' => 599].
+    | A page shows its price table only when it has at least one price here.
+    */
+    'prices' => [
+        'ac' => [],
+        'refrigerator' => [],
+        'washing-machine' => [],
+        'microwave' => [],
+        'water-purifier' => [],
+        'geyser' => [],
+    ],
 
 ];

@@ -54,7 +54,7 @@
             <!-- Hero Section -->
             <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 700px;">
                 <h2 class="display-5 mb-4">Comprehensive Appliance Repair Services in Kochi, Kerala</h2>
-                <p>EssenTechs provides expert repair services for all your home appliances in Kochi. Our certified technicians offer fast, reliable, and affordable solutions with 24/7 emergency support. From air conditioners to microwave ovens, we ensure your appliances run efficiently year-round.</p>
+                <p>EssenTechs provides expert repair services for all your home appliances in Kochi. Our trained technicians offer fast, reliable, and affordable solutions seven days a week. From air conditioners to microwave ovens, we ensure your appliances run efficiently year-round.</p>
                 <a href="{{ url('/contact') }}" class="btn btn-primary btn-lg mt-3" aria-label="Get a Free Quote from EssenTechs">Get a Free Quote</a>
             </div>
 
@@ -95,6 +95,8 @@
                 </div>
             </div>
 
+            <p class="text-center mb-5">We also handle <a href="{{ url('/water-purifier') }}">RO and water purifier service</a>, <a href="{{ url('/geyser-repair-kochi') }}">geyser repair</a>, <a href="{{ url('/service/installation-uninstallation') }}">installation and uninstallation</a> and <a href="{{ url('/service/amc') }}">annual maintenance contracts</a>.</p>
+
             <!-- Benefits Section -->
             <div class="row g-5 mb-5">
                 <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.1s">
@@ -103,21 +105,21 @@
                         <div class="col-md-4 col-sm-6">
                             <div class="service-item bg-light text-center h-100 p-4 rounded">
                                 <i class="fas fa-tools fa-3x text-primary mb-3"></i>
-                                <h5>Certified Technicians</h5>
-                                <p>Our team is trained and certified to repair all major appliance brands with precision and expertise.</p>
+                                <h3 class="h5">Trained Technicians</h3>
+                                <p>Our team is trained to repair all major appliance brands with precision and expertise.</p>
                             </div>
                         </div>
                         <div class="col-md-4 col-sm-6">
                             <div class="service-item bg-light text-center h-100 p-4 rounded">
                                 <i class="fas fa-clock fa-3x text-primary mb-3"></i>
-                                <h5>Rapid Response</h5>
-                                <p>With 24/7 emergency support, we respond quickly to restore your appliances to full functionality.</p>
+                                <h3 class="h5">Rapid Response</h3>
+                                <p>Open seven days a week, we respond quickly to restore your appliances to full functionality.</p>
                             </div>
                         </div>
                         <div class="col-md-4 col-sm-6">
                             <div class="service-item bg-light text-center h-100 p-4 rounded">
                                 <i class="fas fa-wallet fa-3x text-primary mb-3"></i>
-                                <h5>Transparent Pricing</h5>
+                                <h3 class="h5">Transparent Pricing</h3>
                                 <p>No hidden fees—our competitive pricing ensures top-quality service at affordable rates.</p>
                             </div>
                         </div>
@@ -188,7 +190,7 @@
             <div class="row g-5">
                 <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.1s">
                     <h2 class="text-center mb-4">Why Choose EssenTechs?</h2>
-                    <p class="text-center">At EssenTechs, we’re dedicated to providing top-notch appliance repair services in Kochi. With state-of-the-art tools, genuine parts, and a customer-first approach, we ensure your appliances perform at their best. Our 24/7 availability and transparent pricing make us the trusted choice for all your repair needs.</p>
+                    <p class="text-center">At EssenTechs, we’re dedicated to providing top-notch appliance repair services in Kochi. With state-of-the-art tools, genuine parts, and a customer-first approach, we ensure your appliances perform at their best. Our seven-day service and transparent pricing make us the trusted choice for all your repair needs.</p>
                     <div class="text-center">
                         <a href="{{ url('/contact') }}" class="btn btn-primary btn-lg mt-3">Contact Us Today</a>
                     </div>
