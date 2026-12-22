@@ -47,7 +47,7 @@
                 <div class="d-flex align-items-center gap-3 mb-3 flex-wrap">
                     @if($brandLogo)
                     <div class="bg-white p-2 rounded border shadow-sm d-inline-flex align-items-center justify-content-center" style="height: 52px; min-width: 120px;">
-                        <img src="{{ $brandLogo }}" alt="{{ $brandData['name'] }} Logo" style="max-height: 38px; max-width: 140px; object-fit: contain;">
+                        <img src="{{ $brandLogo }}" alt="{{ $brandData['name'] }} Logo" width="140" height="38" style="max-height: 38px; max-width: 140px; object-fit: contain; object-position: left center;">
                     </div>
                     @endif
                     <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase">
@@ -234,7 +234,7 @@
             @endforeach
         </div>
         <div class="p-3 bg-white rounded-3 border text-center small text-muted mx-auto" style="max-width: 800px;">
-            Looking for other home appliance services? We also provide certified <a href="{{ url('/microwave-oven-repair-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Microwave Oven Repair</a>, <a href="{{ url('/washing-machine-repair-service-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Washing Machine Repair</a>, and <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Refrigerator Repair</a> across Kochi.
+            Looking for other home appliance services? We also provide <a href="{{ url('/microwave-oven-repair-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Microwave Oven Repair</a>, <a href="{{ url('/washing-machine-repair-service-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Washing Machine Repair</a>, and <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Refrigerator Repair</a> across Kochi.
         </div>
     </div>
 </section>
@@ -245,7 +245,7 @@
     <div class="container text-center py-2">
         <h2 class="h3 fw-bold text-white mb-3">Ready to Restore Your {{ $brandData['name'] }} AC?</h2>
         <p class="lead mb-4 mx-auto" style="max-width: 650px;">
-            Get prompt, certified doorstep cooling support in Kochi and Ernakulam with EssenTechs.
+            Get prompt, doorstep cooling support in Kochi and Ernakulam with EssenTechs.
         </p>
         <div class="d-flex justify-content-center gap-3 flex-wrap">
             <a href="tel:+919746700889" class="btn btn-light btn-lg px-4 py-3 fw-bold text-primary" aria-label="Call +91 97467 00889">

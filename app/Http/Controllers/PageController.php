@@ -31,6 +31,16 @@ class PageController extends Controller
         return view('services');
     }
 
+    public function area(string $area)
+    {
+        return view('area', ['slug' => $area, 'area' => config('areas.' . $area)]);
+    }
+
+    public function geyser()
+    {
+        return view('services.geyser');
+    }
+
     public function gallery()
     {
         return view('gallery');
@@ -66,8 +76,9 @@ class PageController extends Controller
         // Find blog by slug
         $blog = Blog::where('slug', $slug)->where('status', 'published')->firstOrFail();
 
-        // Increment views safely
-        $blog->increment('views_count');
+        // Count the view without touching updated_at: that date is the "Updated" date
+        // on the page, dateModified in the JSON-LD and lastmod in the sitemap.
+        Blog::withoutTimestamps(fn () => $blog->increment('views_count'));
 
         // Related blogs: fetch 4 latest blogs excluding current one
         $related_blogs = Blog::where('id', '!=', $blog->id)

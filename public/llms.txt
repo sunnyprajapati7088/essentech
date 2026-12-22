@@ -1,10 +1,11 @@
 # EssenTechs - Home Appliance Repair in Kochi
 
-> EssenTechs is a doorstep home appliance repair and service company based in Kakkanad, Kochi, Kerala (PIN 682021). Technicians visit homes and offices within about 30 km of Kakkanad to repair ACs, washing machines, refrigerators, microwave ovens and RO water purifiers.
+> EssenTechs is a doorstep home appliance repair and service company based in Kakkanad, Kochi, Kerala (PIN 682030). Technicians visit homes and offices within about 30 km of Kakkanad to repair ACs, washing machines, refrigerators, microwave ovens and RO water purifiers.
 > Rated 4.8/5 with over 427 customer reviews on Google.
 
 ## Contact and booking
-- Address: Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52, Kochi, Kerala 682021, India
+- Address: Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Kerala 682030, India
+- Opening hours: Monday to Saturday 7:00 AM - 6:00 PM, Sunday 8:00 AM - 6:00 PM
 - Phone and WhatsApp: +91 97467 00889
 - Email: info@essentechs.com
 - Book: call or WhatsApp with the appliance, brand, problem (or error code) and your area, or use https://essentechs.com/contact
@@ -15,12 +16,21 @@
 - [Refrigerator repair in Kochi](https://essentechs.com/refrigerator-repair-service-kochi): single door, double door and side-by-side; not cooling, frost, water leaks, compressor and gas faults.
 - [Microwave oven repair in Kochi](https://essentechs.com/microwave-oven-repair-kochi): solo, grill and convection; no heating, sparking, turntable and touch panel faults.
 - [RO and water purifier service](https://essentechs.com/water-purifier): filter and membrane changes, booster pump, UV lamp, TDS checks.
+- [Geyser repair in Kochi](https://essentechs.com/geyser-repair-kochi): storage and instant geysers; not heating, leaking, tripping the MCB, scale.
 - [Appliance installation and uninstallation](https://essentechs.com/service/installation-uninstallation)
 - [Annual Maintenance Contracts (AMC)](https://essentechs.com/service/amc)
 - [Brands we repair](https://essentechs.com/brands): Samsung, LG, Whirlpool, IFB, Bosch, Haier, Godrej, Panasonic, Voltas, Daikin, Hitachi, Blue Star, Carrier, Lloyd and more, with a page per brand.
 
 ## Service area (within about 30 km of Kakkanad)
 Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, Elamakkara, Vyttila, Kadavanthra, MG Road, Panampilly Nagar, Thevara, Maradu, Tripunithura, Thiruvankulam, Chottanikkara, Aluva, Eloor, Varapuzha, Fort Kochi, Mattancherry, Vypin, Nedumbassery, Angamaly, Kalady, Perumbavoor, Kolenchery, North Paravur and nearby areas of Ernakulam district.
+
+## Area pages
+- [Appliance repair in Kakkanad](https://essentechs.com/appliance-repair-kakkanad)
+- [Appliance repair in Edappally](https://essentechs.com/appliance-repair-edappally)
+- [Appliance repair in Aluva](https://essentechs.com/appliance-repair-aluva)
+- [Appliance repair in Kalamassery](https://essentechs.com/appliance-repair-kalamassery)
+- [Appliance repair in Vyttila](https://essentechs.com/appliance-repair-vyttila)
+- [Appliance repair in Tripunithura](https://essentechs.com/appliance-repair-tripunithura)
 
 ## Repair guides
 - [All repair guides](https://essentechs.com/blog)

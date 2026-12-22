@@ -15,7 +15,7 @@ class RefrigeratorCatalog
                 'description' => 'Fast, comprehensive on-site repair for single door, double door, triple door, French door, and side-by-side refrigerators across Kochi and Ernakulam.',
                 'icon' => 'fas fa-tools',
                 'cta_text' => 'Book Refrigerator Repair',
-                'badge' => 'Certified Tech'
+                'badge' => 'Doorstep Visit'
             ],
             [
                 'title' => 'Refrigerator Service',
@@ -26,7 +26,7 @@ class RefrigeratorCatalog
             ],
             [
                 'title' => 'Fridge Repair',
-                'description' => 'Doorstep troubleshooting for cooling drop-offs, cycling issues, strange humming sounds, and electrical short-circuits with certified OEM-grade spares.',
+                'description' => 'Doorstep troubleshooting for cooling drop-offs, cycling issues, strange humming sounds, and electrical short-circuits with compatible spares.',
                 'icon' => 'fas fa-wrench',
                 'cta_text' => 'Get Fridge Repair',
                 'badge' => 'Doorstep'
@@ -171,7 +171,7 @@ class RefrigeratorCatalog
                 'keyword' => 'refrigerator door not closing',
                 'symptom' => 'Door pops back open, sags downward, or leaves a visible gap along the magnetic rubber seal.',
                 'cause' => 'Worn or hardened rubber gasket, broken door hinge spacer, loose hinge screws, or unlevel appliance feet.',
-                'solution' => 'Leveling the refrigerator cabinet, realigning hinges, and replacing tired magnetic gaskets with OEM parts.'
+                'solution' => 'Leveling the refrigerator cabinet, realigning hinges, and replacing tired magnetic gaskets with compatible parts.'
             ],
             [
                 'title' => 'Refrigerator Temperature Problem',
@@ -214,7 +214,7 @@ class RefrigeratorCatalog
                 'intro_heading' => 'Expert Samsung Refrigerator Servicing Across Kochi',
                 'intro_paragraphs' => [
                     'Samsung refrigerators are renowned for their Digital Inverter Compressors, Twin Cooling Plus™ independent evaporators, and SpaceMax™ insulated thin walls. When cooling fails or error codes appear, component-level diagnosis is essential to preserve your food and appliance investment.',
-                    'EssenTechs provides certified on-site diagnostics and genuine-grade component repairs for Samsung refrigerators across Kochi, Kakkanad, Palarivattom, and Ernakulam. Our experienced refrigeration technicians resolve inverter board faults, R600a micro-leaks, and defrost sensor failures promptly.'
+                    'EssenTechs provides on-site diagnostics and genuine-grade component repairs for Samsung refrigerators across Kochi, Kakkanad, Palarivattom, and Ernakulam. Our experienced refrigeration technicians resolve inverter board faults, R600a micro-leaks, and defrost sensor failures promptly.'
                 ],
                 'technologies' => [
                     'Digital Inverter 8-Speed Compressor Technology',
@@ -286,10 +286,10 @@ class RefrigeratorCatalog
                 'meta_description' => 'Reliable LG refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Smart Inverter & Linear compressors, DoorCooling+.',
                 'h1' => 'LG Refrigerator Repair & Service in Kochi',
                 'badge' => 'LG Smart Inverter Specialist',
-                'hero_subtitle' => 'Fast, certified doorstep service for LG single door, double door frost-free, InstaView, and side-by-side refrigerators in Kochi and Ernakulam.',
+                'hero_subtitle' => 'Fast, doorstep service for LG single door, double door frost-free, InstaView, and side-by-side refrigerators in Kochi and Ernakulam.',
                 'intro_heading' => 'Comprehensive Repair for LG Smart Inverter Refrigerators',
                 'intro_paragraphs' => [
-                    'LG refrigerators feature cutting-edge Smart Inverter and Linear Compressors, DoorCooling+™ multi-directional airflow vents, and Hygiene Fresh+™ deodorizing filters. When cooling drops or unusual noises develop, our certified technicians provide accurate diagnostics and swift doorstep repairs.',
+                    'LG refrigerators feature cutting-edge Smart Inverter and Linear Compressors, DoorCooling+™ multi-directional airflow vents, and Hygiene Fresh+™ deodorizing filters. When cooling drops or unusual noises develop, our trained technicians provide accurate diagnostics and swift doorstep repairs.',
                     'EssenTechs brings years of experience servicing LG refrigerators across Kochi and Ernakulam. We carry diagnostic equipment to read LG error codes, inspect inverter frequency outputs, and restore optimal temperatures with original-specification components.'
                 ],
                 'technologies' => [
@@ -352,7 +352,7 @@ class RefrigeratorCatalog
                 'meta_description' => 'Doorstep Whirlpool refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in IntelliFresh, 6th Sense, and Protton triple-door models.',
                 'h1' => 'Whirlpool Refrigerator Repair & Service in Kochi',
                 'badge' => 'Whirlpool 6th Sense Specialist',
-                'hero_subtitle' => 'Fast, certified repair for Whirlpool direct cool, IntelliFresh frost-free, and Protton triple door refrigerators in Kochi.',
+                'hero_subtitle' => 'Fast, repair for Whirlpool direct cool, IntelliFresh frost-free, and Protton triple door refrigerators in Kochi.',
                 'intro_heading' => 'Reliable Service for Whirlpool Refrigerators in Kochi',
                 'intro_paragraphs' => [
                     'Whirlpool refrigerators are celebrated for their 6th Sense IntelliSensor technology, Microblock anti-microbial crispers, and innovative Protton three-door layouts. When sensor drift or cooling loss affects performance, expert diagnosis is required.',
@@ -403,14 +403,14 @@ class RefrigeratorCatalog
                 'name' => 'Godrej',
                 'slug' => 'godrej',
                 'meta_title' => 'Godrej Refrigerator Repair in Kochi | EssenTechs',
-                'meta_description' => 'Certified Godrej refrigerator repair and fridge service in Kochi, Kakkanad, and Ernakulam by EssenTechs. Fast fix for Edge Pro, Eon, and inverter models.',
+                'meta_description' => 'Doorstep Godrej refrigerator repair and fridge service in Kochi, Kakkanad, and Ernakulam by EssenTechs. Fast fix for Edge Pro, Eon, and inverter models.',
                 'h1' => 'Godrej Refrigerator Repair & Service in Kochi',
                 'badge' => 'Godrej Appliance Specialist',
                 'hero_subtitle' => 'Reliable doorstep repair for Godrej single door, Edge Pro, and Eon frost-free inverter refrigerators across Kochi.',
                 'intro_heading' => 'Dependable Godrej Refrigerator Service Across Kochi',
                 'intro_paragraphs' => [
                     'Godrej is an iconic Indian home appliance brand featuring energy-efficient Edge Pro direct cool units, Eon frost-free double door models, and green inverter compressors using eco-friendly hydrocarbon refrigerants.',
-                    'EssenTechs provides prompt doorstep service for Godrej refrigerators across Kochi and Ernakulam. We carry certified spares for Godrej thermostats, defrost timers, PTC relays, and door gaskets.'
+                    'EssenTechs provides prompt doorstep service for Godrej refrigerators across Kochi and Ernakulam. We carry compatible spares for Godrej thermostats, defrost timers, PTC relays, and door gaskets.'
                 ],
                 'technologies' => [
                     'Advanced Inverter Technology with Variable Speed',
@@ -493,7 +493,7 @@ class RefrigeratorCatalog
                 'name' => 'Panasonic',
                 'slug' => 'panasonic',
                 'meta_title' => 'Panasonic Refrigerator Repair in Kochi | EssenTechs',
-                'meta_description' => 'Certified Panasonic refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Econavi sensors, Prime Fresh, and Inverter models.',
+                'meta_description' => 'Doorstep Panasonic refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in Econavi sensors, Prime Fresh, and Inverter models.',
                 'h1' => 'Panasonic Refrigerator Repair & Service in Kochi',
                 'badge' => 'Panasonic Econavi Specialist',
                 'hero_subtitle' => 'Professional doorstep repair and servicing for Panasonic Econavi and Prime Fresh refrigerators across Kochi.',
@@ -537,7 +537,7 @@ class RefrigeratorCatalog
                 'name' => 'IFB',
                 'slug' => 'ifb',
                 'meta_title' => 'IFB Refrigerator Repair in Kochi | EssenTechs',
-                'meta_description' => 'Fast, certified IFB refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Component-level repair for IFB frost-free and inverter models.',
+                'meta_description' => 'Fast, IFB refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Component-level repair for IFB frost-free and inverter models.',
                 'h1' => 'IFB Refrigerator Repair & Service in Kochi',
                 'badge' => 'IFB Appliance Specialist',
                 'hero_subtitle' => 'Doorstep repair and maintenance for IFB frost-free double door and inverter refrigerators across Kochi.',
@@ -628,7 +628,7 @@ class RefrigeratorCatalog
                 'meta_description' => 'Dependable Electrolux refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in NutriFresh Inverter and TasteSeal models.',
                 'h1' => 'Electrolux Refrigerator Repair & Service in Kochi',
                 'badge' => 'Electrolux Inverter Specialist',
-                'hero_subtitle' => 'Certified repair for Electrolux NutriFresh inverter and French door refrigerators across Kochi.',
+                'hero_subtitle' => 'Doorstep repair for Electrolux NutriFresh inverter and French door refrigerators across Kochi.',
                 'intro_heading' => 'Expert Electrolux Refrigerator Service in Kochi',
                 'intro_paragraphs' => [
                     'Electrolux refrigerators feature NutriFresh Inverter compressors, TasteSeal -2°C premium food preservation drawers, and 360 Cooling systems.',
@@ -689,7 +689,7 @@ class RefrigeratorCatalog
                         'title' => 'One Compartment Cooling While the Other is Warm',
                         'symptom' => 'Freezer works but fridge is warm, or vice-versa.',
                         'cause' => 'Dual fan motor failure on one of the dedicated circulation loops.',
-                        'solution' => 'Independent fan motor testing and OEM fan motor replacement.'
+                        'solution' => 'Independent fan motor testing and compatible fan motor replacement.'
                     ]
                 ],
                 'services_offered' => [
@@ -716,7 +716,7 @@ class RefrigeratorCatalog
                 'meta_description' => 'Fast Voltas Beko refrigerator repair in Kochi, Kakkanad, and Ernakulam by EssenTechs. Specialists in HarvestFresh, ProSmart Inverter, and NeoFrost models.',
                 'h1' => 'Voltas Beko Refrigerator Repair & Service in Kochi',
                 'badge' => 'Voltas Beko Specialist',
-                'hero_subtitle' => 'Certified repair for Voltas Beko HarvestFresh and ProSmart inverter refrigerators across Kochi.',
+                'hero_subtitle' => 'Doorstep repair for Voltas Beko HarvestFresh and ProSmart inverter refrigerators across Kochi.',
                 'intro_heading' => 'Reliable Voltas Beko Refrigerator Service in Kochi',
                 'intro_paragraphs' => [
                     'Voltas Beko brings together Indian climate adaptability and European technology, featuring NeoFrost Dual Cooling and HarvestFresh 3-color light preservation.',

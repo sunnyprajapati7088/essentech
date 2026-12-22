@@ -67,7 +67,7 @@
             <div class="text-center mx-auto wow fadeInUp mb-5" data-wow-delay="0.1s" style="max-width: 700px;">
                 <span class="text-primary text-uppercase fw-bold">Knowledge Base</span>
                 <h2 class="display-6 mb-3">Troubleshooting Solutions for Kerala Households</h2>
-                <p class="text-muted">In-depth guides on identifying common appliance issues, understanding error codes, maintaining energy efficiency, and knowing when to call certified technicians in Kochi.</p>
+                <p class="text-muted">In-depth guides on identifying common appliance issues, understanding error codes, maintaining energy efficiency, and knowing when to call trained technicians in Kochi.</p>
             </div>
 
             <div class="row g-4">
@@ -76,7 +76,7 @@
                         <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden d-flex flex-column">
                             <div class="position-relative overflow-hidden" style="height: 220px;">
                                 <img class="w-100 h-100" style="object-fit: cover;"
-                                    src="{{ $blog->featured_image ? (str_starts_with($blog->featured_image, 'http') ? $blog->featured_image : (file_exists(public_path('storage/' . $blog->featured_image)) ? asset('storage/' . $blog->featured_image) : asset('img/' . $blog->featured_image))) : asset('img/carousel-1.jpg') }}"
+                                    src="{{ $blog->featured_image ? (str_starts_with($blog->featured_image, 'http') ? $blog->featured_image : (file_exists(public_path('storage/' . $blog->featured_image)) ? asset('storage/' . $blog->featured_image) : asset('img/' . $blog->featured_image))) : asset(\App\Support\Schema::blogPhoto($blog)) }}"
                                     alt="{{ $blog->image_alt ?? $blog->title }}" width="400" height="220" loading="lazy">
                                 @if(!empty($blog->category))
                                 <span class="badge bg-primary position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill shadow-sm">

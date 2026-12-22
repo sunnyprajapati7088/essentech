@@ -11,6 +11,7 @@
         ['title' => 'Washing Machine Service & Repair', 'url' => url('/washing-machine-repair-service-kochi'), 'icon' => 'fas fa-sync-alt', 'active' => request()->is('washing-machine*') || request()->routeIs('washingMachine')],
         ['title' => 'Microwave Oven Service & Repair', 'url' => url('/microwave-oven-repair-kochi'), 'icon' => 'fas fa-microchip', 'active' => request()->is('microwave-oven*') || request()->routeIs('microWaveOpen')],
         ['title' => 'RO & Water Purifier Service', 'url' => url('/water-purifier'), 'icon' => 'fas fa-filter', 'active' => request()->is('water-purifier*')],
+        ['title' => 'Geyser Repair', 'url' => url('/geyser-repair-kochi'), 'icon' => 'fas fa-hot-tub', 'active' => request()->is('geyser-repair-kochi')],
     ];
 
     $isServiceActive = collect($serviceItems)->pluck('active')->contains(true) || request()->routeIs('services');
@@ -63,6 +64,10 @@
                         class="dropdown-item py-2 {{ request()->is('water-purifier*') ? 'active' : '' }}">
                         <i class="fas fa-filter text-primary me-2" aria-hidden="true"></i> RO & Water Purifier Service
                     </a>
+                    <a href="{{ url('/geyser-repair-kochi') }}"
+                        class="dropdown-item py-2 {{ request()->is('geyser-repair-kochi') ? 'active' : '' }}">
+                        <i class="fas fa-hot-tub text-primary me-2" aria-hidden="true"></i> Geyser Repair
+                    </a>
                     <div class="dropdown-divider"></div>
                     <a href="{{ url('/services') }}" class="dropdown-item py-2 small fw-semibold text-muted">
                         <i class="fas fa-th-list me-2" aria-hidden="true"></i> View All Services
@@ -79,16 +84,16 @@
                 </a>
                 <div class="dropdown-menu bg-white m-0 shadow border-0 rounded-3 py-2" aria-labelledby="brandsDropdown">
                     <a href="{{ url('/brands#ac-brands') }}" class="dropdown-item py-2">
-                        <i class="fas fa-snowflake text-primary me-2" aria-hidden="true"></i> AC Brands (21)
+                        <i class="fas fa-snowflake text-primary me-2" aria-hidden="true"></i> AC Brands ({{ count(\App\Services\ApplianceCatalogService::getAcBrands()) }})
                     </a>
                     <a href="{{ url('/brands#refrigerator-brands') }}" class="dropdown-item py-2">
-                        <i class="fas fa-temperature-low text-primary me-2" aria-hidden="true"></i> Refrigerator Brands (15)
+                        <i class="fas fa-temperature-low text-primary me-2" aria-hidden="true"></i> Refrigerator Brands ({{ count(\App\Services\ApplianceCatalogService::getRefrigeratorBrands()) }})
                     </a>
                     <a href="{{ url('/brands#washing-brands') }}" class="dropdown-item py-2">
-                        <i class="fas fa-sync-alt text-primary me-2" aria-hidden="true"></i> Washing Machine Brands (16)
+                        <i class="fas fa-sync-alt text-primary me-2" aria-hidden="true"></i> Washing Machine Brands ({{ count(\App\Services\ApplianceCatalogService::getWashingMachineBrands()) }})
                     </a>
                     <a href="{{ url('/brands#microwave-brands') }}" class="dropdown-item py-2">
-                        <i class="fas fa-microchip text-primary me-2" aria-hidden="true"></i> Microwave Brands (15)
+                        <i class="fas fa-microchip text-primary me-2" aria-hidden="true"></i> Microwave Brands ({{ count(\App\Services\ApplianceCatalogService::getMicrowaveBrands()) }})
                     </a>
                     <div class="dropdown-divider"></div>
                     <a href="{{ url('/brands') }}" class="dropdown-item py-2 small fw-semibold text-muted">

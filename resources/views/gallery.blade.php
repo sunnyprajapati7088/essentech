@@ -5,6 +5,13 @@
 @section('meta_keywords', 'appliance repair photos, AC maintenance gallery, washing machine service pictures, Kochi technician work')
 @section('canonical', url('/gallery'))
 
+@section('schema')
+{!! \App\Support\Schema::script([
+    \App\Support\Schema::businessRef(),
+    \App\Support\Schema::breadcrumb(['Home' => '/', 'Gallery' => '/gallery']),
+]) !!}
+@endsection
+
 @section('content')
 <!-- Page Header Start -->
 <div class="bg-light py-5 border-bottom">
@@ -63,7 +70,7 @@
             <img src="{{ asset('img/Gall-14.jpeg') }}" class="img-fluid rounded-3 shadow-sm w-100" alt="Inverter board testing on customer site" width="400" height="300" loading="lazy">
         </div>
         <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-            <img src="{{ asset('img/Gall-15.jpeg') }}" class="img-fluid rounded-3 shadow-sm w-100" alt="Certified technician team preparing tools" width="400" height="300" loading="lazy">
+            <img src="{{ asset('img/Gall-15.jpeg') }}" class="img-fluid rounded-3 shadow-sm w-100" alt="Trained technician team preparing tools" width="400" height="300" loading="lazy">
         </div>
         <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
             <img src="{{ asset('img/Gall-16.jpeg') }}" class="img-fluid rounded-3 shadow-sm w-100" alt="Nitrogen pressure testing setup" width="400" height="300" loading="lazy">

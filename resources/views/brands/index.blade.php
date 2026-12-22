@@ -36,10 +36,10 @@
       "email": "info@essentechs.com",
       "address": {
         "@@type": "PostalAddress",
-        "streetAddress": "Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52",
+        "streetAddress": "Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52",
         "addressLocality": "Kochi",
         "addressRegion": "Kerala",
-        "postalCode": "682021",
+        "postalCode": "682030",
         "addressCountry": "IN"
       }
     }
@@ -73,10 +73,10 @@
             At EssenTechs, we service all leading Indian and international appliance manufacturers with component-level diagnostics, pure refrigerants, and genuine-grade replacement parts.
         </p>
         <div class="d-flex justify-content-center gap-3 flex-wrap">
-            <a href="#ac-brands" class="btn btn-outline-primary rounded-pill px-4 py-2"><i class="fas fa-snowflake me-1"></i> AC Brands (21)</a>
-            <a href="#refrigerator-brands" class="btn btn-outline-primary rounded-pill px-4 py-2"><i class="fas fa-temperature-low me-1"></i> Fridge Brands (15)</a>
-            <a href="#washing-brands" class="btn btn-outline-primary rounded-pill px-4 py-2"><i class="fas fa-sync-alt me-1"></i> Washer Brands (16)</a>
-            <a href="#microwave-brands" class="btn btn-outline-primary rounded-pill px-4 py-2"><i class="fas fa-microchip me-1"></i> Microwave Brands (15)</a>
+            <a href="#ac-brands" class="btn btn-outline-primary rounded-pill px-4 py-2"><i class="fas fa-snowflake me-1"></i> AC Brands ({{ count($applianceBrands['ac']['brands']) }})</a>
+            <a href="#refrigerator-brands" class="btn btn-outline-primary rounded-pill px-4 py-2"><i class="fas fa-temperature-low me-1"></i> Fridge Brands ({{ count($applianceBrands['refrigerator']['brands']) }})</a>
+            <a href="#washing-brands" class="btn btn-outline-primary rounded-pill px-4 py-2"><i class="fas fa-sync-alt me-1"></i> Washer Brands ({{ count($applianceBrands['washing_machine']['brands']) }})</a>
+            <a href="#microwave-brands" class="btn btn-outline-primary rounded-pill px-4 py-2"><i class="fas fa-microchip me-1"></i> Microwave Brands ({{ count($applianceBrands['microwave']['brands']) }})</a>
         </div>
     </div>
 </section>
@@ -101,7 +101,7 @@
                 <a href="{{ url('/ac/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
-                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
+                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" width="140" height="45" style="max-height: 45px; max-width: 140px; object-fit: contain; object-position: left center;">
                         @else
                             <span class="h6 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                         @endif
@@ -137,7 +137,7 @@
                 <a href="{{ url('/refrigerator/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
-                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
+                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" width="140" height="45" style="max-height: 45px; max-width: 140px; object-fit: contain; object-position: left center;">
                         @else
                             <span class="h6 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                         @endif
@@ -173,7 +173,7 @@
                 <a href="{{ url('/washing-machine/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
-                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
+                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" width="140" height="45" style="max-height: 45px; max-width: 140px; object-fit: contain; object-position: left center;">
                         @else
                             <span class="h6 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                         @endif
@@ -209,7 +209,7 @@
                 <a href="{{ url('/microwave-oven/' . $b['slug']) }}" class="card text-decoration-none h-100 border rounded-3 p-3 shadow-sm hover-shadow transition bg-white d-flex flex-column">
                     <div class="d-flex align-items-center justify-content-center mb-3 p-2 bg-light rounded" style="height: 65px;">
                         @if($logo)
-                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 45px; max-width: 140px; object-fit: contain;">
+                            <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" width="140" height="45" style="max-height: 45px; max-width: 140px; object-fit: contain; object-position: left center;">
                         @else
                             <span class="h6 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                         @endif

@@ -124,8 +124,8 @@
                     <span class="text-primary">Years of Experience</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
-                    <h1 class="display-4 text-white" data-toggle="fix">24/7</h1>
-                    <span class="text-primary">Emergency Service</span>
+                    <h1 class="display-4 text-white" data-toggle="fix">7 Days</h1>
+                    <span class="text-primary">A Week Service</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
                     <h1 class="display-4 text-white" data-toggle="fix">98%</h1>
@@ -147,7 +147,7 @@
             <div class="row g-5">
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
                     <h2 class="display-6 mb-5">Why Choose EssenTechs?</h2>
-                        <p class="mb-5">Our skilled and certified technicians provide expert AC, refrigerator, washing
+                        <p class="mb-5">Our skilled and trained technicians provide expert AC, refrigerator, washing
                             machine, and microwave repairs for all major brands — ensuring reliable service, genuine parts,
                             and lasting performance.</p>
                         <div class="d-flex mb-5">
@@ -171,7 +171,7 @@
                                 <span>We believe in honest service — no hidden fees, just clear and competitive pricing that
                                     delivers true value for your money.
 
-                                    📞 Easy Booking & 24/7 Customer Support
+                                    📞 Easy Booking & Customer Support
                                     .</span>
                             </div>
                         </div>
@@ -181,10 +181,10 @@
                                 <img class="img-fluid" src="{{ asset('img/icon/icon-06-light.png') }}" alt="">
                             </div>
                             <div class="ms-4">
-                                <h3 class="h5 mb-3">Easy Booking & 24/7 Customer Support</h3>
+                                <h3 class="h5 mb-3">Easy Booking & Customer Support</h3>
                                 <span>At EssenTechs, we understand how frustrating appliance breakdowns can be. That's why
                                     we
-                                    offer easy service booking, quick response times, and 24/7 customer support to resolve
+                                    offer easy service booking, quick response times, and helpful customer support to resolve
                                     your
                                     issues without delay. Whether it’s day or night, our expert technicians are just a call
                                     away!</span>

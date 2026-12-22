@@ -15,7 +15,7 @@ class AcCatalog
                 'description' => 'Fast component-level diagnostics and repair for inverter PCB boards, dual rotary compressors, starting capacitors, and electrical contactors.',
                 'icon' => 'fas fa-wrench',
                 'cta_text' => 'Book AC Repair',
-                'badge' => 'Certified Tech'
+                'badge' => 'All AC Types'
             ],
             [
                 'title' => 'AC Service',
@@ -29,7 +29,7 @@ class AcCatalog
                 'description' => 'Professional split and window AC mounting, vibration-damped outdoor bracket installation, vacuum-tested copper line flaring, and electrical wiring.',
                 'icon' => 'fas fa-tools',
                 'cta_text' => 'Request Installation',
-                'badge' => 'OEM Standard'
+                'badge' => 'Vacuum Tested'
             ],
             [
                 'title' => 'AC Maintenance',
@@ -91,7 +91,8 @@ class AcCatalog
     }
 
     /**
-     * Get all 20 Common AC Problems & Solutions
+     * Common AC problems and solutions, one entry per problem.
+     * 'guide' is the slug of the matching blog post (linked only while it is published).
      */
     public static function getProblems(): array
     {
@@ -99,44 +100,33 @@ class AcCatalog
             [
                 'title' => 'AC Not Cooling',
                 'keyword' => 'ac not cooling',
-                'symptom' => 'The air conditioner blows ambient room temperature air even when set to 16°C or 18°C.',
-                'cause' => 'Choked condenser coils, defective compressor starting capacitor, low refrigerant gas, or failed outdoor inverter board.',
-                'solution' => 'High-pressure jet wash, capacitor replacement, nitrogen leak detection, and digital gas refilling.'
+                'symptom' => 'The AC runs but blows room-temperature air, or the compressor cuts off after a few minutes and the room stays warm.',
+                'cause' => 'Choked condenser coils, a weak compressor capacitor, low refrigerant gas from a leak, an overheating outdoor unit, or a failed inverter board.',
+                'solution' => 'Outdoor and indoor coil cleaning, capacitor and sensor testing, leak detection, and gas refilling only after the leak is fixed.',
+                'guide' => 'ac-not-cooling-common-causes-and-solutions',
             ],
             [
-                'title' => 'AC Not Working',
-                'keyword' => 'ac not working',
-                'symptom' => 'The entire system is unresponsive; no beeping sound when pressing the remote, no display LEDs lit.',
-                'cause' => 'Blown primary fuse on the indoor PCB, tripped MCB breaker, or defective power supply SMPS circuit.',
-                'solution' => 'Indoor PCB power supply testing, fuse replacement, and household breaker voltage verification.'
-            ],
-            [
-                'title' => 'AC Low Cooling',
+                'title' => 'AC Cooling Slowly',
                 'keyword' => 'ac low cooling',
-                'symptom' => 'Airflow feels slightly cool but takes hours to bring down room temperature on humid afternoons.',
-                'cause' => 'Thick dust layer clogging indoor nylon mesh filters, dirty cooling fins, or partial refrigerant loss.',
-                'solution' => 'Deep antibacterial foam jet clean, filter sanitization, and operating pressure check.'
+                'symptom' => 'Air feels slightly cool, but the room takes more than 45 to 60 minutes to become comfortable and electricity bills go up.',
+                'cause' => 'Dust on the indoor filters and cooling fins, a dirty outdoor condenser, a small gas leak, or an AC that is too small for the room.',
+                'solution' => 'Deep jet cleaning, filter cleaning, operating pressure check, and an inverter compressor performance test.',
+                'guide' => 'ac-not-cooling-common-causes-and-solutions',
             ],
             [
-                'title' => 'AC Cooling Problem',
-                'keyword' => 'ac cooling problem',
-                'symptom' => 'Compressor frequently cuts off after 5 minutes of running, leaving room warm and humid.',
-                'cause' => 'Overheating outdoor compressor due to direct sun exposure, choked heat sink, or faulty outdoor thermistor.',
-                'solution' => 'Heat-sink thermal paste reapplication, cleaning condenser fins, and sensor resistance calibration.'
-            ],
-            [
-                'title' => 'AC Water Leakage',
+                'title' => 'AC Leaking Water Indoors',
                 'keyword' => 'ac water leakage',
-                'symptom' => 'Water overflows from the front indoor casing or drips down behind the wall mounting bracket.',
-                'cause' => 'Condensate drain tray clogged with dust and fungal slime, or sagging drain pipe creating an airlock.',
-                'solution' => 'High-pressure condensate drain flush, drain tray antibacterial treatment, and slope re-alignment.'
+                'symptom' => 'Water drips from the front casing, runs down the wall behind the unit, or collects on the floor below it.',
+                'cause' => 'Drain pipe or tray blocked with dust and slime, a cracked tray, a loose drain hose, a unit that is not level, or ice melting from a frozen coil.',
+                'solution' => 'Drain line flush, tray cleaning or replacement, hose re-fitting, slope correction, and fixing the cause of any ice.',
+                'guide' => 'why-is-my-ac-leaking-water-inside-room',
             ],
             [
-                'title' => 'AC Leaking Water',
-                'keyword' => 'ac leaking water',
-                'symptom' => 'Puddles of water accumulate on bedroom floor tiles directly underneath the indoor high-wall unit.',
-                'cause' => 'Cracked plastic drain tray, detached drain hose fitting, or ice melting from a frozen coil.',
-                'solution' => 'Drain tray sealing/replacement, hose re-clamping, and resolving underlying coil frost.'
+                'title' => 'AC Not Turning On',
+                'keyword' => 'ac not turning on',
+                'symptom' => 'No beep or display when you press the remote, or the unit does not respond even to the button on the front panel.',
+                'cause' => 'Tripped MCB, blown fuse on the indoor PCB, failed power supply circuit, or a damaged cable.',
+                'solution' => 'Supply voltage and breaker check, fuse replacement, cable continuity test, and indoor PCB repair.',
             ],
             [
                 'title' => 'AC Making Noise',
@@ -146,13 +136,6 @@ class AcCatalog
                 'solution' => 'Blower wheel balancing, high-temperature bushing lubrication, and casing damper tightening.'
             ],
             [
-                'title' => 'AC Not Turning On',
-                'keyword' => 'ac not turning on',
-                'symptom' => 'System fails to respond to remote or manual emergency button on the front panel.',
-                'cause' => 'Defective remote receiver infrared eye, open transformer winding, or damaged communication cable.',
-                'solution' => 'IR receiver board replacement, indoor/outdoor cable continuity test, and main board diagnosis.'
-            ],
-            [
                 'title' => 'AC Compressor Problem',
                 'keyword' => 'ac compressor problem',
                 'symptom' => 'Outdoor fan spins but compressor does not start, or vibrates heavily with a loud humming noise.',
@@ -160,32 +143,25 @@ class AcCatalog
                 'solution' => 'Capacitor replacement, terminal lug recrimping, or inverter PCB driver module replacement.'
             ],
             [
-                'title' => 'AC Gas Leakage',
+                'title' => 'AC Gas Leakage and Low Gas',
                 'keyword' => 'ac gas leakage',
-                'symptom' => 'Ice forming on thin copper discharge pipe, oily residue around flare joints, and declining cooling.',
-                'cause' => 'Pinhole corrosion on copper U-bends from coastal humidity or loose flare brass nuts.',
-                'solution' => 'Electronic sniffer leak detection, brazing copper pinholes, nitrogen pressure test, and gas charging.'
+                'symptom' => 'Cooling drops over weeks, ice forms on the thin copper pipe, or there is oily residue around the pipe joints.',
+                'cause' => 'Pinhole corrosion on copper pipes from coastal humidity, loose flare nuts, or moisture left in the system by an earlier gas charge.',
+                'solution' => 'Electronic leak detection, brazing, nitrogen pressure test, full vacuuming, and gas charging to the maker\'s specification.',
             ],
             [
-                'title' => 'AC Gas Problem',
-                'keyword' => 'ac gas problem',
-                'symptom' => 'Suction pressure is drastically low or fluctuating wildly, causing poor cooling.',
-                'cause' => 'Refrigerant contamination with moisture, choked capillary filter drier, or improper previous gas charge.',
-                'solution' => 'Full recovery of contaminated gas, nitrogen purge, deep two-stage vacuuming, and pure factory gas refilling.'
-            ],
-            [
-                'title' => 'AC PCB Problem',
+                'title' => 'AC PCB Faults and Error Codes',
                 'keyword' => 'ac pcb problem',
-                'symptom' => 'Timer or power LED blinks error codes (e.g., E1, F3, CH05), compressor frequency erratic.',
-                'cause' => 'Voltage surges burning IPM transistors, swollen filter capacitors, or micro-controller communication breakdown.',
-                'solution' => 'On-site PCB diagnostics, component-level micro-soldering, and protective conformal recoating.'
+                'symptom' => 'Lights blink or the display shows a code (e.g., E1, F3, CH05), or the indoor louvers close straight after starting.',
+                'cause' => 'Voltage surges that damage the board, a failed room or coil temperature sensor, or a communication fault between the units.',
+                'solution' => 'On-site PCB diagnostics, sensor testing and replacement, and component-level board repair.',
             ],
             [
                 'title' => 'AC Remote Not Working',
                 'keyword' => 'ac remote not working',
                 'symptom' => 'Handheld remote display works, but AC does not beep or accept mode/temperature changes.',
                 'cause' => 'Defective infrared sensor diode on the indoor display receiver board, or corroded battery terminals.',
-                'solution' => 'Display board sensor replacement or universal OEM remote programming.'
+                'solution' => 'Display board sensor replacement or universal remote programming.'
             ],
             [
                 'title' => 'AC Fan Not Working',
@@ -193,13 +169,6 @@ class AcCatalog
                 'symptom' => 'Indoor unit turns on and compressor engages, but no cold air is blown out of the horizontal louver.',
                 'cause' => 'Seized blower motor bearing, blown fan capacitor on the indoor board, or jammed blower barrel.',
                 'solution' => 'Replacing blower motor capacitor, lubricating bearings, or installing new BLDC fan motor.'
-            ],
-            [
-                'title' => 'AC Indoor Unit Not Working',
-                'keyword' => 'ac indoor unit not working',
-                'symptom' => 'Indoor unit louvers flap shut immediately after turning on, with LED lights blinking in error sequence.',
-                'cause' => 'Indoor room thermistor or coil temperature sensor open-circuit or short-circuit.',
-                'solution' => 'Thermistor resistance curve calibration and dual sensor replacement.'
             ],
             [
                 'title' => 'AC Outdoor Unit Not Working',
@@ -216,26 +185,12 @@ class AcCatalog
                 'solution' => 'Deep antimicrobial foam wash, high-pressure jet cleaning of blower barrel, and coil sanitization.'
             ],
             [
-                'title' => 'AC Freezing Problem',
-                'keyword' => 'ac freezing problem',
-                'symptom' => 'Thick white frost or solid ice coats the indoor cooling coil and copper pipes.',
-                'cause' => 'Severely choked air filters restricting airflow, failed blower fan, or low refrigerant gas charge.',
-                'solution' => 'Thorough coil de-icing, cleaning filters, and verifying gas charge.'
-            ],
-            [
-                'title' => 'AC Ice Formation',
+                'title' => 'AC Freezing or Ice Formation',
                 'keyword' => 'ac ice formation',
-                'symptom' => 'Pieces of ice shoot out of the blower louver or ice forms along the outdoor service valves.',
-                'cause' => 'Restricted refrigerant expansion caused by low suction pressure or choked indoor return air.',
-                'solution' => 'Restoring balanced airflow and charging pure refrigerant to exact factory PSI specifications.'
+                'symptom' => 'Frost or ice covers the indoor coil and copper pipes, or bits of ice come out of the louvers.',
+                'cause' => 'Choked air filters, a failed blower fan, or low refrigerant gas.',
+                'solution' => 'De-icing the coil, cleaning the filters and coil, blower check, and leak and gas pressure check.',
             ],
-            [
-                'title' => 'AC Taking Too Long to Cool',
-                'keyword' => 'ac taking too long to cool',
-                'symptom' => 'AC takes more than 45–60 minutes to make the room comfortable, running electricity bills high.',
-                'cause' => 'Dust blanket on outdoor condenser reducing heat dissipation, sluggish inverter frequency, or minor gas leak.',
-                'solution' => 'High-pressure condenser wash, inverter compressor performance test, and subcooling check.'
-            ]
         ];
     }
 }

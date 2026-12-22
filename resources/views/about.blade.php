@@ -151,7 +151,7 @@
             <div class="row g-5">
                 <div class="col-lg-6">
                     <h2 id="about-area-heading" class="display-6 fw-bold mb-3">Where we work</h2>
-                    <p>Our office is at Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52, Kochi, Kerala 682021. From here we cover homes and offices within about 30 km, including:</p>
+                    <p>Our office is at Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Kerala 682030. From here we cover homes and offices within about 30 km, including:</p>
                     <p class="mb-0">Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, Vyttila, Kadavanthra, Tripunithura, Maradu, Aluva, Fort Kochi, Mattancherry, Nedumbassery, Angamaly, Kalady, Perumbavoor, Kolenchery and nearby areas.</p>
                 </div>
                 <div class="col-lg-6">

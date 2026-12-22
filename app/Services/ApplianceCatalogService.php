@@ -21,7 +21,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Comprehensive Diagnostics & Repair for Samsung Microwave Ovens',
                 'intro_paragraphs' => [
                     'Samsung microwave ovens are engineered with cutting-edge culinary technologies including the Triple Distribution System (TDS), ceramic enamel interior cavities, and HotBlast™ convection fans. When these intricate heating and moisture-sensing mechanisms experience electrical wear or component stress, accurate diagnosis is vital to prevent cavity damage.',
-                    'EssenTechs provides specialized on-site repair services for Samsung microwave owners across Kochi and Ernakulam. Our certified appliance technicians use calibrated multimeters, high-voltage discharge tools, and original OEM-compatible components to troubleshoot magnetron circuits, inverter PCB boards, and touch control keypads safely.'
+                    'EssenTechs provides specialized on-site repair services for Samsung microwave owners across Kochi and Ernakulam. Our trained appliance technicians use calibrated multimeters, high-voltage discharge tools, and original OEM-compatible components to troubleshoot magnetron circuits, inverter PCB boards, and touch control keypads safely.'
                 ],
                 'technologies' => [
                     'Triple Distribution System (TDS) Multi-Angle Heat Distribution',
@@ -108,7 +108,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Precision Repairs for LG Smart Inverter & NeoChef Microwaves',
                 'intro_paragraphs' => [
                     'LG microwave ovens, particularly the NeoChef series, feature sophisticated Smart Inverter technology that provides precise temperature graduation for melting, defrosting, and uniform baking. Unlike traditional on/off cycle transformers, LG inverter power modules require specialized electronic troubleshooting to protect delicate microprocessors.',
-                    'At EssenTechs, our engineers have deep expertise in handling LG proprietary heating assemblies, Charcoal Lighting Heaters™, and anti-bacterial EasyClean™ enamel cavities. We diagnose electrical faults accurately and restore your microwave with safety-certified components.'
+                    'At EssenTechs, our engineers have deep expertise in handling LG proprietary heating assemblies, Charcoal Lighting Heaters™, and anti-bacterial EasyClean™ enamel cavities. We diagnose electrical faults accurately and restore your microwave with compatible components.'
                 ],
                 'technologies' => [
                     'Smart Inverter Variable Output Technology',
@@ -335,7 +335,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Engineered Precision for Bosch Microwave Ovens',
                 'intro_paragraphs' => [
                     'Bosch appliances are world-renowned for German engineering rigor, sophisticated AutoPilot cooking programs, and seamless flush cabinetry design. Bosch Series 4, 6, and 8 microwaves feature delicate electronic sensors, rotary dial encoders, and inverter magnetrons that demand exact technical procedures.',
-                    'EssenTechs provides specialized troubleshooting for Bosch microwave ovens in Kochi. We treat your high-end appliance with the care it deserves, utilizing accurate diagnostic meters and OEM-grade replacement parts.'
+                    'EssenTechs provides specialized troubleshooting for Bosch microwave ovens in Kochi. We treat your high-end appliance with the care it deserves, utilizing accurate diagnostic meters and compatible replacement parts.'
                 ],
                 'technologies' => [
                     'AutoPilot Pre-set Cooking Automation',
@@ -773,7 +773,7 @@ class ApplianceCatalogService
                         'title' => 'Inverter Magnetron Weak Emission',
                         'symptom' => 'Water takes three times longer than normal to reach boiling temperature.',
                         'cause' => 'Aging cathode filament on the inverter magnetron tube.',
-                        'solution' => 'Magnetron emission output test and OEM-grade inverter magnetron installation.'
+                        'solution' => 'Magnetron emission output test and compatible inverter magnetron installation.'
                     ]
                 ],
                 'services_offered' => [
@@ -857,7 +857,7 @@ class ApplianceCatalogService
                 'meta_title' => 'Haier Microwave Oven Repair in Kochi | EssenTechs',
                 'meta_description' => 'Reliable Haier microwave oven service in Kochi by EssenTechs. Repairing convection, grill, and solo models with quick turnaround.',
                 'h1' => 'Haier Microwave Oven Service & Repair',
-                'badge' => 'Certified Haier Microwave Care',
+                'badge' => 'Haier Microwave Care',
                 'hero_subtitle' => 'Professional diagnostics and repair for Haier solo, grill, and convection microwave ovens in Kochi.',
                 'intro_heading' => 'Efficient Service for Haier Microwave Ovens',
                 'intro_paragraphs' => [
@@ -973,7 +973,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Expert Solutions for Daikin Streamer & Inverter ACs',
                 'intro_paragraphs' => [
                     'Daikin air conditioners are celebrated for their patented Neo Swing inverter compressors, PM2.5 air purification filters, and Coanda airflow technology. Engineered to provide silent operation and superior humidity control in coastal climates, these advanced Japanese cooling systems require trained technicians for PCB and inverter circuit troubleshooting.',
-                    'EssenTechs provides specialized on-site diagnostic and repair services for Daikin AC owners across Kochi, Kakkanad, and Ernakulam. Our certified technicians use precision digital gauges, inverter drive analyzers, and genuine components to restore factory cooling performance.'
+                    'EssenTechs provides specialized on-site diagnostic and repair services for Daikin AC owners across Kochi, Kakkanad, and Ernakulam. Our trained technicians use precision digital gauges, inverter drive analyzers, and genuine components to restore factory cooling performance.'
                 ],
                 'technologies' => [
                     'Neo Swing Inverter Compressor Technology',
@@ -1102,7 +1102,7 @@ class ApplianceCatalogService
                     ],
                     [
                         'q' => 'Do you use original copper spare parts for Voltas ACs?',
-                        'a' => 'Yes, we use 100% high-grade copper piping, brass flare nuts, and OEM-spec components for all Voltas air conditioner repairs.'
+                        'a' => 'Yes, we use 100% high-grade copper piping, brass flare nuts, and compatible components for all Voltas air conditioner repairs.'
                     ]
                 ]
             ],
@@ -1117,7 +1117,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Engineered Precision for Blue Star Air Conditioners',
                 'intro_paragraphs' => [
                     'Blue Star air conditioners are renowned for heavy-duty industrial precision, Precision Inverter technology, acoustic insulation jackets, and anti-corrosive hydrophilic blue fins. Designed for harsh tropical operation, regular maintenance is essential to prevent PCB communication faults and coil oxidation.',
-                    'EssenTechs provides specialized on-site diagnostic and repair services for Blue Star AC owners across Kochi, Kakkanad, and Ernakulam. Our certified HVAC technicians restore peak efficiency and optimal cooling performance.'
+                    'EssenTechs provides specialized on-site diagnostic and repair services for Blue Star AC owners across Kochi, Kakkanad, and Ernakulam. Our trained HVAC technicians restore peak efficiency and optimal cooling performance.'
                 ],
                 'technologies' => [
                     'Precision Cooling Dual Rotor Inverter Technology',
@@ -1178,7 +1178,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Comprehensive Repairs for LG DUAL Inverter Air Conditioners',
                 'intro_paragraphs' => [
                     'LG air conditioners featuring DUAL Inverter Compressors with twin rotators offer high cooling capacity, silent operation, and Ocean Black Fin anti-corrosion protection. However, in coastal Kochi, electronic circuit boards and sensors can still experience humidity stress and voltage fluctuation issues.',
-                    'EssenTechs provides specialized on-site diagnostic and repair services for LG AC owners across Kochi, Kakkanad, and Ernakulam. Our certified HVAC specialists troubleshoot PCB inverter modules, BLDC fan motors, and refrigerant lines safely.'
+                    'EssenTechs provides specialized on-site diagnostic and repair services for LG AC owners across Kochi, Kakkanad, and Ernakulam. Our trained HVAC specialists troubleshoot PCB inverter modules, BLDC fan motors, and refrigerant lines safely.'
                 ],
                 'technologies' => [
                     'DUAL Inverter Compressor with Twin Rotator',
@@ -1239,7 +1239,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Specialized Diagnostics for Samsung WindFree™ & Inverter ACs',
                 'intro_paragraphs' => [
                     'Samsung air conditioners are celebrated for their WindFree™ micro-hole cooling technology, Digital Inverter Boost compressors, and DuraFin+ corrosion-resistant coils. When intricate electronic controllers or motorized louvers face wear or electrical anomalies, expert diagnosis ensures long-lasting operation.',
-                    'EssenTechs provides specialized on-site diagnostic and maintenance services for Samsung AC owners across Kochi, Kakkanad, and Ernakulam. Our certified technicians carry diagnostic scanners and OEM-compatible components for prompt, reliable service.'
+                    'EssenTechs provides specialized on-site diagnostic and maintenance services for Samsung AC owners across Kochi, Kakkanad, and Ernakulam. Our trained technicians carry diagnostic scanners and OEM-compatible components for prompt, reliable service.'
                 ],
                 'technologies' => [
                     'WindFree™ Micro-Hole Still Air Cooling',
@@ -1381,7 +1381,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Trusted Cooling Solutions for Carrier Air Conditioners',
                 'intro_paragraphs' => [
                     'Carrier is the original inventor of modern air conditioning, known for robust engineering, Flexicool multi-tonnage modulation, and Insta-Cool turbo cooling modes. Carrier systems are designed to operate under severe voltage fluctuations and humid coastal environments.',
-                    'At EssenTechs, our certified AC technicians provide comprehensive diagnostics, leak detection, and maintenance for Carrier split and window units. We ensure your AC delivers crisp, dehumidified cooling while conserving electricity.'
+                    'At EssenTechs, our trained AC technicians provide comprehensive diagnostics, leak detection, and maintenance for Carrier split and window units. We ensure your AC delivers crisp, dehumidified cooling while conserving electricity.'
                 ],
                 'technologies' => [
                     'Flexicool 6-in-1 Inverter Capacity Tonnage Control',
@@ -1571,7 +1571,7 @@ class ApplianceCatalogService
                 'meta_title' => 'Haier AC Service & Repair in Kochi | EssenTechs',
                 'meta_description' => 'Fast Haier AC service and repair in Kochi by EssenTechs. Experts in Triple Inverter Plus, Self-Clean technology, PCB diagnostics, and gas charging.',
                 'h1' => 'Haier AC Service & Repair',
-                'badge' => 'Haier Certified AC Care',
+                'badge' => 'Haier AC Care',
                 'hero_subtitle' => 'Doorstep repair, Self-Clean maintenance, and electronic servicing for Haier Triple Inverter and split ACs in Kochi.',
                 'intro_heading' => 'Expert Servicing for Haier Triple Inverter ACs',
                 'intro_paragraphs' => [
@@ -1738,7 +1738,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Heavy-Duty Servicing for IFB Air Conditioners',
                 'intro_paragraphs' => [
                     'IFB air conditioners are engineered with heavy-duty cooling coils, Titanium Gold Fin coatings, and 7-stage air treatment systems. Known for high air throw and rapid cooling even in extreme ambient temperatures, IFB units require calibrated refrigerant management and sensor alignment for optimal performance.',
-                    'EssenTechs provides professional technician visits across Kochi for IFB air conditioners. We diagnose electronic board errors, mechanical blower faults, and refrigerant pinholes with certified safety tools.'
+                    'EssenTechs provides professional technician visits across Kochi for IFB air conditioners. We diagnose electronic board errors, mechanical blower faults, and refrigerant pinholes with proper safety tools.'
                 ],
                 'technologies' => [
                     'FastCool Dual Heavy Inverter Technology',
@@ -2161,7 +2161,7 @@ class ApplianceCatalogService
                 'intro_heading' => 'Quality Service for Croma Air Conditioners',
                 'intro_paragraphs' => [
                     'Croma air conditioners, manufactured with 100% copper condensers and Blue Fin protection, offer dependable domestic cooling. Keeping coils clean and protecting electronic boards from coastal moisture ensures consistent cooling performance.',
-                    'EssenTechs provides certified AC technician visits across Kochi for Croma air conditioners, providing honest assessments and transparent pricing.'
+                    'EssenTechs provides trained AC technician visits across Kochi for Croma air conditioners, providing honest assessments and transparent pricing.'
                 ],
                 'technologies' => [
                     '100% Copper Condenser with Blue Fin Protection',
@@ -2528,11 +2528,17 @@ class ApplianceCatalogService
             'microwave' => [
                 'title' => 'Microwave Oven Brands',
                 'appliance' => 'Microwave Oven',
-                'hub_url' => url('/microwave-oven/'),
+                'hub_url' => url('/microwave-oven-repair-kochi'),
                 'icon' => 'fas fa-microchip',
                 'brands' => self::getMicrowaveBrands()
             ],
         ];
+    }
+
+    /** Number of different brands across AC, refrigerator, washing machine and microwave. */
+    public static function uniqueBrandCount(): int
+    {
+        return count(self::getAcBrands() + self::getRefrigeratorBrands() + self::getWashingMachineBrands() + self::getMicrowaveBrands());
     }
 
     /**
@@ -2561,7 +2567,7 @@ class ApplianceCatalogService
             ],
             [
                 'title' => 'UV Lamp & SMPS Power Supply Replacement',
-                'description' => 'Replacing 11W Phillips germicidal UV disinfection tubes and high-efficiency constant-current SMPS electronic ballasts with automatic buzzer alarms.',
+                'description' => 'Replacing 11W Philips germicidal UV disinfection tubes and high-efficiency constant-current SMPS electronic ballasts with automatic buzzer alarms.',
                 'icon' => 'fas fa-lightbulb',
                 'badge' => 'Germ Free'
             ],

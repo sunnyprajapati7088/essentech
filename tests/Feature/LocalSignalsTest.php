@@ -9,7 +9,7 @@ class LocalSignalsTest extends TestCase
 {
     use RefreshDatabase;
 
-    private const ADDRESS = 'Civil Line Kakkanad - Kunneparambu Road, Office No. KRA-52, Kochi, Kerala 682021, India';
+    private const ADDRESS = 'Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Kerala 682030, India';
 
     public function test_footer_links_to_google_business_profile(): void
     {
@@ -49,6 +49,6 @@ class LocalSignalsTest extends TestCase
 
         $this->assertDoesNotMatchRegularExpression('/\bEssentechs\b|\bEssen Techs\b/', $text);
         $this->assertDoesNotMatchRegularExpression('/\+91 ?9746700889|\+91-9746700889/', $text);
-        $this->assertStringNotContainsString('682030', $html);
+        $this->assertStringNotContainsString('682021', $html);
     }
 }

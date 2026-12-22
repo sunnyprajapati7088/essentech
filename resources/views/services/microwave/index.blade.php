@@ -50,7 +50,7 @@
                     Reliable microwave oven service and repair solutions from EssenTechs.
                 </p>
                 <p class="text-secondary mb-4">
-                    Whether your microwave oven is experiencing heating drop-offs, sparking inside the cavity, blown safety fuses, or an unresponsive touch panel, our certified technicians provide prompt, on-site diagnostics and repairs across Kochi and Ernakulam.
+                    Whether your microwave oven is experiencing heating drop-offs, sparking inside the cavity, blown safety fuses, or an unresponsive touch panel, our trained technicians provide prompt, on-site diagnostics and repairs across Kochi and Ernakulam.
                 </p>
                 <div class="d-flex flex-wrap gap-3 mb-4">
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book a Service by calling +91 97467 00889">
@@ -83,7 +83,7 @@
             </div>
             <div class="col-lg-5">
                 <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
-                    <img src="{{ asset('img/technician-microwave.webp') }}" class="img-fluid w-100" alt="EssenTechs certified technician diagnosing microwave oven circuit" width="600" height="400" style="object-fit: cover; max-height: 400px;">
+                    <img src="{{ asset('img/technician-microwave.webp') }}" class="img-fluid w-100" alt="EssenTechs trained technician diagnosing microwave oven circuit" width="600" height="400" style="object-fit: cover; max-height: 400px;">
                     <div class="card-body p-4 bg-light">
                         <h2 class="h5 fw-bold mb-2">Need Urgent Assistance?</h2>
                         <p class="small text-muted mb-3">Speak directly with an appliance technician to discuss your microwave's symptoms.</p>
@@ -144,7 +144,7 @@
                     <div class="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom">
                         <div class="d-flex align-items-center" style="height: 48px;">
                             @if($logo)
-                                <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 40px; max-width: 130px; object-fit: contain;">
+                                <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" width="130" height="40" style="max-height: 40px; max-width: 130px; object-fit: contain; object-position: left center;">
                             @else
                                 <span class="h5 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                             @endif
@@ -207,6 +207,7 @@
 </section>
 <!-- Process Section End -->
 
+@include('common.price-table', ['priceKey' => 'microwave'])
 @include('common.symptom-table', [
     'tableId' => 'microwave-symptom-table',
     'tableTitle' => 'Microwave Problems: Likely Cause and What to Do',

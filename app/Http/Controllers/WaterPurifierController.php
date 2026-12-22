@@ -19,7 +19,7 @@ class WaterPurifierController extends Controller
         $faqs = [
             [
                 'q' => 'How often should RO water purifier filters be replaced in Kochi?',
-                'a' => 'In Kochi and Ernakulam, sediment and activated carbon pre-filters should generally be serviced every 6 to 9 months, while the RO membrane typically requires replacement every 18 to 24 months depending on incoming borewell or municipal TDS levels.'
+                'a' => 'In Kochi and Ernakulam, the sediment pre-filter usually needs changing every 3 to 6 months, the carbon filter every 6 to 12 months and the RO membrane every 1 to 2 years. Hard borewell water, high TDS and heavy daily use shorten these intervals.'
             ],
             [
                 'q' => 'Why is my RO water purifier producing very little water or taking too long to fill?',

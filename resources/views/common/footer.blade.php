@@ -25,7 +25,7 @@
                 </div>
                 <p class="text-white">
                     At EssenTechs, your comfort comes first. We deliver fast, dependable, and cost-effective repair
-                    services you can count on. With easy booking and 24/7 support, our expert technicians are always
+                    services you can count on. With easy booking by phone or WhatsApp, our expert technicians are always
                     ready to restore your home appliances to perfect working condition. We do more than fix appliances — we bring peace of mind to your home.
                 </p>
             </div>
@@ -36,7 +36,7 @@
 
             <!-- Get in Touch -->
             <div class="col-lg-3 col-md-6">
-                <h5 class="text-light mb-4">Get In Touch</h5>
+                <h2 class="h5 text-light mb-4">Get In Touch</h2>
                 <p class="text-white-50 mb-2">
                     <i class="fa fa-map-marker-alt me-3 text-primary" aria-hidden="true"></i>
                     {{ config('seo.business.street') }},<br>
@@ -53,6 +53,13 @@
                     <a href="mailto:info@essentechs.com" class="text-white text-decoration-none" aria-label="Email EssenTechs at info@essentechs.com">
                         info@essentechs.com
                     </a>
+                </p>
+
+                <p class="text-white-50 mb-3">
+                    <i class="fa fa-clock me-3 text-primary" aria-hidden="true"></i>Opening hours
+                    @foreach (\App\Support\Seo::openingHours() as $days => $hours)
+                        <br><span class="ps-4">{{ $days }}: {{ $hours }}</span>
+                    @endforeach
                 </p>
 
                 <!-- Social Icons with Accessible Names -->
@@ -84,23 +91,25 @@
 
             <!-- Our Services -->
             <div class="col-lg-3 col-md-6">
-                <h5 class="text-light mb-4">Our Services</h5>
+                <h2 class="h5 text-light mb-4">Our Services</h2>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/ac-service-repair-kochi') }}">Air Conditioner (AC) Service</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/refrigerator-repair-service-kochi') }}">Refrigerator Repair & Service</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/washing-machine-repair-service-kochi') }}">Washing Machine Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/microwave-oven-repair-kochi') }}">Microwave Oven Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/water-purifier') }}">RO & Water Purifier Service</a>
+                <a class="btn btn-link text-white-50 text-start" href="{{ url('/geyser-repair-kochi') }}">Geyser Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/service/amc') }}">Annual Maintenance (AMC)</a>
                 <a class="btn btn-link text-warning text-start fw-semibold" href="{{ url('/offers') }}">Offers & Deals</a>
             </div>
 
             <!-- Quick Links -->
             <div class="col-lg-3 col-md-6">
-                <h5 class="text-light mb-4">Quick Links</h5>
+                <h2 class="h5 text-light mb-4">Quick Links</h2>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/') }}">Home</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/brands') }}">Supported Brands</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/offers') }}">Current Offers</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/blog') }}">Appliance Blog & DIY Tips</a>
+                <a class="btn btn-link text-white-50 text-start" href="{{ url('/gallery') }}">Work Gallery</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/about') }}">About Us</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/contact') }}">Contact Us</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/terms') }}">Terms & Conditions</a>
@@ -115,10 +124,18 @@
                 @endforeach
             </div>
 
+            <!-- Areas We Serve -->
+            <div class="col-lg-3 col-md-6">
+                <h2 class="h5 text-light mb-4">Areas We Serve</h2>
+                @foreach (config('areas') as $areaSlug => $footerArea)
+                    <a class="btn btn-link text-white-50 text-start" href="{{ url('/appliance-repair-' . $areaSlug) }}">Repairs in {{ $footerArea['name'] }}</a>
+                @endforeach
+            </div>
+
             <!-- Dynamic Menus -->
             @foreach($footerMenus as $menu)
                 <div class="col-lg-3 col-md-6">
-                    <h5 class="text-light mb-4">{{ $menu->title }}</h5>
+                    <h2 class="h5 text-light mb-4">{{ $menu->title }}</h2>
                     @foreach($menu->page as $page)
                         <a class="btn btn-link text-white-50 text-start"
                            href="{{ route('pages.show', ['menu_slug' => $menu->slug, 'page_slug' => $page->slug]) }}">

@@ -12,8 +12,8 @@ data-image-src="{{ asset('img/carousel-1.jpg') }}">
             <span class="text-primary">Years of Experience</span>
         </div>
         <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
-            <h1 class="display-4 text-white" data-toggle="fix">24/7</h1>
-            <span class="text-primary">Emergency Service</span>
+            <h1 class="display-4 text-white" data-toggle="fix">7 Days</h1>
+            <span class="text-primary">A Week Service</span>
         </div>
         <div class="col-sm-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
             <h1 class="display-4 text-white" data-toggle="fix">98%</h1>

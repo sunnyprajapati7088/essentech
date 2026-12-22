@@ -195,7 +195,7 @@
                     <div class="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom">
                         <div class="d-flex align-items-center" style="height: 48px;">
                             @if($logo)
-                                <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 40px; max-width: 130px; object-fit: contain;">
+                                <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" width="130" height="40" style="max-height: 40px; max-width: 130px; object-fit: contain; object-position: left center;">
                             @else
                                 <span class="h5 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                             @endif
@@ -258,6 +258,7 @@
 </section>
 <!-- Process Section End -->
 
+@include('common.price-table', ['priceKey' => 'refrigerator'])
 @include('common.symptom-table', [
     'tableId' => 'fridge-symptom-table',
     'tableTitle' => 'Fridge Problems: Likely Cause and What to Do',

@@ -50,7 +50,7 @@
                     Professional washing machine repair and service in Kochi, Kakkanad and Ernakulam for drainage, spinning, water leakage, vibration, door and other common washing machine problems.
                 </p>
                 <p class="text-secondary mb-4">
-                    From front-load AI Direct Drive washers and high-efficiency top loaders to semi-automatic twin tubs, our certified laundry technicians troubleshoot drum spinning failures, OE/5E drain errors, loud bearing noises, and motherboards on-site with genuine spare parts.
+                    From front-load AI Direct Drive washers and high-efficiency top loaders to semi-automatic twin tubs, our trained laundry technicians troubleshoot drum spinning failures, OE/5E drain errors, loud bearing noises, and motherboards on-site with genuine spare parts.
                 </p>
                 <div class="d-flex flex-wrap gap-3 mb-4">
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book Washing Machine Service by calling +91 97467 00889">
@@ -83,7 +83,7 @@
             </div>
             <div class="col-lg-5">
                 <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
-                    <img src="{{ asset('img/technician-washing-machine.webp') }}" class="img-fluid w-100" alt="EssenTechs certified technician diagnosing washing machine drum in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
+                    <img src="{{ asset('img/technician-washing-machine.webp') }}" class="img-fluid w-100" alt="EssenTechs trained technician diagnosing washing machine drum in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
                     <div class="card-body p-4 bg-light">
                         <h2 class="h5 fw-bold mb-2">Need Rapid Washer Assistance?</h2>
                         <p class="small text-muted mb-3">Speak directly with a washing machine specialist to diagnose your machine's symptoms.</p>
@@ -195,7 +195,7 @@
                     <div class="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom">
                         <div class="d-flex align-items-center" style="height: 48px;">
                             @if($logo)
-                                <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" style="max-height: 40px; max-width: 130px; object-fit: contain;">
+                                <img src="{{ $logo }}" loading="lazy" decoding="async" alt="{{ $b['name'] }} Logo" class="img-fluid" width="130" height="40" style="max-height: 40px; max-width: 130px; object-fit: contain; object-position: left center;">
                             @else
                                 <span class="h5 fw-bold text-dark mb-0">{{ $b['name'] }}</span>
                             @endif
@@ -258,6 +258,7 @@
 </section>
 <!-- Process Section End -->
 
+@include('common.price-table', ['priceKey' => 'washing-machine'])
 @include('common.symptom-table', [
     'tableId' => 'washer-symptom-table',
     'tableTitle' => 'Washing Machine Problems: Likely Cause and What to Do',

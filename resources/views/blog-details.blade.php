@@ -55,13 +55,11 @@
                             @endif
                         </div>
 
-                        @if($blog->featured_image)
                         <div class="mb-4 text-center">
                             <img class="img-fluid rounded-3 shadow-sm w-100" style="max-height: 420px; object-fit: cover;"
-                                src="{{ str_starts_with($blog->featured_image, 'http') ? $blog->featured_image : (file_exists(public_path('storage/' . $blog->featured_image)) ? asset('storage/' . $blog->featured_image) : asset('img/' . $blog->featured_image)) }}"
+                                src="{{ empty($blog->featured_image) ? asset(\App\Support\Schema::blogPhoto($blog)) : (str_starts_with($blog->featured_image, 'http') ? $blog->featured_image : (file_exists(public_path('storage/' . $blog->featured_image)) ? asset('storage/' . $blog->featured_image) : asset('img/' . $blog->featured_image))) }}"
                                 alt="{{ $blog->effective_image_alt }}" width="800" height="420">
                         </div>
-                        @endif
 
                         <div class="blog-post-content fs-5 text-secondary leading-relaxed mb-5">
                             {!! \App\Support\Seo::fixInternalLinks($blog->content) !!}
@@ -69,14 +67,15 @@
 
                         <!-- Contextual Service Silo Internal Linking Box -->
                         <div class="p-4 bg-light rounded-4 mb-4 border-start border-4 border-primary">
-                            <h3 class="h5 mb-3 text-dark">Need Expert Doorstep Appliance Service in Kochi?</h3>
-                            <p class="text-muted small mb-3">Don't let faulty appliances interrupt your daily comfort. EssenTechs provides prompt on-site diagnostics, original spare replacements, and certified technician visits across Kochi, Kakkanad, and Ernakulam.</p>
+                            <h2 class="h5 mb-3 text-dark">Need Expert Doorstep Appliance Service in Kochi?</h2>
+                            <p class="text-muted small mb-3">Don't let faulty appliances interrupt your daily comfort. EssenTechs provides prompt on-site diagnostics, original spare replacements, and visits by trained technicians across Kochi, Kakkanad, and Ernakulam.</p>
                             <div class="d-flex flex-wrap gap-2 mb-3">
                                 <a href="{{ url('/ac-service-repair-kochi') }}" class="btn btn-sm btn-outline-primary rounded-pill">AC Repair Kochi</a>
                                 <a href="{{ url('/microwave-oven-repair-kochi') }}" class="btn btn-sm btn-outline-primary rounded-pill">Microwave Service</a>
                                 <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="btn btn-sm btn-outline-primary rounded-pill">Refrigerator Repair</a>
                                 <a href="{{ url('/washing-machine-repair-service-kochi') }}" class="btn btn-sm btn-outline-primary rounded-pill">Washing Machine Service</a>
                                 <a href="{{ url('/water-purifier') }}" class="btn btn-sm btn-outline-primary rounded-pill">RO Purifier Service</a>
+                                <a href="{{ url('/geyser-repair-kochi') }}" class="btn btn-sm btn-outline-primary rounded-pill">Geyser Repair</a>
                                 <a href="{{ url('/offers') }}" class="btn btn-sm btn-warning rounded-pill fw-bold text-dark"><i class="fas fa-percent me-1"></i>View Current Offers</a>
                             </div>
                             <div class="d-flex flex-wrap gap-3">
@@ -96,8 +95,8 @@
                     <!-- Service Booking Card -->
                     <div class="card border-0 shadow-sm rounded-4 p-4 mb-4 bg-primary text-white">
                         <span class="badge bg-warning text-dark px-3 py-1 rounded-pill fw-bold align-self-start mb-2">Doorstep Service</span>
-                        <h3 class="h4 text-white mb-2">Kochi Appliance Repair</h3>
-                        <p class="text-white-50 small mb-4">Certified technicians ready for on-site inspection in Kakkanad, Palarivattom, Edappally, and greater Ernakulam.</p>
+                        <h2 class="h4 text-white mb-2">Kochi Appliance Repair</h2>
+                        <p class="text-white-50 small mb-4">Trained technicians ready for on-site inspection in Kakkanad, Palarivattom, Edappally, and greater Ernakulam.</p>
                         <a href="tel:+919746700889" class="btn btn-light py-2 px-3 rounded-pill fw-bold text-primary mb-2">
                             <i class="fas fa-phone-alt me-2"></i>+91 97467 00889
                         </a>
@@ -109,15 +108,15 @@
                     <!-- Related Guides -->
                     @if(isset($related_blogs) && $related_blogs->count() > 0)
                     <div class="card border-0 shadow-sm rounded-4 p-4 mb-4">
-                        <h4 class="h5 mb-3 border-bottom pb-2">Related Diagnostic Guides</h4>
+                        <h2 class="h5 mb-3 border-bottom pb-2">Related Diagnostic Guides</h2>
                         <div class="d-flex flex-column gap-3">
                             @foreach ($related_blogs as $related)
                             <div>
-                                <h5 class="h6 mb-1">
+                                <h3 class="h6 mb-1">
                                     <a class="text-dark text-decoration-none hover-primary" href="{{ route('blog.details', $related->slug) }}">
                                         {{ $related->title }}
                                     </a>
-                                </h5>
+                                </h3>
                                 <small class="text-muted"><i class="far fa-calendar-alt text-primary me-1"></i>{{ $related->published_at ? $related->published_at->format('M d, Y') : $related->created_at->format('M d, Y') }}</small>
                             </div>
                             @endforeach
@@ -127,7 +126,7 @@
 
                     <!-- Appliance Service Silos -->
                     <div class="card border-0 shadow-sm rounded-4 p-4">
-                        <h4 class="h5 mb-3 border-bottom pb-2">Our Appliance Services</h4>
+                        <h2 class="h5 mb-3 border-bottom pb-2">Our Appliance Services</h2>
                         <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
                             <li><a href="{{ url('/ac-service-repair-kochi') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>Air Conditioner Repair & Servicing</a></li>
                             <li><a href="{{ url('/microwave-oven-repair-kochi') }}" class="text-secondary text-decoration-none hover-primary"><i class="fas fa-chevron-right text-primary me-2"></i>Microwave Oven Service & Repair</a></li>

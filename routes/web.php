@@ -8,7 +8,6 @@ use App\Http\Controllers\Admin\PageSectionController;
 use App\Http\Controllers\Admin\SectionController;
 use App\Http\Controllers\Admin\SeoDashboardController;
 use App\Http\Controllers\Admin\SrnController;
-use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\OfferController;
@@ -62,6 +61,12 @@ foreach (config('seo.redirects', []) as $from => $to) {
 }
 Route::get('/blogs/{slug}', PermanentRedirectController::class)->defaults('to', '/blog/{slug}')->name('blogs.details');
 
+Route::get('/geyser-repair-kochi', [PageController::class, 'geyser'])->name('geyser');
+
+// Area pages (/appliance-repair-kakkanad, ...); content in config/areas.php
+Route::get('/appliance-repair-{area}', [PageController::class, 'area'])
+    ->whereIn('area', array_keys(config('areas')))->name('area');
+
 Route::get('/water-purifier', [WaterPurifierController::class, 'index'])->name('waterPurifier.index');
 
 // Dedicated Brands Showcase Hub
@@ -89,7 +94,7 @@ Route::get('/contact/success', function () {
     return view('success');
 })->name('contact.success');
 
-Auth::routes();
+Auth::routes(['register' => false]); // admin accounts are not self-service
 
 // Admin routes
 Route::prefix('admin')->group(function () {
@@ -98,27 +103,23 @@ Route::prefix('admin')->group(function () {
     Route::post('/login', [App\Http\Controllers\Auth\LoginController::class, 'login']);
     Route::post('/logout', [App\Http\Controllers\Auth\LoginController::class, 'logout'])->name('admin.logout');
 
-    // Register
-    Route::get('/register', [RegisterController::class, 'showRegistrationForm'])->name('admin.register');
-    Route::post('/register', [RegisterController::class, 'register']);
-
     // Dashboard (protected)
     Route::middleware('auth')->group(function () {
         Route::get('/dashboard', [HomeController::class, 'index'])->name('admin.dashboard');
         Route::get('/home', [HomeController::class, 'index'])->name('admin.home');
+
+        Route::get('/forms', [HomeController::class, 'forms'])->name('admin.forms');
+        Route::get('/tables', [HomeController::class, 'tables'])->name('admin.tables');
+        Route::resource('contacts', \App\Http\Controllers\Admin\ContactController::class)->only(['index', 'show', 'destroy'])->names('admin.contacts');
+        Route::get('contacts/export/csv', [\App\Http\Controllers\Admin\ContactController::class, 'exportCsv'])
+            ->name('admin.contacts.export.csv');
+
+        // Dynamic content routes
+        Route::resource('menus', MenuController::class)->names('admin.menus');
+        Route::resource('pages', AdminPageController::class)->names('admin.pages');
+        Route::resource('sections', SectionController::class)->names('admin.sections');
+        Route::resource('page-sections', PageSectionController::class)->names('admin.page-sections');
     });
-
-    Route::get('/forms', [HomeController::class, 'forms'])->name('admin.forms');
-    Route::get('/tables', [HomeController::class, 'tables'])->name('admin.tables');
-    Route::resource('contacts', \App\Http\Controllers\Admin\ContactController::class)->only(['index', 'show', 'destroy'])->names('admin.contacts');
-    Route::get('contacts/export/csv', [\App\Http\Controllers\Admin\ContactController::class, 'exportCsv'])
-        ->name('admin.contacts.export.csv');
-
-    // Dynamic content routes
-    Route::resource('menus', MenuController::class)->names('admin.menus');
-    Route::resource('pages', AdminPageController::class)->names('admin.pages');
-    Route::resource('sections', SectionController::class)->names('admin.sections');
-    Route::resource('page-sections', PageSectionController::class)->names('admin.page-sections');
 });
 
 // Protected Admin Management Routes
@@ -140,9 +141,6 @@ Route::prefix('admin')->name('admin.')->middleware(['auth'])->group(function () 
     Route::post('landing-pages/{landing_page}/duplicate', [\App\Http\Controllers\Admin\AdLandingPageController::class, 'duplicate'])->name('landing-pages.duplicate');
     Route::get('landing-pages/{id}/preview', [\App\Http\Controllers\AdLandingPageController::class, 'preview'])->name('landing-pages.preview');
 });
-
-// Route for design section
-Route::get('/all-design', [PageController::class, 'designSection'])->name('design.section');
 
 // Ad Landing Page Lead Submission (AJAX + DB save + WhatsApp)
 Route::post('/lp/lead/submit', [\App\Http\Controllers\AdLandingPageController::class, 'submitLead'])->name('landing.lead.submit');

@@ -47,7 +47,7 @@
                 <div class="d-flex align-items-center gap-3 mb-3 flex-wrap">
                     @if($brandLogo)
                     <div class="bg-white p-2 rounded border shadow-sm d-inline-flex align-items-center justify-content-center" style="height: 52px; min-width: 120px;">
-                        <img src="{{ $brandLogo }}" alt="{{ $brandData['name'] }} Logo" style="max-height: 38px; max-width: 140px; object-fit: contain;">
+                        <img src="{{ $brandLogo }}" alt="{{ $brandData['name'] }} Logo" width="140" height="38" style="max-height: 38px; max-width: 140px; object-fit: contain; object-position: left center;">
                     </div>
                     @endif
                     <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase">
@@ -122,7 +122,7 @@
     <div class="container py-3">
         <div class="text-center mx-auto mb-5" style="max-width: 750px;">
             <h2 id="problems-heading" class="display-6 fw-bold mb-3">Common {{ $brandData['name'] }} Washer Issues We Resolve</h2>
-            <p class="text-muted">Our certified washing machine technicians diagnose and resolve these frequent issues on-site.</p>
+            <p class="text-muted">Our trained washing machine technicians diagnose and resolve these frequent issues on-site.</p>
         </div>
         <div class="row g-4">
             @foreach($brandData['common_problems'] as $issue)
@@ -234,7 +234,7 @@
             @endforeach
         </div>
         <div class="p-3 bg-white rounded-3 border text-center small text-muted mx-auto" style="max-width: 800px;">
-            Looking for other home appliance services? We also provide certified <a href="{{ url('/ac-service-repair-kochi') }}" class="text-primary fw-semibold text-decoration-underline">AC Repair</a>, <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Refrigerator Repair</a>, and <a href="{{ url('/microwave-oven-repair-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Microwave Oven Repair</a> across Kochi.
+            Looking for other home appliance services? We also provide <a href="{{ url('/ac-service-repair-kochi') }}" class="text-primary fw-semibold text-decoration-underline">AC Repair</a>, <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Refrigerator Repair</a>, and <a href="{{ url('/microwave-oven-repair-kochi') }}" class="text-primary fw-semibold text-decoration-underline">Microwave Oven Repair</a> across Kochi.
         </div>
     </div>
 </section>
@@ -245,7 +245,7 @@
     <div class="container text-center py-2">
         <h2 class="h3 fw-bold text-white mb-3">Ready to Restore Your {{ $brandData['name'] }} Washing Machine?</h2>
         <p class="lead mb-4 mx-auto" style="max-width: 650px;">
-            Get prompt, certified doorstep washing machine repair in Kochi and Ernakulam with EssenTechs.
+            Get prompt, doorstep washing machine repair in Kochi and Ernakulam with EssenTechs.
         </p>
         <div class="d-flex justify-content-center gap-3 flex-wrap">
             <a href="tel:+919746700889" class="btn btn-light btn-lg px-4 py-3 fw-bold text-primary" aria-label="Call +91 97467 00889">
