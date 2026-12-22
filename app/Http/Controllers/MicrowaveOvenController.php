@@ -53,7 +53,7 @@ class MicrowaveOvenController extends Controller
             ],
             [
                 'title' => 'Microwave Power Problem',
-                'description' => 'Resolution of tripped home MCB breakers, electrical buzzing, burning smells, and voltage surge damage with certified protection parts.',
+                'description' => 'Resolution of tripped home MCB breakers, electrical buzzing, burning smells, and voltage surge damage with surge protection parts.',
                 'icon' => 'fas fa-bolt',
                 'cta_text' => 'Diagnose Circuit',
             ],
@@ -68,31 +68,39 @@ class MicrowaveOvenController extends Controller
         $faqs = [
             [
                 'q' => 'How often should a microwave oven be serviced?',
-                'a' => 'A microwave oven should undergo a safety and performance check every 12 to 18 months. Regular servicing verifies that the door safety interlock switches form a tight seal to prevent microwave leakage, the cooling blower is free of grease, and the mica waveguide cover is clean of food splatters.'
+                'a' => 'A microwave oven should undergo a safety and performance check every 12 to 18 months. Regular servicing verifies that the door safety interlock switches form a tight seal to prevent microwave leakage, the cooling blower is free of grease, and the mica waveguide cover is clean of food splatters.',
             ],
             [
                 'q' => 'Why is my microwave oven not heating?',
-                'a' => 'When a microwave runs but fails to heat, the most common causes are a blown high-voltage diode, a shorted high-voltage capacitor, an open thermal safety switch, or a deteriorated magnetron tube. Because high-voltage circuits retain electrical charge even when unplugged, diagnosis should always be performed by a certified technician.'
+                'a' => 'When a microwave runs but fails to heat, the most common causes are a blown high-voltage diode, a shorted high-voltage capacitor, an open thermal safety switch, or a deteriorated magnetron tube. Because high-voltage circuits retain electrical charge even when unplugged, diagnosis should always be performed by a trained technician.',
             ],
             [
                 'q' => 'Why is my microwave not turning on?',
-                'a' => 'If your microwave is completely unresponsive with no interior light or digital display, common causes include a tripped household MCB, a blown internal ceramic line fuse caused by a misaligned door micro-switch, or a failed power supply rail on the main PCB.'
+                'a' => 'Check the household MCB first. If your microwave shows no interior light or display at all, other common causes are a blown internal ceramic line fuse, often caused by a misaligned door micro-switch, or a failed power supply on the main PCB. Those need a technician, because the oven holds high voltage even when unplugged.',
             ],
             [
                 'q' => 'Why is my microwave making unusual noises?',
-                'a' => 'Loud buzzing or grinding noises usually indicate high-voltage transformer vibration, cooling fan motor bearing wear, or a struggling turntable drive motor. Crackling or popping noises signify electrical arcing near the mica waveguide plate, which requires immediate attention.'
+                'a' => 'Loud buzzing or grinding noises usually indicate high-voltage transformer vibration, cooling fan motor bearing wear, or a struggling turntable drive motor. Crackling or popping noises signify electrical arcing near the mica waveguide plate, which requires immediate attention.',
             ],
             [
                 'q' => 'Why is my microwave door not working properly?',
-                'a' => 'Microwave doors rely on primary, secondary, and monitor micro-switches connected to physical spring-loaded latch hooks. If a hook chips, a spring fatigues, or the micro-switch sticks, the door may not latch or the microwave may refuse to initiate cooking for safety reasons.'
+                'a' => 'Microwave doors rely on primary, secondary, and monitor micro-switches connected to physical spring-loaded latch hooks. If a hook chips, a spring fatigues, or the micro-switch sticks, the door may not latch or the microwave may refuse to initiate cooking for safety reasons.',
             ],
             [
                 'q' => 'Does EssenTechs service different microwave oven brands?',
-                'a' => 'Yes. EssenTechs services all major microwave oven brands including Samsung, LG, IFB, Electrolux, Bosch, Godrej, Onida, Whirlpool, Panasonic, Videocon, Sanyo, Siemens, Prestige, Haier, and Morphy Richards. We carry genuine-grade replacement components for solo, grill, and convection models.'
+                'a' => 'Yes. EssenTechs services microwave ovens from many brands, including Samsung, LG, IFB, Electrolux, Bosch, Godrej, Onida, Whirlpool, Panasonic, Videocon, Sanyo, Siemens, Prestige, Haier, and Morphy Richards. We repair solo, grill, and convection models.',
             ],
             [
                 'q' => 'How can I book microwave oven service?',
-                'a' => 'Booking service with EssenTechs is quick and convenient. You can call our direct customer helpline at +91 97467 00889, message our WhatsApp support desk at +91 97467 00889, or fill out the booking form on this page for doorstep assistance across Kochi and Ernakulam.'
+                'a' => 'Call or WhatsApp +91 97467 00889 with your microwave\'s brand, model, problem and area, or use our contact page. We call you back during opening hours.',
+            ],
+            [
+                'q' => 'Is it safe to use a microwave that sparks?',
+                'a' => 'No. Switch it off at the mains and stop using it. Sparks or crackling usually mean arcing near the waveguide cover, often from food splatter or a damaged cover, and it can get worse. If you smell burning or the MCB trips, don\'t restart it; call a technician.',
+            ],
+            [
+                'q' => 'Do you repair microwaves at home?',
+                'a' => 'Yes. The technician comes to your home, diagnoses the oven on site and repairs it there. Keep the brand and model ready when you book, and tell us what happens when you switch it on: no power, no heat, sparks or noise.',
             ],
         ];
 

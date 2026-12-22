@@ -69,7 +69,7 @@
                 <div class="p-3 bg-light rounded-3 d-flex align-items-center gap-3 border">
                     <i class="fas fa-shield-alt text-primary fs-3" aria-hidden="true"></i>
                     <div class="small text-muted">
-                        <strong>Independent Laundry Appliance Specialist:</strong> We provide specialized diagnostic and maintenance services for {{ $brandData['name'] }} front-load, top-load, and inverter direct-drive washing machines using genuine-grade spares.
+                        <strong>Independent Laundry Appliance Specialist:</strong> We provide specialized diagnostic and maintenance services for {{ $brandData['name'] }} front-load, top-load, and inverter direct-drive washing machines.
                     </div>
                 </div>
             </div>

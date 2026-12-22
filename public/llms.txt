@@ -1,14 +1,16 @@
 # EssenTechs - Home Appliance Repair in Kochi
 
-> EssenTechs is a doorstep home appliance repair and service company based in Kakkanad, Kochi, Kerala (PIN 682030). Technicians visit homes and offices within about 30 km of Kakkanad to repair ACs, washing machines, refrigerators, microwave ovens and RO water purifiers.
-> Rated 4.8/5 with over 427 customer reviews on Google.
+> EssenTechs is a doorstep home appliance repair and service company based in Kakkanad, Kochi, Kerala (PIN 682030). Technicians visit homes and offices within about 30 km of Kakkanad to repair ACs, washing machines, refrigerators, microwave ovens, RO water purifiers and geysers.
 
 ## Contact and booking
-- Address: Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Kerala 682030, India
+- Address: Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Ernakulam, Kerala 682030, India
 - Opening hours: Monday to Saturday 7:00 AM - 6:00 PM, Sunday 8:00 AM - 6:00 PM
 - Phone and WhatsApp: +91 97467 00889
 - Email: info@essentechs.com
 - Book: call or WhatsApp with the appliance, brand, problem (or error code) and your area, or use https://essentechs.com/contact
+- Google Maps: https://maps.google.com/maps?cid=10422584105156359141
+- Repairs are done at the customer's home; appliances do not need to be brought in.
+- EssenTechs is an independent service provider, not an authorised service centre for any appliance brand.
 
 ## Services (one page each)
 - [AC service and repair in Kochi](https://essentechs.com/ac-service-repair-kochi): split, inverter and window ACs; poor cooling, water leakage, gas checks and refilling, jet cleaning, PCB faults.
@@ -47,3 +49,5 @@ Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, E
 - [All services](https://essentechs.com/services)
 - [Current offers](https://essentechs.com/offers)
 - [Contact and booking](https://essentechs.com/contact)
+
+Last updated: 2026-12-22

@@ -19,20 +19,28 @@ class WaterPurifierController extends Controller
         $faqs = [
             [
                 'q' => 'How often should RO water purifier filters be replaced in Kochi?',
-                'a' => 'In Kochi and Ernakulam, the sediment pre-filter usually needs changing every 3 to 6 months, the carbon filter every 6 to 12 months and the RO membrane every 1 to 2 years. Hard borewell water, high TDS and heavy daily use shorten these intervals.'
+                'a' => 'Typically, the sediment pre-filter every 3 to 6 months, the carbon filter every 6 to 12 months and the RO membrane every 1 to 2 years. Hard borewell water, high TDS and heavy use can shorten these. Always follow your purifier maker\'s manual.',
             ],
             [
                 'q' => 'Why is my RO water purifier producing very little water or taking too long to fill?',
-                'a' => 'Low pure water output is usually caused by choked pre-filters, a depleted RO membrane, or a weak 24V booster pump unable to generate the 60-80 PSI pressure required for reverse osmosis.'
+                'a' => 'Low pure water output is usually caused by choked pre-filters, a depleted RO membrane, or a weak 24V booster pump unable to generate the 60-80 PSI pressure required for reverse osmosis.',
             ],
             [
                 'q' => 'Do you service Kent, Aquaguard, Pureit, and Livpure water purifiers?',
-                'a' => 'Yes. EssenTechs services all major RO, UV, and UF water purifier brands including Kent, Eureka Forbes Aquaguard, Hindustan Unilever Pureit, Livpure, Blue Star, and AO Smith.'
+                'a' => 'Yes. EssenTechs services all major RO, UV, and UF water purifier brands including Kent, Eureka Forbes Aquaguard, Hindustan Unilever Pureit, Livpure, Blue Star, and AO Smith.',
             ],
             [
                 'q' => 'Do your technicians check the TDS and mineral balance during service?',
-                'a' => 'Yes. Every service includes calibrated digital TDS (Total Dissolved Solids) testing of both raw input water and purified output water to ensure healthy drinking water compliance.'
-            ]
+                'a' => 'Yes. Every service includes a digital TDS test of both the raw input water and the purified output water, so you can see how well the purifier is working.',
+            ],
+            [
+                'q' => 'What does an RO purifier service include?',
+                'a' => 'A standard visit includes a digital TDS test of your raw and purified water, a check of the pre-filters, carbon filter and RO membrane, and a look at the pump, UV lamp, float valve and pipes for leaks.',
+            ],
+            [
+                'q' => 'Do you service UV and UF purifiers as well as RO?',
+                'a' => 'Yes. We service RO, UV and UF purifiers, and combined RO plus UV models, from brands including Kent, Aquaguard, Pureit, Livpure, Blue Star, AO Smith and Havells. EssenTechs is independent and not an authorised service centre for these brands.',
+            ],
         ];
 
         return view('services.water-purifier.index', compact('services', 'brands', 'metaTitle', 'metaDescription', 'canonical', 'faqs'));

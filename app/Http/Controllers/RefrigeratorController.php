@@ -23,31 +23,39 @@ class RefrigeratorController extends Controller
         $faqs = [
             [
                 'q' => 'Why is my refrigerator running but not cooling properly?',
-                'a' => 'Common causes include frost-choked evaporator coils due to a defective defrost timer or bimetal thermostat, low R600a/R134a refrigerant charge from a pinhole leak, or a faulty inverter compressor relay.'
+                'a' => 'Common causes include frost-choked evaporator coils due to a defective defrost timer or bimetal thermostat, low R600a/R134a refrigerant charge from a pinhole leak, or a faulty inverter compressor relay.',
             ],
             [
                 'q' => 'Why is water leaking from my refrigerator?',
-                'a' => 'Internal water pooling under the crisper drawer or leaking onto the floor occurs when the defrost drain weep hole is choked with food residue or ice. Our technicians clear the drain line with high-pressure flushing to eliminate leaks.'
+                'a' => 'Usually a blocked defrost drain. Ice and food bits clog the drain hole at the back of the fridge section, so water pools under the crisper or on the floor. The technician flushes the drain line and checks the drain pan.',
             ],
             [
                 'q' => 'Why is my refrigerator making loud clicking or buzzing noises?',
-                'a' => 'Clicking noises every few minutes are usually caused by an overload protector tripping on the compressor start relay. Buzzing or vibrating sounds often indicate a worn evaporator fan motor or loose compressor mounting pads.'
+                'a' => 'Clicking noises every few minutes are usually caused by an overload protector tripping on the compressor start relay. Buzzing or vibrating sounds often indicate a worn evaporator fan motor or loose compressor mounting pads.',
             ],
             [
                 'q' => 'How often should a refrigerator be serviced in Kochi?',
-                'a' => 'We recommend professional maintenance once every 12 months. This includes vacuuming dust from the condenser coils, clearing the defrost drain weep tube, checking door seal airtightness, and inspecting refrigerant operating pressures.'
+                'a' => 'We recommend professional maintenance once every 12 months. This includes vacuuming dust from the condenser coils, clearing the defrost drain weep tube, checking door seal airtightness, and inspecting refrigerant operating pressures.',
             ],
             [
                 'q' => 'Does EssenTechs service all major refrigerator brands?',
-                'a' => 'Yes. EssenTechs services all major refrigerator brands including Samsung, LG, Whirlpool, Godrej, Haier, Panasonic, IFB, Bosch, Electrolux, Hitachi, Voltas Beko, Videocon, Kelvinator, Siemens, and Onida.'
+                'a' => 'Yes. EssenTechs services all major refrigerator brands including Samsung, LG, Whirlpool, Godrej, Haier, Panasonic, IFB, Bosch, Electrolux, Hitachi, Voltas Beko, Videocon, Kelvinator, Siemens, and Onida.',
             ],
             [
                 'q' => 'Do you service double door, side-by-side, and inverter refrigerators?',
-                'a' => 'Yes. EssenTechs technicians specialize in all refrigerator configurations including direct cool single door, frost-free double door, French door, and side-by-side smart inverter refrigerators.'
+                'a' => 'Yes. We repair single door, double door, triple door, French door and side-by-side refrigerators, including inverter and frost-free models.',
             ],
             [
                 'q' => 'How can I book refrigerator service in Kochi?',
-                'a' => 'You can call our direct customer helpline at +91 97467 00889, message our WhatsApp support desk at +91 97467 00889, or fill out the booking form on this page for doorstep assistance across Kochi, Kakkanad, and Ernakulam.'
+                'a' => 'Call or WhatsApp +91 97467 00889 with your fridge\'s brand, model, problem and area, or use our contact page. We call you back during opening hours.',
+            ],
+            [
+                'q' => 'Is the food safe if my fridge has stopped cooling?',
+                'a' => 'Only while it is still cold. Keep the door closed as much as possible to hold the cold in. Move milk, meat and fish to another fridge or a box with ice if you can, and throw away perishable food that has turned warm or smells off. Then book a repair to find the cause.',
+            ],
+            [
+                'q' => 'Do you refill R600a and R134a fridge gas?',
+                'a' => 'Yes. Our technicians refill R600a and R134a, the refrigerants used in most home fridges. Low gas almost always means a leak, so the leak is traced and repaired first, then the system is refilled and the cooling is checked before the technician leaves.',
             ],
         ];
 

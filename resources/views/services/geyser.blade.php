@@ -5,6 +5,8 @@
         ['q' => 'Is it safe to use a geyser that is leaking?', 'a' => 'No. Switch it off at the MCB, close the cold water inlet valve and do not use it until it has been checked. Water near live parts is a shock risk.'],
         ['q' => 'How often should a geyser be serviced in Kochi?', 'a' => 'Once a year suits most homes. If you use hard well or borewell water, descaling every 6 to 12 months protects the heating element.'],
         ['q' => 'Can a rusted geyser tank be repaired?', 'a' => 'Usually not. When the inner tank has corroded through, replacing the geyser is safer than patching it. The technician will confirm this before you decide.'],
+        ['q' => 'My geyser is on but the water isn\'t hot. What should I check first?', 'a' => 'Give a storage geyser 20 to 30 minutes to heat after switching it on. Check that the switch and its indicator light are on and the MCB hasn\'t tripped. If the water is still cold, or the MCB trips again, don\'t keep resetting it; switch off and book a repair.'],
+        ['q' => 'Do you install or replace geysers?', 'a' => 'Yes. We install and remove electric storage and instant geysers, and check the wiring and earthing at the point. If your old geyser\'s tank has rusted through, the technician will usually advise replacing it rather than repairing it.'],
     ];
     $description = 'Geyser repair and service in Kochi, Kakkanad and Ernakulam by EssenTechs: not heating, leaking, tripping the MCB, thermostat faults and descaling.';
 @endphp
@@ -43,7 +45,7 @@
 <section class="py-5 bg-white border-bottom" aria-labelledby="geyser-title">
     <div class="container" style="max-width: 960px;">
         <h1 id="geyser-title" class="display-5 fw-bold text-dark mb-4">Geyser Repair & Service in Kochi</h1>
-        <p class="lead text-muted">EssenTechs repairs electric storage and instant geysers at your home in Kochi, Kakkanad and Ernakulam. We test the element, thermostat, wiring and valves, tell you the cost, and start work only after you agree.</p>
+        <p class="lead text-muted">EssenTechs repairs electric storage and instant geysers at your home in Kochi, Kakkanad and Ernakulam. We fix geysers that don&#39;t heat, leak or trip the MCB, replace elements and thermostats, descale tanks and check wiring and earthing. We tell you the cost and start only after you agree. Call or WhatsApp +91 97467 00889, or use the Request a Visit form on this page.</p>
         <p class="mb-4"><strong>Leaking, burning smell or MCB tripping?</strong> Switch the geyser off at the MCB first, then call us.</p>
         <div class="d-flex flex-wrap gap-3">
             <a href="tel:{{ config('seo.business.phone_link') }}" class="btn btn-primary btn-lg px-4 py-3"><i class="fas fa-phone-alt me-2" aria-hidden="true"></i> Call {{ config('seo.business.phone') }}</a>

@@ -81,4 +81,4 @@ Lighthouse flagged a root-document time of about 600–700 ms (measured locally 
 php artisan config:cache && php artisan route:cache && php artisan view:cache
 ```
 
-`deploy-ec2.sh` already runs these three commands. Also check that OPcache is on (`php -i | grep opcache.enable`; it is on by default in Ubuntu php8.3-fpm).
+`deploy.sh` already runs these three commands. Also check that OPcache is on (`php -i | grep opcache.enable`; it is on by default in Ubuntu php8.3-fpm).

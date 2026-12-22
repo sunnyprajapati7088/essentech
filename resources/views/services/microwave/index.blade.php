@@ -47,7 +47,7 @@
                 </span>
                 <h1 id="hero-title" class="display-4 fw-bold text-dark mb-4">Microwave Oven Service & Repair in Kochi</h1>
                 <p class="lead text-muted mb-4">
-                    Reliable microwave oven service and repair solutions from EssenTechs.
+                    EssenTechs repairs solo, grill and convection microwave ovens at your home in Kochi and Ernakulam. We fix ovens that don't heat, don't switch on, spark, make noise, or have door or touch panel faults. Microwaves hold high voltage even when unplugged, so never open the cover yourself. Call or WhatsApp +91 97467 00889 or use our contact page.
                 </p>
                 <p class="text-secondary mb-4">
                     Whether your microwave oven is experiencing heating drop-offs, sparking inside the cavity, blown safety fuses, or an unresponsive touch panel, our trained technicians provide prompt, on-site diagnostics and repairs across Kochi and Ernakulam.

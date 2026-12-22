@@ -20,31 +20,39 @@ class AcController extends Controller
         $faqs = [
             [
                 'q' => 'How often should an AC be serviced?',
-                'a' => 'In Kochi and coastal Kerala, where high ambient humidity and airborne salinity accelerate dust accumulation and coil corrosion, your air conditioner should receive a professional service every 3 to 4 months. The primary nylon dust filters should also be washed every 2 to 3 weeks during peak summer usage.'
+                'a' => 'Every 3 to 4 months of regular use. Kochi\'s humidity and salty coastal air make dust build up faster on the filters and coils. Between services, wash the dust filters every 2 to 3 weeks during peak summer.',
             ],
             [
                 'q' => 'Why is my AC not cooling properly?',
-                'a' => 'An AC that blows room temperature air or cools very slowly is most frequently suffering from choked air filters, dust-packed outdoor condenser coils, low refrigerant gas caused by a micro-leak, or a malfunctioning inverter PCB that fails to ramp up the compressor frequency. Our technicians perform complete diagnostic checks on-site.'
+                'a' => 'Usually dirty filters or coils, low gas from a leak, or an inverter board fault. An AC that blows room temperature air or cools very slowly most often has choked air filters, dust-packed outdoor condenser coils, low refrigerant gas caused by a micro-leak, or an inverter PCB that fails to ramp up the compressor. Our technicians run complete diagnostic checks on site.',
             ],
             [
                 'q' => 'Why is water leaking from my AC?',
-                'a' => 'Indoor water leakage occurs when the condensate drain pipe is blocked by accumulated dust and algae slime, the drain tray has developed a crack or slope sagging, or when partial ice buildup on the cooling coil melts rapidly and overflows the reservoir. EssenTechs technicians clear the drain line with high-pressure suction to eliminate leaks.'
+                'a' => 'Usually a blocked drain pipe. Dust and algae clog the condensate drain line, or the drain tray is cracked or tilted. Switch the AC off and book a visit. The technician clears the drain line with suction and checks the tray and pipe slope.',
             ],
             [
                 'q' => 'Why is my AC making noise?',
-                'a' => 'Unusual noises typically stem from three areas: a loose or unlubricated indoor blower fan bearing (squeaking), an unbalanced blower drum with dust accumulation (cyclical vibration), or worn outdoor compressor rubber grommets transmitting low-frequency humming through the masonry wall.'
+                'a' => 'Unusual noises typically stem from three areas: a loose or unlubricated indoor blower fan bearing (squeaking), an unbalanced blower drum with dust accumulation (cyclical vibration), or worn outdoor compressor rubber grommets transmitting low-frequency humming through the masonry wall.',
             ],
             [
                 'q' => 'When should an AC be cleaned?',
-                'a' => 'You should schedule a professional AC jet clean whenever you notice a decline in air throw, musty mold odors upon turning the AC on, ice accumulating on the copper pipes, or if the unit has operated continuously for more than 4 months without a deep wash.'
+                'a' => 'Book a jet clean when airflow drops, the AC smells musty when it starts, ice forms on the copper pipes, or it has run for more than 4 months without a deep wash.',
             ],
             [
                 'q' => 'Does EssenTechs service different AC brands?',
-                'a' => 'Yes. EssenTechs services all major AC brands available in India, including Hitachi, Carrier, Panasonic, Godrej, Haier, Whirlpool, Lloyd, IFB, Mitsubishi Electric, Mitsubishi Heavy Industries, Toshiba, O General, Hisense, Cruise, Onida, Croma, Midea, Haikawa, Sansui, Akai, and Sharp. We service inverter split, non-inverter split, and window ACs.'
+                'a' => 'Yes. We service inverter split, non-inverter split and window ACs from every brand listed on this page, including Daikin, Voltas, Blue Star, LG and Samsung. EssenTechs is an independent service provider, not an authorised service centre for any brand.',
             ],
             [
                 'q' => 'How can I book AC service in Kochi?',
-                'a' => 'Booking your AC service with EssenTechs is simple. You can call our team directly at +91 97467 00889, message our WhatsApp support desk at +91 97467 00889, or fill in the booking form on this page. We provide prompt doorstep service across Kochi, Kakkanad, and Ernakulam.'
+                'a' => 'Call or WhatsApp +91 97467 00889, or fill in the booking form on this page with your name, mobile number, AC brand, problem and area. We call you back during opening hours.',
+            ],
+            [
+                'q' => 'Do you install and uninstall ACs?',
+                'a' => 'Yes. EssenTechs installs and uninstalls split and window ACs across Kochi, for example when you move house or replace an old unit. See our installation and uninstallation service page for details, and tell us the AC type and floor when you book.',
+            ],
+            [
+                'q' => 'How much does AC service or repair cost in Kochi?',
+                'a' => 'It depends on the fault. The technician diagnoses the AC first, then gives a clear quote for any parts or gas charging before work starts.',
             ],
         ];
 
