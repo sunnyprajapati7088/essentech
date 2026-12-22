@@ -15,7 +15,7 @@
 #   3. Clones the project and configures nginx (site + /mcp/ proxy)
 #   4. Installs the EssenTechs MCP server as a systemd service (essentechs-mcp)
 # It does NOT copy live data. Copy .env, database/database.sqlite and
-# storage/app/public from the old server, then run deploy-ec2.sh.
+# storage/app/public from the old server, then run deploy.sh.
 # ==============================================================================
 set -euo pipefail
 
@@ -198,7 +198,7 @@ UNIT
     echo "Next steps:"
     echo "  1. Copy live data from the old server into ${PROJECT_DIR}:"
     echo "       .env   database/database.sqlite   storage/app/public/"
-    echo "  2. bash ${PROJECT_DIR}/deploy-ec2.sh ${PROJECT_DIR}"
+    echo "  2. bash ${PROJECT_DIR}/deploy.sh ${PROJECT_DIR}"
     echo "  3. bash ${PROJECT_DIR}/deploy/oracle/setup-oracle.sh ${DOMAIN}   (re-run: syncs the MCP token)"
     echo "  4. Point DNS A records for ${DOMAIN} and www.${DOMAIN} to this IP, then:"
     echo "       sudo certbot --nginx -d ${DOMAIN} -d www.${DOMAIN}"
