@@ -9,7 +9,7 @@ class LocalSignalsTest extends TestCase
 {
     use RefreshDatabase;
 
-    private const ADDRESS = 'Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Ernakulam, Kerala 682030, India';
+    private const ADDRESS = 'Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Ernakulam, Kerala 682021, India';
 
     public function test_footer_links_to_google_business_profile(): void
     {
@@ -47,8 +47,10 @@ class LocalSignalsTest extends TestCase
         $body = preg_replace('#<head>.*?</head>#s', '', $html); // <title> wording waits for the owner's approval (task 7)
         $text = strip_tags(preg_replace('#<(script|style)\b.*?</\1>#s', '', $body));
 
+        // The one allowed mention: /about says how else the name is written (people search for it).
+        $text = str_replace('EssenTechs (also written Essen Techs)', 'EssenTechs', $text);
         $this->assertDoesNotMatchRegularExpression('/\bEssentechs\b|\bEssen Techs\b/', $text);
         $this->assertDoesNotMatchRegularExpression('/\+91 ?9746700889|\+91-9746700889/', $text);
-        $this->assertStringNotContainsString('682021', $html);
+        $this->assertStringNotContainsString('682030', $html);
     }
 }
