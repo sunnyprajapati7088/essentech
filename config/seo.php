@@ -22,13 +22,14 @@ return [
         'name' => 'EssenTechs',
         'phone' => '+91 97467 00889',          // shown on the site
         'phone_link' => '+919746700889',       // tel: links
+        'alternate_name' => 'Essen Techs', // spelling on Google, Justdial and Instagram; people search for it
         'whatsapp' => '919746700889',
         'email' => 'info@essentechs.com',
         'street' => 'Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52',
         'locality' => 'Kochi',
         'district' => 'Ernakulam',          // shown in the address line (matches Google); schema.org has no district field
         'region' => 'Kerala',
-        'postal_code' => '682030',
+        'postal_code' => '682021',
         'country' => 'India',
         'country_code' => 'IN',
 
@@ -107,13 +108,46 @@ return [
         // Pages of the old site that Search Console reports as "Not found (404)" (Dec 2026)
         '/index.html' => '/',
         '/emergency-appliance-repair' => '/services',
-        '/brands/lg' => '/brands',
         '/blog/ac-maintenance-ac-healthy' => '/blog/ac-service-before-summer-kochi',
         '/blog/washing-machine-repair-vs-replacement-in-kochi' => '/washing-machine-repair-service-kochi',
         '/blog/washing-machine-maintenance-tips' => '/washing-machine-repair-service-kochi',
         '/blog/microwave-problems-repair-kochi' => '/blog/microwave-oven-not-heating-common-causes-and-safety-tips',
         '/blog/9-warning-signs-your-refrigerator-is-about-to-stop-working' => '/blog/refrigerator-not-cooling-common-causes-and-solutions',
-    ],
+
+        // Other pages of the old site that search engines still list and that returned 404 (checked 26 Dec 2026).
+        // Left as 404 on purpose: /resources/ac-repair-in-trivandrum (we do not work there).
+        '/blog/ac-repair-in-kochi-your-ultimate-guide-to-staying-cool-with-essentechs' => '/ac-service-repair-kochi',
+        '/blog/ac-service-repair-guide' => '/ac-service-repair-kochi',
+        '/blog/complete-guide-to-ac-service-and-repair' => '/ac-service-repair-kochi',
+        '/blog/samsung-ac-not-cooling' => '/blog/ac-not-cooling-common-causes-and-solutions',
+        '/blog/best-fridge-refrigerator-repair-in-kochi-essentechs' => '/refrigerator-repair-service-kochi',
+        '/blog/expert-best-fridge-repair-in-kochi--essentechs' => '/refrigerator-repair-service-kochi',
+        '/blog/refrigerator-not-cooling-fix' => '/blog/refrigerator-not-cooling-common-causes-and-solutions',
+        '/blog/best-washing-machine-repair-service-in-kochi-essentechs' => '/washing-machine-repair-service-kochi',
+        '/blog/washing-machine-repair-guide' => '/washing-machine-repair-service-kochi',
+        '/blog/washing-machine-repair-in-kochi' => '/washing-machine-repair-service-kochi',
+        '/blog/expert-washing-machine-repair-bosch-service-in-kochi-essentechs' => '/washing-machine/bosch',
+        '/blog/samsung-washing-machine-service-in-Kochi' => '/washing-machine/samsung',
+        '/blog/microwave-oven-repair-guide' => '/microwave-oven-repair-kochi',
+        '/blog/professional-microwave-oven-repair-services-in-kochi-essentechs' => '/microwave-oven-repair-kochi',
+        '/blog/best-home-appliance-repair-in-kochi-essentechs' => '/services',
+        '/blog/expert-home-appliance-repair-services-in-kochi-fast-reliable' => '/services',
+        '/blog/quick-reliable-home-appliance-repair-services-near-you' => '/services',
+        '/blog/lg-appliance-repair-service' => '/brands',
+        '/blog/samsung-appliance-repair-service' => '/brands',
+        '/blog/samsung-customer-care-in-ernakulam' => '/brands',
+        '/blog/whirlpool-appliance-repair-service' => '/brands',
+        '/brands-supported/Lg-ac-Repair-Ernakulam' => '/ac/lg',
+        '/brands-supported/expert-home-appliance-repair-services' => '/services',
+        '/brands-supported/samsung-appliance-repair-kochi' => '/brands',
+        '/brands-supported/samsung-customer-care' => '/brands',
+        '/brands-supported/whirlpool-washing-machine-service' => '/washing-machine/whirlpool',
+        '/resources/ac-repair-service-ernakulam' => '/ac-service-repair-kochi',
+        '/resources/ac-repair-service-in-ernakulam' => '/ac-service-repair-kochi',
+        '/resources/affordable-ac-repair-near-me' => '/ac-service-repair-kochi',
+        '/resources/washing-machine-repair-in-ernakulam' => '/washing-machine-repair-service-kochi',
+        '/resources/essen' => '/about',
+    ] + \App\Support\OldUrls::brands(), // /brands/{brand} and /brands/{brand}/{appliance}
 
     /*
     |--------------------------------------------------------------------------

@@ -86,7 +86,7 @@ class Seo
 
     /**
      * The business address written the same way everywhere:
-     * "Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Ernakulam, Kerala 682030, India".
+     * "Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Ernakulam, Kerala 682021, India".
      */
     public static function addressLine(): string
     {

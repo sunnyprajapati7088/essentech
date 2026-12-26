@@ -41,7 +41,7 @@ const SITE_CONTEXT = {
   website: "https://essentechs.com",
   phone: "+91 97467 00889",
   email: "info@essentechs.com",
-  address: "Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Kerala 682030",
+  address: "Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Kerala 682021",
   region: "Kochi / Ernakulam district, Kerala, India",
   service_areas: [
     "Kakkanad", "Edapally", "Aluva", "Palarivattom", "Vyttila", "Kalamassery", "Thrikkakara",

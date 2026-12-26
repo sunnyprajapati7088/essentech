@@ -109,10 +109,10 @@ class AnswerReadyTest extends TestCase
 
     public function test_address_includes_ernakulam_everywhere_it_is_shown(): void
     {
-        $full = 'Office No. KRA/52, Kochi, Ernakulam, Kerala 682030';
+        $full = 'Office No. KRA/52, Kochi, Ernakulam, Kerala 682021';
 
         $this->assertStringContainsString($full, $this->get('/contact')->getContent());
-        $this->assertStringContainsString('Kochi, Ernakulam, Kerala 682030', self::text($this->get('/')->getContent()), 'footer');
+        $this->assertStringContainsString('Kochi, Ernakulam, Kerala 682021', self::text($this->get('/')->getContent()), 'footer');
         $this->assertStringContainsString($full, $this->get('/about')->getContent());
         $this->assertStringContainsString($full, file_get_contents(public_path('llms.txt')));
     }

@@ -99,7 +99,7 @@
     <section class="py-5 bg-light" aria-labelledby="about-services-heading">
         <div class="container py-3">
             <h2 id="about-services-heading" class="display-6 fw-bold mb-3">What EssenTechs repairs</h2>
-            <p class="mb-4" style="max-width: 820px;">EssenTechs is a home appliance repair and service company based in Kakkanad, Kochi. Our technicians visit homes, flats, offices and shops across Kochi and Ernakulam to repair, service and install everyday appliances.</p>
+            <p class="mb-4" style="max-width: 820px;">EssenTechs (also written {{ config('seo.business.alternate_name') }}) is a home appliance repair and service company based in Kakkanad, Kochi. Our technicians visit homes, flats, offices and shops across Kochi and Ernakulam to repair, service and install everyday appliances.</p>
             <div class="row g-3">
                 @foreach ([
                     ['/ac-service-repair-kochi', 'AC service and repair', 'Split, inverter and window ACs: cooling problems, water leakage, gas checks, jet cleaning and PCB faults.'],
@@ -152,7 +152,7 @@
             <div class="row gy-5 gx-lg-5">
                 <div class="col-lg-6">
                     <h2 id="about-area-heading" class="display-6 fw-bold mb-3">Where we work</h2>
-                    <p>Our office is at Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Ernakulam, Kerala 682030. From here we cover homes and offices within about 30 km, including:</p>
+                    <p>Our office is at Vazhakkala, Civil Line Kakkanad, Kunneparambu Road, Office No. KRA/52, Kochi, Ernakulam, Kerala 682021. From here we cover homes and offices within about 30 km, including:</p>
                     <p class="mb-0">Kakkanad, Infopark, Thrikkakara, Edappally, Palarivattom, Kalamassery, Kaloor, Vyttila, Kadavanthra, Tripunithura, Maradu, Aluva, Fort Kochi, Mattancherry, Nedumbassery, Angamaly, Kalady, Perumbavoor, Kolenchery and nearby areas.</p>
                 </div>
                 <div class="col-lg-6">
