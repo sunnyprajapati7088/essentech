@@ -16,6 +16,9 @@ return [
 
     'default' => env('MAIL_MAILER', 'log'),
 
+    // Inbox that receives the website's contact form enquiries.
+    'enquiries_to' => env('MAIL_ENQUIRIES_TO', 'infoessentechs@gmail.com'),
+
     /*
     |--------------------------------------------------------------------------
     | Mailer Configurations
