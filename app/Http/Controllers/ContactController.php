@@ -16,8 +16,13 @@ class ContactController extends Controller
         // Store in DB
         $contact = Contact::create($data);
 
-        // Send email to Admin
-        Mail::to("info@essentechs.com")->send(new ContactAdminMail($contact));
+        // Send email to Admin. The enquiry is already saved, so a mail problem is
+        // logged and the customer still sees the thank-you page.
+        try {
+            Mail::to(config('mail.enquiries_to'))->send(new ContactAdminMail($contact));
+        } catch (\Throwable $e) {
+            report($e);
+        }
         // Send confirmation email to User
         //Mail::to($contact->email)->send(new ContactUserMail($contact));
 
