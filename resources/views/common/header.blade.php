@@ -12,6 +12,7 @@
         ['title' => 'Microwave Oven Service & Repair', 'url' => url('/microwave-oven-repair-kochi'), 'icon' => 'fas fa-microchip', 'active' => request()->is('microwave-oven*') || request()->routeIs('microWaveOpen')],
         ['title' => 'RO & Water Purifier Service', 'url' => url('/water-purifier'), 'icon' => 'fas fa-filter', 'active' => request()->is('water-purifier*')],
         ['title' => 'Geyser Repair', 'url' => url('/geyser-repair-kochi'), 'icon' => 'fas fa-hot-tub', 'active' => request()->is('geyser-repair-kochi')],
+        ['title' => 'Home Cleaning', 'url' => url('/home-cleaning-services-kochi'), 'icon' => 'fas fa-broom', 'active' => request()->is('home-cleaning-services-kochi')],
     ];
 
     $isServiceActive = collect($serviceItems)->pluck('active')->contains(true) || request()->routeIs('services');
@@ -67,6 +68,10 @@
                     <a href="{{ url('/geyser-repair-kochi') }}"
                         class="dropdown-item py-2 {{ request()->is('geyser-repair-kochi') ? 'active' : '' }}">
                         <i class="fas fa-hot-tub text-primary me-2" aria-hidden="true"></i> Geyser Repair
+                    </a>
+                    <a href="{{ url('/home-cleaning-services-kochi') }}"
+                        class="dropdown-item py-2 {{ request()->is('home-cleaning-services-kochi') ? 'active' : '' }}">
+                        <i class="fas fa-broom text-primary me-2" aria-hidden="true"></i> Home Cleaning
                     </a>
                     <div class="dropdown-divider"></div>
                     <a href="{{ url('/services') }}" class="dropdown-item py-2 small fw-semibold text-muted">

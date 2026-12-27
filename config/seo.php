@@ -178,6 +178,7 @@ return [
             '/service/installation-uninstallation' => ['resources/views/services/installation-uninstallation.blade.php'],
             '/service/amc' => ['resources/views/services/amc.blade.php'],
             '/geyser-repair-kochi' => ['resources/views/services/geyser.blade.php'],
+            '/home-cleaning-services-kochi' => ['config/cleaning.php', 'resources/views/services/home-cleaning.blade.php'],
 
             // Area pages (content in config/areas.php)
             '/service-areas' => ['resources/views/service-areas.blade.php'],

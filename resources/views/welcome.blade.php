@@ -162,6 +162,7 @@
                     </div>
                 </div>
             </div>
+            @include('common.cleaning-card')
             <div class="text-center mt-4">
                 <a href="{{ url('/offers') }}" class="btn btn-warning text-dark fw-bold px-4 py-2 rounded-pill shadow-sm">
                     <i class="fas fa-tags me-1"></i> Looking for a deal? See our current offers

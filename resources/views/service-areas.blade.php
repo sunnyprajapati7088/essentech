@@ -43,6 +43,7 @@
             <li><a href="{{ url('/microwave-oven-repair-kochi') }}">Microwave oven repair</a></li>
             <li><a href="{{ url('/water-purifier') }}">RO and water purifier service</a></li>
             <li><a href="{{ url('/geyser-repair-kochi') }}">Geyser repair</a></li>
+            <li><a href="{{ url('/home-cleaning-services-kochi') }}">Home deep cleaning</a></li>
         </ul>
     </div>
 </section>
