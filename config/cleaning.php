@@ -16,8 +16,8 @@ return [
     'packages' => [
         'kitchen-bathroom' => [
             'name' => 'Kitchen & Bathroom Clean',
-            'alt' => 'Cleaner in an Essen Techs T-shirt scrubbing a kitchen sink',
-            'for' => 'For homes that are tidy, but have a greasy kitchen or stained bathrooms.',
+            'alt' => 'EssenTechs cleaner scrubbing a sink during kitchen cleaning in Kochi',
+            'for' => 'Kitchen cleaning and bathroom cleaning for homes that are tidy, but have a greasy kitchen or stained bathrooms.',
             'includes' => ['Kitchen degreasing: slab, tiles, sink, hob', 'Cabinet and chimney exteriors', 'Bathroom tiles, floor and grout scrubbing', 'Hard-water marks on taps and glass', 'Toilet, basin and mirror cleaning'],
             'prices' => ['1 BHK' => null, '2 BHK' => null, '3 BHK' => null, '4 BHK or villa' => null],
         ],
@@ -31,7 +31,7 @@ return [
         ],
         'move' => [
             'name' => 'Move-in / Move-out Clean',
-            'alt' => 'Cleaner in an Essen Techs T-shirt washing the window of an empty flat',
+            'alt' => 'EssenTechs cleaner washing a balcony door for move-out cleaning in Kochi',
             'for' => 'For an empty flat or house: before you shift in, or before you hand over the keys.',
             'includes' => ['Everything in Full Home Deep Clean', 'Inside empty cupboards and wardrobes', 'Inside kitchen cabinets and drawers', 'Dust and light marks left by the last stay', 'Best done before furniture arrives'],
             'prices' => ['1 BHK' => 3400, '2 BHK' => 5400, '3 BHK' => 7400, '4 BHK or villa' => null],
@@ -52,7 +52,7 @@ return [
 
     // Extra jobs. 'price' => real rupee amount or null.
     'addons' => [
-        ['name' => 'Sofa shampooing', 'icon' => 'fas fa-couch', 'text' => '5-seater fabric sofa set. Other sizes on request.', 'price' => 2400],
+        ['name' => 'Sofa shampooing', 'icon' => 'fas fa-couch', 'text' => 'Sofa cleaning for a 5-seater fabric set. Other sizes on request.', 'price' => 2400],
         ['name' => 'Mattress shampooing', 'icon' => 'fas fa-bed', 'text' => 'Per mattress. King size costs more.', 'price' => 1000],
         ['name' => 'Carpet shampooing', 'icon' => 'fas fa-border-all', 'text' => 'Carpets below 500 sq ft. Larger ones on request.', 'price' => 2600],
         ['name' => 'Fridge and microwave interior', 'icon' => 'fas fa-temperature-low', 'text' => 'Shelves, trays and door seals wiped clean.', 'price' => null],
