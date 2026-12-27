@@ -39,7 +39,7 @@
         <ul class="mb-0">
             <li><a href="{{ url('/ac-service-repair-kochi') }}">AC service and repair</a></li>
             <li><a href="{{ url('/washing-machine-repair-service-kochi') }}">Washing machine repair</a></li>
-            <li><a href="{{ url('/refrigerator-repair-service-kochi') }}">Refrigerator repair</a></li>
+            <li><a href="{{ url('/refrigerator-repair-service-kochi') }}">Fridge repair</a></li>
             <li><a href="{{ url('/microwave-oven-repair-kochi') }}">Microwave oven repair</a></li>
             <li><a href="{{ url('/water-purifier') }}">RO and water purifier service</a></li>
             <li><a href="{{ url('/geyser-repair-kochi') }}">Geyser repair</a></li>

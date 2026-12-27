@@ -1,8 +1,8 @@
 @extends('layouts.app')
 @section('service_name', 'Refrigerator Repair & Service')
 
-@section('title', 'Refrigerator Repair & Service in Kochi | EssenTechs')
-@section('meta_description', 'Refrigerator repair in Kochi, Kakkanad and Ernakulam by EssenTechs: cooling problems, water leakage, freezer issues, noise and other fridge faults.')
+@section('title', 'Fridge Repair & Refrigerator Service in Kochi | EssenTechs')
+@section('meta_description', 'Fridge repair in Kochi, Kakkanad and Ernakulam by EssenTechs: refrigerators not cooling, leaking water, freezing up or making noise. Call +91 97467 00889.')
 @section('og_image', asset('img/og-refrigerator.jpg'))
 @section('meta_keywords', 'refrigerator repair in Kochi, fridge service Kochi, refrigerator repair Kakkanad, fridge service Ernakulam, double door fridge repair, inverter refrigerator repair, Kochi, Kerala')
 @section('canonical', url('/refrigerator-repair-service-kochi'))
@@ -11,7 +11,7 @@
 {{-- Service + provider + breadcrumb + FAQ (built in App\Support\Schema) --}}
 {!! \App\Support\Schema::script([
     \App\Support\Schema::service([
-        'name' => 'Refrigerator Repair & Service in Kochi',
+        'name' => 'Fridge Repair & Refrigerator Service in Kochi',
         'serviceType' => 'Refrigerator Repair and Fridge Maintenance',
         'path' => '/refrigerator-repair-service-kochi',
         'description' => 'Professional refrigerator and fridge repair service in Kochi, Kakkanad and Ernakulam for cooling problems, water leakage, freezer issues, unusual noise and other common refrigerator faults.',
@@ -45,7 +45,7 @@
                 <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 rounded-pill text-uppercase mb-3 d-inline-block text-wrap">
                     <i class="fas fa-snowflake me-1" aria-hidden="true"></i> Doorstep Fridge Care Across Kochi & Ernakulam
                 </span>
-                <h1 id="refrigerator-hero-title" class="display-4 fw-bold text-dark mb-4">Refrigerator Repair & Service in Kochi</h1>
+                <h1 id="refrigerator-hero-title" class="display-4 fw-bold text-dark mb-4">Fridge Repair & Refrigerator Service in Kochi</h1>
                 <p class="lead text-muted mb-4">
                     EssenTechs repairs single door, double door, side-by-side and inverter refrigerators at your home in Kochi, Kakkanad and Ernakulam. We fix fridges that don't cool, freeze up, leak water, make noise or have compressor and gas problems, including R600a and R134a refilling. Call or WhatsApp +91 97467 00889 or use our contact page.
                 </p>

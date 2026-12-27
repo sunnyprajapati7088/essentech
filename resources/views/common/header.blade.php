@@ -7,7 +7,7 @@
     // Appliance service links
     $serviceItems = [
         ['title' => 'AC Service & Repair', 'url' => url('/ac-service-repair-kochi'), 'icon' => 'fas fa-snowflake', 'active' => request()->is('ac*') || request()->routeIs('acServices')],
-        ['title' => 'Refrigerator Service & Repair', 'url' => url('/refrigerator-repair-service-kochi'), 'icon' => 'fas fa-temperature-low', 'active' => request()->is('refrigerator*') || request()->routeIs('refrigerator')],
+        ['title' => 'Fridge Service & Repair', 'url' => url('/refrigerator-repair-service-kochi'), 'icon' => 'fas fa-temperature-low', 'active' => request()->is('refrigerator*') || request()->routeIs('refrigerator')],
         ['title' => 'Washing Machine Service & Repair', 'url' => url('/washing-machine-repair-service-kochi'), 'icon' => 'fas fa-sync-alt', 'active' => request()->is('washing-machine*') || request()->routeIs('washingMachine')],
         ['title' => 'Microwave Oven Service & Repair', 'url' => url('/microwave-oven-repair-kochi'), 'icon' => 'fas fa-microchip', 'active' => request()->is('microwave-oven*') || request()->routeIs('microWaveOpen')],
         ['title' => 'RO & Water Purifier Service', 'url' => url('/water-purifier'), 'icon' => 'fas fa-filter', 'active' => request()->is('water-purifier*')],
@@ -51,7 +51,7 @@
                     </a>
                     <a href="{{ url('/refrigerator-repair-service-kochi') }}"
                         class="dropdown-item py-2 {{ request()->is('refrigerator*') ? 'active' : '' }}">
-                        <i class="fas fa-temperature-low text-primary me-2" aria-hidden="true"></i> Refrigerator Service & Repair
+                        <i class="fas fa-temperature-low text-primary me-2" aria-hidden="true"></i> Fridge Service & Repair
                     </a>
                     <a href="{{ url('/washing-machine-repair-service-kochi') }}"
                         class="dropdown-item py-2 {{ request()->is('washing-machine*') ? 'active' : '' }}">
