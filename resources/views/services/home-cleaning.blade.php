@@ -22,7 +22,7 @@
 @section('service_name', 'Home Cleaning')
 @section('title', 'Home Deep Cleaning Services in Kochi | EssenTechs')
 @section('meta_description', $description)
-@section('og_image', asset('img/og-home-cleaning.jpg'))
+@section('og_image', asset('img/og-home-cleaning.jpg') . '?v=' . filemtime(public_path('img/og-home-cleaning.jpg')))
 @section('canonical', url($path))
 
 @section('schema')
@@ -69,14 +69,14 @@
         <div class="row g-5 align-items-center">
             <div class="col-lg-7">
                 <h1 id="hc-title" class="display-5 fw-bold text-dark mb-4">Home Deep Cleaning Services in Kochi</h1>
-                <p class="lead text-muted">EssenTechs cleans flats and houses in Kochi, Kakkanad and Ernakulam. Choose a full home deep clean, a kitchen and bathroom clean, or a move-in or move-out clean, for 1 BHK homes up to villas. We tell you the price before we start. Call or WhatsApp +91 97467 00889, or use the Request a Visit form on this page.</p>
+                <p class="lead text-muted">EssenTechs offers house cleaning services in Kochi, Kakkanad and Ernakulam, for flats and villas. Choose a full home deep clean, a kitchen and bathroom clean, or a move-in or move-out clean, for 1 BHK homes up to villas. We tell you the price before we start. Call or WhatsApp +91 97467 00889, or use the Request a Visit form on this page.</p>
                 <div class="d-flex flex-wrap gap-3 mt-4">
                     <a href="{{ $wa('Hello EssenTechs, I need home cleaning in Kochi. My home size and area: ') }}" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg px-4 py-3"><i class="fab fa-whatsapp me-2" aria-hidden="true"></i> Get price on WhatsApp</a>
                     <a href="tel:{{ config('seo.business.phone_link') }}" class="btn btn-primary btn-lg px-4 py-3"><i class="fas fa-phone-alt me-2" aria-hidden="true"></i> Call {{ config('seo.business.phone') }}</a>
                 </div>
             </div>
             <div class="col-lg-5">
-                <img src="{{ asset('img/cleaning/hero.webp') }}" alt="Cleaner in an Essen Techs T-shirt mopping a living room floor" width="1152" height="864" class="img-fluid rounded-4" fetchpriority="high">
+                <img src="{{ asset('img/cleaning/hero.webp') }}?v={{ filemtime(public_path('img/cleaning/hero.webp')) }}" alt="Man and woman home cleaning team in Kochi mopping a living room and wiping a glass door" width="1152" height="864" class="img-fluid rounded-4" fetchpriority="high">
             </div>
         </div>
     </div>
@@ -97,7 +97,7 @@
             @foreach ($c['packages'] as $key => $p)
                 <div class="col-lg-4">
                     <div class="hc-pack bg-white h-100 p-4 d-flex flex-column {{ ($p['featured'] ?? false) ? 'is-main' : '' }}">
-                        <img src="{{ asset('img/cleaning/' . $key . '.webp') }}" alt="{{ $p['alt'] }}" width="800" height="600" class="hc-pic mb-3" loading="lazy" decoding="async">
+                        <img src="{{ asset('img/cleaning/' . $key . '.webp') }}?v={{ filemtime(public_path('img/cleaning/' . $key . '.webp')) }}" alt="{{ $p['alt'] }}" width="800" height="600" class="hc-pic mb-3" loading="lazy" decoding="async">
                         <h3 class="h4 fw-bold mb-2">{{ $p['name'] }}</h3>
                         <p class="text-muted mb-3">{{ $p['for'] }}</p>
                         <ul class="list-unstyled mb-4 flex-grow-1">
@@ -111,7 +111,7 @@
                 </div>
             @endforeach
         </div>
-        <p class="text-center text-muted small mt-4 mb-0">@if ($priced)Starting prices are for flats. Full Home is for a furnished flat and Move-in / Move-out for an empty one. Independent houses cost more. @endif We confirm the price for your home before the work starts.</p>
+        <p class="text-center text-muted small mt-4 mb-0">@if ($priced)Starting prices are for deep cleaning flats in Kakkanad and Kochi. Full Home is for a furnished flat and Move-in / Move-out for an empty one. Villas and independent houses cost more. @endif We confirm the price for your home before the work starts.</p>
     </div>
 </section>
 

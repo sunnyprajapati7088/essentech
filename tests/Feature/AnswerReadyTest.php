@@ -24,7 +24,7 @@ class AnswerReadyTest extends TestCase
             'microwave' => ['/microwave-oven-repair-kochi', 'EssenTechs repairs solo, grill and convection microwave ovens'],
             'water purifier' => ['/water-purifier', 'EssenTechs services RO, UV and UF water purifiers'],
             'geyser' => ['/geyser-repair-kochi', 'EssenTechs repairs electric storage and instant geysers'],
-            'home cleaning' => ['/home-cleaning-services-kochi', 'EssenTechs cleans flats and houses in Kochi, Kakkanad and Ernakulam'],
+            'home cleaning' => ['/home-cleaning-services-kochi', 'EssenTechs offers house cleaning services in Kochi, Kakkanad and Ernakulam'],
             'kakkanad' => ['/appliance-repair-kakkanad', 'EssenTechs repairs ACs, washing machines, refrigerators, microwave ovens, RO water purifiers and geysers at your home in Kakkanad'],
             'edappally' => ['/appliance-repair-edappally', 'EssenTechs repairs ACs, washing machines, fridges, microwave ovens, RO purifiers and geysers at homes, shops and offices across Edappally'],
             'aluva' => ['/appliance-repair-aluva', 'EssenTechs repairs ACs, washing machines, refrigerators, microwave ovens, RO purifiers and geysers at your home in Aluva'],
