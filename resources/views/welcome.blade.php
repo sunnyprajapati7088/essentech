@@ -153,10 +153,10 @@
                     <div class="service-item bg-light text-center p-4 rounded-3 h-100 d-flex flex-column">
                         <img src="{{ asset('img/fridge-repair.png') }}" alt="Refrigerator Repair Service" width="60" height="60" loading="lazy" decoding="async"
                             class="mb-3 mx-auto">
-                        <h3 class="h5 mb-3 fw-bold">Refrigerator Repair & Service</h3>
+                        <h3 class="h5 mb-3 fw-bold">Fridge Repair & Service</h3>
                         <p class="text-muted small mb-4 flex-grow-1">Quick and dependable fridge repairs, gas refilling, compressor checks, and thermostat servicing to keep your food fresh and cool.</p>
                         <div class="d-flex flex-column gap-2 mt-auto">
-                            <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="btn btn-primary">View Refrigerator Services</a>
+                            <a href="{{ url('/refrigerator-repair-service-kochi') }}" class="btn btn-primary">View Fridge Services</a>
                             <a href="tel:+919746700889" class="btn btn-outline-dark btn-sm" aria-label="Call Now for Refrigerator Repair">Call Now</a>
                         </div>
                     </div>

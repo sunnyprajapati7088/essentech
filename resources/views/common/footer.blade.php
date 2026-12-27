@@ -93,7 +93,7 @@
             <div class="col-lg-3 col-md-6">
                 <h2 class="h5 text-light mb-4">Our Services</h2>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/ac-service-repair-kochi') }}">Air Conditioner (AC) Service</a>
-                <a class="btn btn-link text-white-50 text-start" href="{{ url('/refrigerator-repair-service-kochi') }}">Refrigerator Repair & Service</a>
+                <a class="btn btn-link text-white-50 text-start" href="{{ url('/refrigerator-repair-service-kochi') }}">Fridge & Refrigerator Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/washing-machine-repair-service-kochi') }}">Washing Machine Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/microwave-oven-repair-kochi') }}">Microwave Oven Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/water-purifier') }}">RO & Water Purifier Service</a>
