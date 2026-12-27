@@ -64,6 +64,8 @@ Route::get('/blogs/{slug}', PermanentRedirectController::class)->defaults('to', 
 
 Route::get('/geyser-repair-kochi', [PageController::class, 'geyser'])->name('geyser');
 
+Route::view('/home-cleaning-services-kochi', 'services.home-cleaning')->name('home-cleaning');
+
 Route::get('/service-areas', [PageController::class, 'serviceAreas'])->name('service-areas');
 
 // Area pages (/appliance-repair-kakkanad, ...); content in config/areas.php

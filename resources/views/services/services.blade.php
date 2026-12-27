@@ -14,6 +14,7 @@
         'Microwave oven repair' => '/microwave-oven-repair-kochi',
         'RO and water purifier service' => '/water-purifier',
         'Geyser repair' => '/geyser-repair-kochi',
+        'Home deep cleaning' => '/home-cleaning-services-kochi',
         'Appliance installation and uninstallation' => '/service/installation-uninstallation',
         'Annual maintenance contract (AMC)' => '/service/amc',
     ]),
@@ -83,6 +84,8 @@
                     </div>
                 </div>
             </div>
+
+            <div class="mb-5">@include('common.cleaning-card')</div>
 
             <p class="text-center mb-5">We also handle <a href="{{ url('/water-purifier') }}">RO and water purifier service</a>, <a href="{{ url('/geyser-repair-kochi') }}">geyser repair</a>, <a href="{{ url('/service/installation-uninstallation') }}">installation and uninstallation</a> and <a href="{{ url('/service/amc') }}">annual maintenance contracts</a>.</p>
 

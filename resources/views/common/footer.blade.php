@@ -98,6 +98,7 @@
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/microwave-oven-repair-kochi') }}">Microwave Oven Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/water-purifier') }}">RO & Water Purifier Service</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/geyser-repair-kochi') }}">Geyser Repair</a>
+                <a class="btn btn-link text-white-50 text-start" href="{{ url('/home-cleaning-services-kochi') }}">Home Cleaning</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/service/amc') }}">Annual Maintenance (AMC)</a>
                 <a class="btn btn-link text-warning text-start fw-semibold" href="{{ url('/offers') }}">Offers & Deals</a>
             </div>
@@ -169,6 +170,7 @@
 <!-- Footer End -->
 
 <!-- Popup Modal Start -->
+@unless (request()->is('home-cleaning-services-kochi')) {{-- a repair popup would cover the cleaning packages --}}
 <div class="modal fade" id="popupServiceModal" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="popupServiceModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content">
@@ -217,6 +219,7 @@
         </div>
     </div>
 </div>
+@endunless
 <!-- Popup Modal End -->
 
 <!-- JavaScript for Popup Modal -->
