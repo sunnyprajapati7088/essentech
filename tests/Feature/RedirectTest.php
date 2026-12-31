@@ -92,6 +92,35 @@ class RedirectTest extends TestCase
             ->assertRedirect('https://essentechs.com/microwave-oven-repair-kochi?x=1');
     }
 
+    public function test_index_php_addresses_go_to_the_clean_url(): void
+    {
+        // Behind nginx, PHP reports /index.php as the script, so Laravel moves it into the base URL.
+        $server = ['SCRIPT_NAME' => '/index.php', 'SCRIPT_FILENAME' => '/var/www/essentechs/public/index.php'];
+        $run = fn (string $url, array $server, string $method = 'GET') => (new \App\Http\Middleware\CanonicalUrl)->handle(
+            \Illuminate\Http\Request::create($url, $method, [], [], [], $server),
+            fn () => response('page')
+        );
+
+        foreach ([
+            '/index.php' => '/',
+            '/index.php/' => '/',
+            '/index.php/services' => '/services',
+            '/index.php/services/?utm_source=x' => '/services?utm_source=x',
+            '/index.php/ac' => '/ac-service-repair-kochi',
+        ] as $from => $to) {
+            foreach ([$server, []] as $env) {
+                $response = $run('https://essentechs.com' . $from, $env);
+                $this->assertSame(301, $response->getStatusCode(), $from);
+                $this->assertSame('https://essentechs.com' . $to, $response->headers->get('Location'), $from);
+            }
+        }
+
+        foreach (['/', '/services', '/blog/index.php-guide'] as $clean) {
+            $this->assertSame(200, $run('https://essentechs.com' . $clean, $server)->getStatusCode(), $clean);
+        }
+        $this->assertSame(200, $run('https://essentechs.com/index.php/lp/lead/submit', $server, 'POST')->getStatusCode());
+    }
+
     public function test_pages_that_stay_are_not_redirected(): void
     {
         foreach (['/service/amc', '/service/installation-uninstallation', '/ac-service-repair-kochi', '/microwave-oven-repair-kochi'] as $path) {

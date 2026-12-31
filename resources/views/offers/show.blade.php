@@ -142,7 +142,7 @@
                         <a href="tel:+919746700889" class="btn btn-light py-2 px-3 rounded-pill fw-bold text-primary mb-2">
                             <i class="fas fa-phone-alt me-2"></i>+91 97467 00889
                         </a>
-                        <small class="text-white-50"><i class="fas fa-clock me-1"></i>Working Hours: Mon–Sun, 8 AM–9 PM</small>
+                        <small class="text-white-50"><i class="fas fa-clock me-1"></i>Opening hours: @foreach (\App\Support\Seo::openingHours() as $days => $hours){{ $loop->first ? '' : ' | ' }}{{ $days }} {{ $hours }}@endforeach</small>
                     </div>
 
                     @if($relatedOffers->count() > 0)

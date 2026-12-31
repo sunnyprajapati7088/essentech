@@ -51,8 +51,16 @@ class AcController extends Controller
                 'a' => 'Yes. EssenTechs installs and uninstalls split and window ACs across Kochi, for example when you move house or replace an old unit. See our installation and uninstallation service page for details, and tell us the AC type and floor when you book.',
             ],
             [
-                'q' => 'How much does AC service or repair cost in Kochi?',
+                'q' => 'What is the price of AC service or repair in Kochi?',
                 'a' => 'It depends on the fault. The technician diagnoses the AC first, then gives a clear quote for any parts or gas charging before work starts.',
+            ],
+            [
+                'q' => 'What does AC cleaning include?',
+                'a' => 'AC cleaning covers the filters, the cooling coil, the blower and the drain, using a high-pressure jet wash. It clears the dust and mould that cause weak airflow, bad smell and water dripping indoors.',
+            ],
+            [
+                'q' => 'Do you do AC gas filling in Kochi?',
+                'a' => 'Yes. We refill AC gas after finding and repairing the leak, because gas does not get used up in a healthy AC. The technician checks the cooling after refilling.',
             ],
         ];
 

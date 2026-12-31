@@ -85,7 +85,7 @@
                 <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
                     <img src="{{ asset('img/technician-washing-machine.webp') }}" class="img-fluid w-100" alt="EssenTechs trained technician diagnosing washing machine drum in Kochi" width="600" height="400" style="object-fit: cover; max-height: 400px;">
                     <div class="card-body p-4 bg-light">
-                        <h2 class="h5 fw-bold mb-2">Need Rapid Washer Assistance?</h2>
+                        <h2 class="h5 fw-bold mb-2">Need a Washing Machine Mechanic in Kochi?</h2>
                         <p class="small text-muted mb-3">Speak directly with a washing machine specialist to diagnose your machine's symptoms.</p>
                         <a href="https://wa.me/919746700889" target="_blank" rel="noopener noreferrer" class="btn btn-success w-100 py-2 fw-semibold">
                             <i class="fab fa-whatsapp me-2" aria-hidden="true"></i> WhatsApp Us: +91 97467 00889

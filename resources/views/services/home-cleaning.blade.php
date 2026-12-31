@@ -11,12 +11,12 @@
         ['q' => 'What does a home deep cleaning include?', 'a' => 'A full home deep clean covers the kitchen, bathrooms, every room, windows, fans, doors, balcony and floors. We degrease the kitchen, scrub bathroom tiles and grout, remove dust and cobwebs, and scrub and mop the floors. The table on this page shows what each package covers.'],
         ['q' => 'How much does home cleaning cost in Kochi?', 'a' => ($priceText ? 'For flats, the ' . $priceText . '. ' : '') . 'The price depends on the size of your home, the package, how furnished it is and its condition. Send us your BHK size and a few photos on WhatsApp at +91 97467 00889 and we will tell you the price before we start.'],
         ['q' => 'What is the difference between regular cleaning and deep cleaning?', 'a' => 'Regular cleaning is the daily sweep and mop, while deep cleaning removes grease, scale and dust that build up over months. It reaches tile grout, window tracks, fans, tap scale and the grease on kitchen surfaces.'],
-        ['q' => 'Can I book only the kitchen and bathrooms?', 'a' => 'Yes. Choose the Kitchen & Bathroom Clean if the rest of your home is already in good shape. You can add sofa, mattress or carpet shampooing to it.'],
+        ['q' => 'Can I book only kitchen cleaning and bathroom cleaning?', 'a' => 'Yes. Choose the Kitchen & Bathroom Clean if the rest of your home is already in good shape. You can add sofa, mattress or carpet shampooing to it.'],
         ['q' => 'Should I book move-out cleaning before or after shifting my furniture?', 'a' => 'After the furniture has gone, and before you hand over the keys. If you are moving in, book it before your furniture arrives. An empty home lets us reach corners, cupboards and floors properly.'],
         ['q' => 'How should I prepare before the cleaning team arrives?', 'a' => 'Lock away cash, jewellery and documents, and clear loose items from the kitchen slab and floors. Please make sure water and electricity are available, and tell us about delicate surfaces such as marble or polished wood.'],
         ['q' => 'Which areas do you cover for home cleaning?', 'a' => 'We cover homes within about 30 km of Kakkanad, including Infopark, Edappally, Palarivattom, Kaloor, Vyttila, Kalamassery, Tripunithura and Aluva. Message us your location to confirm a visit.'],
     ];
-    $description = 'Home deep cleaning in Kochi, Kakkanad and Ernakulam' . ($lowest ? ' from ₹' . number_format($lowest) : '') . ': full home, kitchen and bathroom, or move-out packages for 1 to 4 BHK. Call EssenTechs.';
+    $description = 'Home deep cleaning in Kochi, Kakkanad and Ernakulam' . ($lowest ? ' from ₹' . number_format($lowest) : '') . ': full home, kitchen and bathroom, or move-out cleaning. See the price list by BHK.';
     $wa = fn (string $text) => 'https://wa.me/' . config('seo.business.whatsapp') . '?text=' . rawurlencode($text);
 @endphp
 @section('service_name', 'Home Cleaning')
@@ -66,7 +66,7 @@
 
 <section class="py-5 bg-white border-bottom" aria-labelledby="hc-title">
     <div class="container">
-        <div class="row g-5 align-items-center">
+        <div class="row gy-5 gx-lg-5 align-items-center">
             <div class="col-lg-7">
                 <h1 id="hc-title" class="display-5 fw-bold text-dark mb-4">Home Deep Cleaning Services in Kochi</h1>
                 <p class="lead text-muted">EssenTechs offers house cleaning services in Kochi, Kakkanad and Ernakulam, for flats and villas. Choose a full home deep clean, a kitchen and bathroom clean, or a move-in or move-out clean, for 1 BHK homes up to villas. We tell you the price before we start. Call or WhatsApp +91 97467 00889, or use the Request a Visit form on this page.</p>
@@ -156,7 +156,7 @@
             </table>
         </div>
         @if ($priced)
-            <h3 class="h4 fw-bold mt-5 mb-3">Starting prices for flats by size</h3>
+            <h3 class="h4 fw-bold mt-5 mb-3">House cleaning price list for flats in Kochi</h3>
             <div class="table-responsive">
                 <table class="table table-bordered hc-table mb-0">
                     <thead class="table-light"><tr><th scope="col">Package</th>@foreach ($c['sizes'] as $size)<th scope="col">{{ $size }}</th>@endforeach</tr></thead>

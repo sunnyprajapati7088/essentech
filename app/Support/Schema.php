@@ -324,11 +324,11 @@ class Schema
         $category = strtolower((string) $blog->category);
 
         return match (true) {
-            str_contains($category, 'fridge'), str_contains($category, 'refrigerator') => 'img/technician-refrigerator.jpg',
-            str_contains($category, 'microwave') => 'img/technician-microwave.jpg',
-            str_contains($category, 'washing') => 'img/technician-washing-machine.jpg',
-            (bool) preg_match('/\b(ac|air\s*condition\w*)\b/', $category) => 'img/technician-ac.jpg',
-            default => 'img/carousel-1.jpg',
+            str_contains($category, 'fridge'), str_contains($category, 'refrigerator') => 'img/technician-refrigerator.webp',
+            str_contains($category, 'microwave') => 'img/technician-microwave.webp',
+            str_contains($category, 'washing') => 'img/technician-washing-machine.webp',
+            (bool) preg_match('/\b(ac|air\s*condition\w*)\b/', $category) => 'img/technician-ac.webp',
+            default => 'img/carousel-1.webp',
         };
     }
 

@@ -50,7 +50,7 @@ class WashingMachineController extends Controller
                 'a' => 'Call or WhatsApp +91 97467 00889 with your machine\'s brand, model, problem and area, or use our contact page. We call you back during opening hours.',
             ],
             [
-                'q' => 'How much does washing machine repair cost?',
+                'q' => 'What is the price of washing machine repair in Kochi?',
                 'a' => 'It depends on the fault and the part. After inspecting the machine, the technician gives a clear estimate covering any parts needed, such as a pump, belt, seal or valve, before work begins.',
             ],
             [
