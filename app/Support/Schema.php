@@ -318,6 +318,12 @@ class Schema
         return self::asset(self::blogPhoto($blog));
     }
 
+    /** Home cleaning posts have no category of their own, so go by the slug ("2-bhk-deep-cleaning-..."). */
+    private static function isHomeCleaning(Blog $blog): bool
+    {
+        return (bool) preg_match('/\b(home|house|bhk)\b.*\bcleaning\b/', (string) $blog->slug);
+    }
+
     /** Photo in public/ that matches the post's appliance, for posts without a featured image. */
     public static function blogPhoto(Blog $blog): string
     {
@@ -328,6 +334,7 @@ class Schema
             str_contains($category, 'microwave') => 'img/technician-microwave.webp',
             str_contains($category, 'washing') => 'img/technician-washing-machine.webp',
             (bool) preg_match('/\b(ac|air\s*condition\w*)\b/', $category) => 'img/technician-ac.webp',
+            self::isHomeCleaning($blog) => 'img/cleaning/full-home.webp',
             default => 'img/carousel-1.webp',
         };
     }
@@ -345,6 +352,7 @@ class Schema
             str_contains($category, 'microwave') => 'img/og-microwave.jpg',
             str_contains($category, 'washing') => 'img/og-washing-machine.jpg',
             (bool) preg_match('/\b(ac|air\s*condition\w*)\b/', $category) => 'img/og-ac.jpg',
+            self::isHomeCleaning($blog) => 'img/og-home-cleaning.jpg',
             default => 'img/og-default.jpg',
         });
     }
