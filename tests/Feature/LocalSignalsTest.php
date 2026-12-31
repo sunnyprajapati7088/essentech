@@ -65,4 +65,17 @@ class LocalSignalsTest extends TestCase
             }
         }
     }
+
+    public function test_home_page_links_every_locality_we_serve(): void
+    {
+        $html = $this->get('/')->assertOk()->getContent();
+        preg_match('#<ul class="area-pills.*?</ul>#s', $html, $list);
+        $rows = config('seo.business.area_hub');
+        $this->assertSame(count($rows), substr_count($list[0] ?? '', '<li>'));
+        foreach ($rows as $row) {
+            // Guides are not published in this test, so those boxes fall back to the hub page.
+            $path = isset($row['area']) ? '/appliance-repair-' . $row['area'] : '/service-areas';
+            $this->assertStringContainsString($path . '">Appliance Repair in ' . $row['name'] . '</a>', $list[0]);
+        }
+    }
 }

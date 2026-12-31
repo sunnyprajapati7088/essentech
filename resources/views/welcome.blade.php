@@ -232,6 +232,8 @@
     </div>
     <!-- Brands We Service Section End -->
 
+    @include('common.area-pills')
+
     <!-- About Start -->
     <div class="container-xxl py-5">
         <div class="container">
