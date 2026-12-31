@@ -102,6 +102,10 @@ class MicrowaveOvenController extends Controller
                 'q' => 'Do you repair microwaves at home?',
                 'a' => 'Yes. The technician comes to your home, diagnoses the oven on site and repairs it there. Keep the brand and model ready when you book, and tell us what happens when you switch it on: no power, no heat, sparks or noise.',
             ],
+            [
+                'q' => 'How much does microwave oven repair cost in Kochi?',
+                'a' => 'It depends on the fault and the part, such as a fuse, door switch, touch panel or magnetron. The technician checks the oven first and gives you a quote before the repair starts.',
+            ],
         ];
 
         return view('services.microwave.index', compact('brands', 'services', 'faqs'));

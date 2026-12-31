@@ -45,7 +45,7 @@ class HomeCleaningTest extends TestCase
             $page->assertSee('From ₹' . number_format($price));
         }
         config(['cleaning.packages.full-home.prices.2 BHK' => 1234]);
-        $this->get(self::PATH)->assertSee('From ₹1,234')->assertSee('₹1,234 for 2 BHK')->assertSee('Starting prices for flats by size');
+        $this->get(self::PATH)->assertSee('From ₹1,234')->assertSee('₹1,234 for 2 BHK')->assertSee('House cleaning price list for flats in Kochi');
     }
 
     public function test_no_rupee_amount_is_shown_without_prices(): void

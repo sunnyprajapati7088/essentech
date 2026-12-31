@@ -97,7 +97,7 @@
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/washing-machine-repair-service-kochi') }}">Washing Machine Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/microwave-oven-repair-kochi') }}">Microwave Oven Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/water-purifier') }}">RO & Water Purifier Service</a>
-                <a class="btn btn-link text-white-50 text-start" href="{{ url('/geyser-repair-kochi') }}">Geyser Repair</a>
+                <a class="btn btn-link text-white-50 text-start" href="{{ url('/geyser-repair-kochi') }}">Water Heater & Geyser Repair</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/home-cleaning-services-kochi') }}">Home Cleaning</a>
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/service/amc') }}">Annual Maintenance (AMC)</a>
                 <a class="btn btn-link text-warning text-start fw-semibold" href="{{ url('/offers') }}">Offers & Deals</a>

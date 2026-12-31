@@ -31,7 +31,7 @@ class SeoCheckupTest extends TestCase
     public function test_post_without_featured_image_shows_a_matching_photo(): void
     {
         $this->blog();
-        $this->get('/blog/post')->assertSee('img/technician-ac.jpg"', false);
+        $this->get('/blog/post')->assertSee('img/technician-ac.webp"', false);
     }
 
     public function test_named_author_is_a_person(): void

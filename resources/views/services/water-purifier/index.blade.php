@@ -1,8 +1,8 @@
 @extends('layouts.app')
 @section('service_name', 'RO & Water Purifier Service')
 
-@section('title', 'RO & Water Purifier Service in Kochi | EssenTechs')
-@section('meta_description', 'RO service and water purifier repair in Kochi, Kakkanad and Ernakulam by EssenTechs: membrane replacement, booster pump, UV lamp and TDS checks.')
+@section('title', 'Water Purifier Service & RO Repair in Kochi | EssenTechs')
+@section('meta_description', 'Water purifier service and RO repair in Kochi, Kakkanad and Ernakulam by EssenTechs: water filter change, membrane, booster pump, UV lamp and TDS checks.')
 @section('meta_keywords', 'RO service in Kochi, water purifier repair Kochi, RO repair near me, Kent RO service Kochi, Aquaguard repair Kakkanad, water filter service Ernakulam')
 @section('canonical', url('/water-purifier'))
 
@@ -10,7 +10,7 @@
 {{-- Service + provider + breadcrumb + FAQ (built in App\Support\Schema) --}}
 {!! \App\Support\Schema::script([
     \App\Support\Schema::service([
-        'name' => 'RO & Water Purifier Service in Kochi',
+        'name' => 'Water Purifier Service & RO Repair in Kochi',
         'serviceType' => 'Water Purifier Repair and RO Service',
         'path' => '/water-purifier',
         'description' => 'Expert doorstep RO and water purifier maintenance in Kochi, Kakkanad, and Ernakulam. Specializing in membrane replacement, booster pump repair, and sediment pre-filter servicing.',
@@ -26,7 +26,7 @@
     <div class="container-fluid page-header py-5 mb-5" style="background: linear-gradient(rgba(0, 16, 100, 0.85), rgba(0, 16, 100, 0.85)), url('{{ asset('img/page-header-bg.webp') }}') center center no-repeat; background-size: cover;">
         <div class="container text-center py-5">
             <span class="badge bg-warning text-dark px-3 py-2 rounded-pill fw-bold mb-3">Pure & Safe Drinking Water</span>
-            <h1 class="display-4 text-white animated slideInDown mb-3">RO & Water Purifier Service in Kochi</h1>
+            <h1 class="display-4 text-white animated slideInDown mb-3">Water Purifier Service & RO Repair in Kochi</h1>
             <p class="fs-5 text-white mx-auto mb-4" style="max-width: 760px;">EssenTechs services RO, UV and UF water purifiers at your home in Kochi and Kakkanad, including Kent, Aquaguard, Pureit and Livpure. We change filters and membranes, fix low flow, leaks, pumps and UV lamps, and test the TDS of your raw and purified water. Call or WhatsApp +91 97467 00889, or use the Schedule RO Visit button.</p>
             <nav aria-label="breadcrumb animated slideInDown">
                 <ol class="breadcrumb justify-content-center mb-0">
@@ -188,7 +188,7 @@
         <div class="container">
             <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 700px;">
                 <span class="text-primary text-uppercase fw-bold">Common Inquiries</span>
-                <h2 class="display-6 mb-5">Frequently Asked Questions — RO Service in Kochi</h2>
+                <h2 class="display-6 mb-5">Frequently Asked Questions — Water Purifier Service in Kochi</h2>
             </div>
             <div class="row justify-content-center">
                 <div class="col-lg-8">

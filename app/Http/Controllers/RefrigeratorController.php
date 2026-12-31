@@ -54,8 +54,12 @@ class RefrigeratorController extends Controller
                 'a' => 'Only while it is still cold. Keep the door closed as much as possible to hold the cold in. Move milk, meat and fish to another fridge or a box with ice if you can, and throw away perishable food that has turned warm or smells off. Then book a repair to find the cause.',
             ],
             [
-                'q' => 'Do you refill R600a and R134a fridge gas?',
+                'q' => 'Do you do fridge gas filling with R600a and R134a?',
                 'a' => 'Yes. Our technicians refill R600a and R134a, the refrigerants used in most home fridges. Low gas almost always means a leak, so the leak is traced and repaired first, then the system is refilled and the cooling is checked before the technician leaves.',
+            ],
+            [
+                'q' => 'How much does fridge repair cost in Kochi?',
+                'a' => 'It depends on the fault, the type of fridge and any parts needed. The technician inspects the fridge first, then gives you a clear quote for parts or gas filling before any work starts.',
             ],
         ];
 
