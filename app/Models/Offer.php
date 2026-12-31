@@ -57,11 +57,11 @@ class Offer extends Model
     }
 
     /**
-     * Check and sync status based on expiry dates.
+     * Check and sync status based on expiry dates. An offer is valid through its whole last day.
      */
     public function checkAndSyncStatus(): void
     {
-        if ($this->status === 'active' && $this->end_date && $this->end_date->isPast()) {
+        if ($this->status === 'active' && $this->end_date && $this->end_date->copy()->endOfDay()->isPast()) {
             $this->status = 'expired';
             $this->save();
         }

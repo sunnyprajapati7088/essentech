@@ -65,6 +65,35 @@ class OfferPageTest extends TestCase
         $this->assertSame('10% Off', $edited->fresh()->discount);
     }
 
+    public function test_ac_and_washing_machine_offers_run_to_31_march(): void
+    {
+        $extended = ['pre-monsoon-ac-jet-cleaning-kochi-offer', 'washing-machine-descaling-drain-pump-deal-kochi'];
+        foreach ($extended as $slug) {
+            $this->offer(['slug' => $slug, 'end_date' => '2027-01-07']);
+        }
+        $other = $this->offer(['slug' => 'other', 'end_date' => '2027-01-07']);
+
+        (require database_path('migrations/2026_12_31_110000_extend_ac_and_washing_machine_offers.php'))->up();
+
+        foreach ($extended as $slug) {
+            $this->get("/offers/$slug")->assertOk()->assertSee('March 31, 2027')->assertSee('"priceValidUntil": "2027-03-31"', false);
+        }
+        $this->assertSame('2027-01-07', $other->fresh()->end_date->format('Y-m-d'));
+    }
+
+    public function test_offer_is_valid_through_its_whole_last_day(): void
+    {
+        $offer = $this->offer(['start_date' => '2026-12-01', 'end_date' => '2027-03-31']);
+
+        $this->travelTo('2027-03-31 18:00:00');
+        $this->get('/offers')->assertOk()->assertSee('/offers/test-offer');
+        $this->assertSame('active', $offer->fresh()->status);
+
+        $this->travelTo('2027-04-01 00:01:00');
+        $this->get('/offers')->assertOk()->assertDontSee('/offers/test-offer');
+        $this->assertSame('expired', $offer->fresh()->status);
+    }
+
     public function test_blog_photos_are_small_files_that_exist(): void
     {
         foreach (['Fridge', 'Microwave', 'Washing Machine', 'AC', 'Other'] as $category) {
