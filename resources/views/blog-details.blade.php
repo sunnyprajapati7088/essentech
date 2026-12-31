@@ -61,6 +61,12 @@
                                 alt="{{ $blog->effective_image_alt }}" width="800" height="420">
                         </div>
 
+                        <style>
+                            /* Tables inside posts: visible lines, and they scroll sideways on phones instead of widening the page. */
+                            .blog-post-content table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin-bottom: 1.5rem; font-size: 1rem; }
+                            .blog-post-content th, .blog-post-content td { border: 1px solid #dee2e6; padding: .6rem .75rem; text-align: left; vertical-align: top; min-width: 6.5rem; }
+                            .blog-post-content th { background: #f1f5f9; }
+                        </style>
                         <div class="blog-post-content fs-5 text-secondary leading-relaxed mb-5">
                             {!! \App\Support\Seo::fixInternalLinks($blog->content) !!}
                         </div>
