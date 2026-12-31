@@ -27,6 +27,21 @@ class BlogRefreshTest extends TestCase
         $this->assertSame('<p>My own edit</p>', $edited->fresh()->content);
     }
 
+    public function test_home_cleaning_posts_show_a_cleaning_photo(): void
+    {
+        foreach (['2-bhk-deep-cleaning-price-kochi' => 'general', 'home-deep-cleaning-checklist-kochi' => 'general'] as $slug => $category) {
+            Blog::create(['title' => $slug, 'slug' => $slug, 'content' => '<p>x</p>', 'status' => 'published', 'category' => $category, 'created_by' => 1]);
+            $this->get("/blog/$slug")->assertOk()->assertSee('img/cleaning/full-home.webp', false)
+                ->assertSee('img/og-home-cleaning.jpg', false)->assertDontSee('img/carousel-1.webp"', false);
+        }
+        $this->assertFileExists(public_path('img/cleaning/full-home.webp'));
+
+        $other = new Blog(['slug' => 'geyser-repair-kochi', 'category' => 'general']);
+        $ac = new Blog(['slug' => 'ac-jet-cleaning-at-home', 'category' => 'ac']);
+        $this->assertSame('img/carousel-1.webp', \App\Support\Schema::blogPhoto($other));
+        $this->assertSame('img/technician-ac.webp', \App\Support\Schema::blogPhoto($ac));
+    }
+
     public function test_new_posts_open_and_their_internal_links_work(): void
     {
         $posts = collect(json_decode(file_get_contents(database_path('data/blogs-2026-12-31.json')), true));
