@@ -40,6 +40,31 @@ class OfferPageTest extends TestCase
         $this->assertSame('Certified doorstep fridge care.', $other->fresh()->meta_description);
     }
 
+    public function test_discounts_in_google_titles_are_shown_on_the_pages(): void
+    {
+        $offers = [
+            'pre-monsoon-ac-jet-cleaning-kochi-offer' => '₹499 Off',
+            'refrigerator-gas-refilling-leak-check-kochi-deal' => '15% Off',
+            'washing-machine-descaling-drain-pump-deal-kochi' => '₹300 Off',
+            'microwave-oven-radiation-safety-inspection-offer' => '₹200 Off',
+        ];
+        foreach ($offers as $slug => $discount) {
+            $this->offer(['slug' => $slug, 'title' => $slug, 'meta_description' => 'Book a microwave oven radiation and safety inspection in Kochi for only ₹499. Doorstep testing.']);
+        }
+        $edited = $this->offer(['slug' => 'edited', 'discount' => '10% Off']);
+
+        (require database_path('migrations/2026_12_31_100000_show_offer_discounts.php'))->up();
+
+        $list = $this->get('/offers')->assertOk();
+        foreach ($offers as $slug => $discount) {
+            $list->assertSee($discount);
+            $this->get("/offers/$slug")->assertOk()->assertSee($discount)->assertDontSee('Discounted Service');
+        }
+        $this->get('/offers/microwave-oven-radiation-safety-inspection-offer')->assertDontSee('only ₹499')
+            ->assertSee('Get ₹200 off a microwave oven radiation and safety inspection in Kochi. Doorstep testing.');
+        $this->assertSame('10% Off', $edited->fresh()->discount);
+    }
+
     public function test_blog_photos_are_small_files_that_exist(): void
     {
         foreach (['Fridge', 'Microwave', 'Washing Machine', 'AC', 'Other'] as $category) {
