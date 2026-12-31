@@ -18,7 +18,9 @@ class PageController extends Controller
         ->take(5)                  // limit first 5 menus
         ->get();
 
-        return view('welcome', compact('menus'));
+        $areas = $this->areaRows();
+
+        return view('welcome', compact('menus', 'areas'));
     }
 
     public function about()
@@ -36,20 +38,24 @@ class PageController extends Controller
         return view('area', ['slug' => $area, 'area' => config('areas.' . $area)]);
     }
 
-    /** Hub page: every locality we serve, linked to its area page or published guide. */
+    /** Hub page listing every locality we serve. */
     public function serviceAreas()
+    {
+        return view('service-areas', ['areas' => $this->areaRows()]);
+    }
+
+    /** Every locality we serve, linked to its area page or published guide. */
+    private function areaRows()
     {
         $rows = collect(config('seo.business.area_hub'));
         $published = Blog::where('status', 'published')
             ->whereIn('slug', $rows->pluck('guide')->filter())->pluck('slug')->all();
 
-        $areas = $rows->map(fn ($row) => $row + ['url' => match (true) {
+        return $rows->map(fn ($row) => $row + ['url' => match (true) {
             isset($row['area']) => url('/appliance-repair-' . $row['area']),
             in_array($row['guide'] ?? null, $published, true) => url('/blog/' . $row['guide']),
             default => null,
         }]);
-
-        return view('service-areas', compact('areas'));
     }
 
     public function geyser()
