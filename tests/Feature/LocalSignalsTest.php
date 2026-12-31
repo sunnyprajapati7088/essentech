@@ -53,4 +53,16 @@ class LocalSignalsTest extends TestCase
         $this->assertDoesNotMatchRegularExpression('/\+91 ?9746700889|\+91-9746700889/', $text);
         $this->assertStringNotContainsString('682030', $html);
     }
+
+    public function test_service_pages_and_footer_link_to_every_area_page(): void
+    {
+        foreach (['/ac-service-repair-kochi', '/refrigerator-repair-service-kochi', '/washing-machine-repair-service-kochi'] as $path) {
+            $html = $this->get($path)->assertOk()->assertDontSee('Repairs in Kakkanad')->getContent();
+            preg_match('#<p class="[^"]*area-links">(.*?)</p>#s', $html, $line);
+            foreach (config('areas') as $slug => $area) {
+                $this->assertStringContainsString('/appliance-repair-' . $slug . '">' . $area['name'] . '</a>', $line[1] ?? '', $path);
+                $this->assertStringContainsString('>Appliance Repair in ' . $area['name'] . '</a>', $html, $path);
+            }
+        }
+    }
 }

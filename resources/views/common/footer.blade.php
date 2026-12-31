@@ -130,7 +130,7 @@
             <div class="col-lg-3 col-md-6">
                 <h2 class="h5 text-light mb-4">Areas We Serve</h2>
                 @foreach (config('areas') as $areaSlug => $footerArea)
-                    <a class="btn btn-link text-white-50 text-start" href="{{ url('/appliance-repair-' . $areaSlug) }}">Repairs in {{ $footerArea['name'] }}</a>
+                    <a class="btn btn-link text-white-50 text-start" href="{{ url('/appliance-repair-' . $areaSlug) }}">Appliance Repair in {{ $footerArea['name'] }}</a>
                 @endforeach
                 <a class="btn btn-link text-white-50 text-start" href="{{ url('/service-areas') }}">All service areas</a>
             </div>

@@ -254,6 +254,7 @@
                 </div>
             </div>
         </div>
+        @include('common.area-links', ['service' => 'fridge repair'])
     </div>
 </section>
 <!-- Process Section End -->
