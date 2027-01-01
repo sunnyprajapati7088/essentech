@@ -78,4 +78,27 @@ class LocalSignalsTest extends TestCase
             $this->assertStringContainsString($path . '">Appliance Repair in ' . $row['name'] . '</a>', $list[0]);
         }
     }
+
+    public function test_service_pages_show_rating_reviews_and_only_a_running_offer(): void
+    {
+        $pages = [
+            'ac' => '/ac-service-repair-kochi',
+            'refrigerator' => '/refrigerator-repair-service-kochi',
+            'washing-machine' => '/washing-machine-repair-service-kochi',
+        ];
+        foreach ($pages as $key => $path) {
+            $offer = \App\Models\Offer::updateOrCreate(['slug' => config("reviews.$key.offer")], [
+                'title' => 'Test offer', 'description' => 'x', 'discount' => '₹123 Off', 'status' => 'active',
+                'start_date' => now()->subDay(), 'end_date' => now()->addDay(),
+            ]);
+            $this->get($path)->assertOk()
+                ->assertSee('4.8 on Google, over 400 reviews')
+                ->assertSee(config("reviews.$key.quotes.0.name") . ', Google review')
+                ->assertSee('₹123 Off')
+                ->assertDontSee('aggregateRating', false);
+
+            $offer->update(['end_date' => now()->subDay()]);
+            $this->get($path)->assertOk()->assertDontSee('₹123 Off');
+        }
+    }
 }
