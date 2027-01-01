@@ -44,6 +44,9 @@ return [
         // Google Business Profile ("Essen Techs", Kakkanad). Resolved from https://share.google/hbOKEqrrOlPtRd8YE
         'google_maps_url' => 'https://maps.google.com/?cid=10422584105156359141',
         'google_review_url' => 'https://search.google.com/local/writereview?placeid=ChIJ4QsLTosNCDsR5TN6vQV1pJA',
+        // Read from the Google Business Profile on 1 Jan 2027 (4.8 from 425 reviews). Update both when they change.
+        'google_rating' => '4.8',
+        'google_reviews' => 'over 400',
         'google_maps_embed' => 'https://maps.google.com/maps?cid=10422584105156359141&output=embed',
 
         'social' => [

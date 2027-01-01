@@ -52,6 +52,7 @@
                 <p class="text-secondary mb-4">
                     Whether you have a single door direct cool fridge, a frost-free double door, or a premium side-by-side smart inverter refrigerator, EssenTechs provides doorstep diagnostics, original-specification spare replacements, and eco-friendly gas refilling across Kochi, Kakkanad, and Ernakulam.
                 </p>
+                <p class="mb-3"><i class="fas fa-star text-warning me-1" aria-hidden="true"></i><a href="{{ config('seo.business.google_maps_url') }}" target="_blank" rel="noopener" class="fw-semibold">{{ config('seo.business.google_rating') }} on Google, {{ config('seo.business.google_reviews') }} reviews</a></p>
                 <div class="d-flex flex-wrap gap-3 mb-4">
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book Refrigerator Service by calling +91 97467 00889">
                         <i class="fas fa-phone-alt me-2" aria-hidden="true"></i> Book Refrigerator Service
@@ -97,6 +98,9 @@
     </div>
 </section>
 <!-- Hero Section End -->
+
+@include('common.price-table', ['priceKey' => 'refrigerator'])
+@include('common.google-reviews', ['reviewKey' => 'refrigerator'])
 
 <!-- Services Section Start -->
 <section class="py-5 bg-light" aria-labelledby="refrigerator-services-heading">
@@ -259,7 +263,6 @@
 </section>
 <!-- Process Section End -->
 
-@include('common.price-table', ['priceKey' => 'refrigerator'])
 @include('common.symptom-table', [
     'tableId' => 'fridge-symptom-table',
     'tableTitle' => 'Fridge Problems: Likely Cause and What to Do',

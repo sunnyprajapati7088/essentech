@@ -52,6 +52,7 @@
                 <p class="text-secondary mb-4">
                     Beat the tropical heat with dependable air conditioning solutions from EssenTechs. From high-pressure jet washing and pure refrigerant charging to intricate inverter PCB diagnostics and outdoor compressor repairs, our trained cooling engineers ensure uninterrupted indoor comfort.
                 </p>
+                <p class="mb-3"><i class="fas fa-star text-warning me-1" aria-hidden="true"></i><a href="{{ config('seo.business.google_maps_url') }}" target="_blank" rel="noopener" class="fw-semibold">{{ config('seo.business.google_rating') }} on Google, {{ config('seo.business.google_reviews') }} reviews</a></p>
                 <div class="d-flex flex-wrap gap-3 mb-4">
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book AC Service by calling +91 97467 00889">
                         <i class="fas fa-phone-alt me-2" aria-hidden="true"></i> Book AC Service
@@ -97,6 +98,9 @@
     </div>
 </section>
 <!-- Hero Section End -->
+
+@include('common.price-table', ['priceKey' => 'ac'])
+@include('common.google-reviews', ['reviewKey' => 'ac'])
 
 <!-- Services Section Start -->
 <section class="py-5 bg-light" aria-labelledby="ac-services-heading">
@@ -262,7 +266,6 @@
 </section>
 <!-- Process Section End -->
 
-@include('common.price-table', ['priceKey' => 'ac'])
 @include('common.symptom-table', [
     'tableId' => 'ac-symptom-table',
     'tableTitle' => 'AC Problems: Likely Cause and What to Do',

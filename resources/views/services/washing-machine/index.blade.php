@@ -52,6 +52,7 @@
                 <p class="text-secondary mb-4">
                     From front-load AI Direct Drive washers and high-efficiency top loaders to semi-automatic twin tubs, our trained laundry technicians troubleshoot drum spinning failures, OE/5E drain errors, loud bearing noises, and motherboards on-site with spare parts.
                 </p>
+                <p class="mb-3"><i class="fas fa-star text-warning me-1" aria-hidden="true"></i><a href="{{ config('seo.business.google_maps_url') }}" target="_blank" rel="noopener" class="fw-semibold">{{ config('seo.business.google_rating') }} on Google, {{ config('seo.business.google_reviews') }} reviews</a></p>
                 <div class="d-flex flex-wrap gap-3 mb-4">
                     <a href="tel:+919746700889" class="btn btn-primary btn-lg px-4 py-3" aria-label="Book Washing Machine Service by calling +91 97467 00889">
                         <i class="fas fa-phone-alt me-2" aria-hidden="true"></i> Book Washing Machine Service
@@ -97,6 +98,9 @@
     </div>
 </section>
 <!-- Hero Section End -->
+
+@include('common.price-table', ['priceKey' => 'washing-machine'])
+@include('common.google-reviews', ['reviewKey' => 'washing-machine'])
 
 <!-- Services Section Start -->
 <section class="py-5 bg-light" aria-labelledby="washing-services-heading">
@@ -259,7 +263,6 @@
 </section>
 <!-- Process Section End -->
 
-@include('common.price-table', ['priceKey' => 'washing-machine'])
 @include('common.symptom-table', [
     'tableId' => 'washer-symptom-table',
     'tableTitle' => 'Washing Machine Problems: Likely Cause and What to Do',
